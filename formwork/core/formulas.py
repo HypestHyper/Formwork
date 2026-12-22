@@ -802,6 +802,24 @@ def _dependencies(node, row: int | None, names: dict[str, int], nrows: int, out:
                 _dependencies(a, row, names, nrows, out)
 
 
+def inputs(formula: str, row: int | None, columns: list[str], nrows: int) -> set[tuple[int, int]]:
+    """(data row from 0, column) of the cells `formula`, written in data row `row` (from 0; None = the totals
+    row), reads. Empty for text and for a formula that doesn't parse."""
+    if not formula.startswith("="):
+        return set()
+    try:
+        node = parse(formula)
+    except FormulaError:
+        try:  # still being typed: "=SUM(A1:A3" reads what it will once closed
+            node = parse(formula + ")" * (formula.count("(") - formula.count(")")))
+        except FormulaError:
+            return set()
+    out: list[tuple[int, int]] = []
+    names = {n.strip().casefold(): i for i, n in enumerate(columns)}
+    _dependencies(node, None if row is None else row + 1, names, nrows, out)
+    return {(r - 1, c) for c, r in out if 1 <= r <= nrows and 0 <= c < len(columns)}
+
+
 def _prime(ev: "_Eval") -> None:
     """Evaluate cells in dependency order with an explicit stack, so a long chain of formulas
     (row 1 depends on row 2 depends on row 3 ...) can't exhaust Python's recursion limit."""

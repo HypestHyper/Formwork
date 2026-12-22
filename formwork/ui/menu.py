@@ -180,11 +180,17 @@ def room(pop: Gtk.Popover, flip: bool = True, need: int = 0) -> int:
     return int(max(160, above))
 
 
-def scrolled(child: Gtk.Widget, pop: Gtk.Popover) -> Gtk.ScrolledWindow:
-    """As tall as it needs, scrolling only when there isn't room for all of it."""
+def scrolled(child: Gtk.Widget, pop: Gtk.Popover) -> Gtk.Widget:
+    """`child` itself when there is room for all of it, else inside a scroller that fits the window.
+    (A ScrolledWindow asks for about a fifth more height than its child: the menu got an empty band.)"""
+    pop.set_child(child)  # measured in place, with the menu's styles
     need = child.measure(Gtk.Orientation.VERTICAL, -1)[1] + 16
+    limit = room(pop, need=need)
+    pop.set_child(None)
+    if need <= limit:
+        return child
     return Gtk.ScrolledWindow(hscrollbar_policy=Gtk.PolicyType.NEVER, propagate_natural_height=True,
-                              propagate_natural_width=True, max_content_height=room(pop, need=need), child=child)
+                              propagate_natural_width=True, max_content_height=limit, child=child)
 
 
 def popup(parent: Gtk.Widget, x: float, y: float, entries: list) -> Gtk.Popover:

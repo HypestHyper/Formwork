@@ -82,6 +82,16 @@ def put(text: str, cursor: int, span: tuple[int, int] | None, ref: str) -> tuple
     return text[:start] + ref + text[cursor:], (start, start + len(ref))
 
 
+def closed(text: str, cursor: int) -> str:
+    """`text` with the brackets left open before `cursor` closed right after it, unless the rest already
+    closes them: picking cells for "=SUM(" gives "=SUM(A1:A3)", the cursor still after the reference."""
+    before, rest = text[:cursor], text[cursor:]
+    if '"' in text:  # brackets inside quoted text aren't counted right here: leave it as typed
+        return text
+    missing = before.count("(") - before.count(")") - (rest.count(")") - rest.count("("))
+    return before + rest + ")" * missing if missing > 0 and not rest.strip() else text
+
+
 class Helper:
     """The popup. Nothing in it takes the focus: typing goes on in the cell."""
 

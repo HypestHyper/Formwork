@@ -160,8 +160,7 @@ def test_table_edit_recalculates_and_formula_bar(app):
     cell.set_position(-1)
     te.point_at((0, 2), (0, 2))
     te.point_at((0, 1), (0, 2))
-    assert cell.get_text() == "=SUMA(B1:C1"
-    cell.set_text("=SUMA(B1:C1)")
+    assert cell.get_text() == "=SUMA(B1:C1)" and cell.get_position() == len("=SUMA(B1:C1")  # closed for you
     pump()
     assert block.rows[0][3] == "=SUM(B1:C1)" and te._helper is not None
 
@@ -4731,3 +4730,49 @@ def test_a_lone_word_beside_a_picture_is_not_letter_spaced(app):
              Line(19, "last line", 0, 40, layouts[2], width=200, last=True)]
     area.show_lines("hawthorn two words last line", lines, 60, "", justify=True)
     assert [lay.get_justify() for lay in layouts] == [False, True, False]
+
+
+def test_a_formula_cell_marks_its_inputs_and_picked_cells_close_the_bracket(app):
+    win, view, canvas, doc = _open_page(app)
+    te = next(iter(canvas.tables.values()))
+    b = te.block
+    names = [c.name for c in b.columns]
+    new, old = names.index("Index nou"), names.index("Index vechi")
+    te.cells[(0, 3)].grab_focus()                          # "=[Index nou]-[Index vechi]"
+    pump(0.3)
+    marked = {k for k, w in te.cells.items() if w.has_css_class("pg-ref")}
+    assert marked == {(0, new), (0, old)}
+    assert te.cells[(1, 0)].address == "A2" and te.cells[(0, 3)].address == ""  # every other cell named
+    te.add_row(focus_col=0)                               # a new, empty row
+    pump(0.2)
+    cell = te.cells[(len(b.rows) - 1, 0)]
+    cell.grab_focus()
+    pump(0.2)
+    assert not any(w.has_css_class("pg-ref") for w in te.cells.values()) and te.cells[(0, 0)].address == ""
+    cell.set_text("=SUM(")
+    cell.set_position(-1)
+    pump(0.2)
+    te.point_at((0, new), (1, new))
+    pump(0.2)
+    ref = f"{chr(65 + new)}1:{chr(65 + new)}2"
+    assert cell.get_text() == f"=SUM({ref})" and cell.get_position() == len(f"=SUM({ref}")
+    assert {k for k, w in te.cells.items() if w.has_css_class("pg-ref")} == {(0, new), (1, new)}
+    assert te._step_over(cell, Gdk.KEY_parenright) and cell.get_position() == len(cell.get_text())
+    assert cell.get_text().count(")") == 1
+    canvas.grab_focus()
+    pump(0.2)
+    assert not any(w.has_css_class("pg-ref") or w.address for w in te.cells.values())
+    win.close_document()
+
+
+def test_a_short_right_click_menu_is_as_tall_as_its_rows(app):
+    from formwork.ui import menu
+    win, view, canvas, doc = _open_page(app)
+    pop = menu.popup(win, 20, 20, [("One", lambda: None), ("Two", lambda: None), None, ("Three", lambda: None)])
+    pump(0.4)
+    box = pop.get_child()
+    assert isinstance(box, Gtk.Box)                    # no scroller (which asked for a fifth more height) when it fits
+    assert box.get_height() == box.measure(Gtk.Orientation.VERTICAL, -1)[1] - 8  # (measure counts its margins)
+    pop.popdown()
+    pump(0.2)
+    win.close_document()

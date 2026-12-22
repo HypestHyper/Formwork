@@ -16,10 +16,10 @@ import gi
 gi.require_version("Gdk", "4.0")
 gi.require_version("Gtk", "4.0")
 gi.require_version("Graphene", "1.0")
-from gi.repository import GLib, Gdk, Graphene, Gtk  # noqa: E402
+from gi.repository import GLib, Gdk, Graphene, Gtk, Pango  # noqa: E402
 
 from ...core.blocks import Column, TableBlock, span_grid
-from ...core.formulas import FormulaError, canonicalize, index_to_col, localize, rename_column_refs
+from ...core.formulas import FormulaError, canonicalize, index_to_col, inputs, localize, rename_column_refs
 from ...core.localization import format_number, parse_number
 from ...core.modes import FILLED, ResolveContext
 from .. import menu
@@ -42,6 +42,29 @@ class CellEntry(WrapEntry):
         self.set_property("enable-undo", False)
         self.row, self.col = row, col  # row None = totals row
         self.add_css_class("cell")
+        self.address = ""  # shown in a corner while a formula is being written, so its cells can be named
+
+    def do_snapshot(self, snapshot) -> None:
+        super().do_snapshot(snapshot)
+        if not self.address:
+            return
+        layout = self.create_pango_layout(self.address)
+        small = Pango.AttrList()
+        small.insert(Pango.attr_scale_new(0.7))
+        layout.set_attributes(small)
+        w, h = layout.get_pixel_size()
+        x = 4 if self.get_alignment() > 0.5 else max(0, self.get_width() - w - 4)  # away from the text
+        back = Gdk.RGBA()
+        back.parse("rgba(255,255,255,0.85)")
+        snapshot.append_color(back, Graphene.Rect().init(x - 2, 1, w + 4, h))
+        snapshot.save()
+        snapshot.translate(Graphene.Point().init(x, 1))
+        snapshot.append_layout(layout, REF_COLOR)
+        snapshot.restore()
+
+
+REF_COLOR = Gdk.RGBA()
+REF_COLOR.parse("#2f6fde")  # cells a formula uses, as spreadsheets mark them (style.py: pg-ref)
 
 
 class TableEditor(Gtk.Box):
@@ -840,10 +863,20 @@ class TableEditor(Gtk.Box):
         sideways = Gtk.EventControllerKey(propagation_phase=Gtk.PropagationPhase.CAPTURE)
         sideways.connect("key-pressed", lambda _c, kv, _kc, st, w=cell: bool(
             self.page and w.row is not None and st & Gdk.ModifierType.SHIFT_MASK
-            and kv in (Gdk.KEY_Left, Gdk.KEY_Right) and self._extend_selection(w, kv)))
+            and kv in (Gdk.KEY_Left, Gdk.KEY_Right) and self._extend_selection(w, kv)) or self._step_over(w, kv))
         cell.add_controller(sideways)
         self.cells[(r, c)] = cell
         return cell
+
+    def _step_over(self, cell: CellEntry, keyval: int) -> bool:
+        """")" typed just before a ")" moves over it: picking cells closed the bracket already."""
+        if keyval != Gdk.KEY_parenright or not cell.get_text().startswith("=") or cell.get_selection_bounds():
+            return False
+        if not cell.get_text()[cell.get_position():].startswith(")"):
+            return False
+        cell.set_position(cell.get_position() + 1)
+        self._span = None
+        return True
 
     # ------------------------------------------------------------ cell events
     def _address(self, cell: CellEntry) -> str:
@@ -869,12 +902,14 @@ class TableEditor(Gtk.Box):
         cell.set_position(-1)
         if self.page and cell.row is not None:
             self._on_cell_focus(cell.row, cell.col)
+        self._show_inputs()
 
     def _on_focus_out(self, cell: CellEntry) -> None:
         if self._editing is cell:
             self._editing = None
             self._close_helper()
         self._display_all()
+        self._show_inputs()
 
     def _on_cell_changed(self, cell: CellEntry) -> None:
         if self._syncing or cell is not self._editing:
@@ -971,6 +1006,7 @@ class TableEditor(Gtk.Box):
         ref = f"[{self.block.columns[b[1]].name}]" if a[0] < 0 else formula.reference(a, b)
         text, span = formula.put(cell.get_text(), cell.get_position(), self._span, ref)
         self._span, self._picked = span, a
+        text = formula.closed(text, span[1])
         self._type_into(cell, text, span[1])
         self._show_helper(cell)
 
@@ -1007,6 +1043,23 @@ class TableEditor(Gtk.Box):
         self._set_raw(cell.row, cell.col, self._canonical(cell.col, text))
         self.ctx.changed(self.block, f"cell:{cell.row}:{cell.col}")
         self._display_all()
+        self._show_inputs()
+
+    def _show_inputs(self) -> None:
+        """While a cell with a formula has the cursor: the cells it uses are marked, and while it is being
+        written every other cell shows its address (B2), so you can see what to point at or type."""
+        if not self.page:
+            return
+        cell = self._editing
+        raw = (self._raw(cell.row, cell.col) or "") if cell is not None else ""
+        used = inputs(raw, cell.row, [c.name for c in self.block.columns], len(self.block.rows)) if cell else set()
+        writing = cell is not None and cell.get_text().startswith("=")
+        for (r, c), w in self.cells.items():
+            (w.add_css_class if (r, c) in used else w.remove_css_class)("pg-ref")
+            address = f"{index_to_col(c)}{r + 1}" if writing and r is not None and w is not cell else ""
+            if w.address != address:
+                w.address = address
+                w.queue_draw()
 
     def _move(self, cell: CellEntry, dr: int) -> None:
         r = cell.row

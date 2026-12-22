@@ -193,8 +193,10 @@ textview.pg-text:focus-within { background-color: alpha({PRIMARY}, .10); }
 button.menu-row.chosen { background: alpha({PRIMARY}, .22); }
 .pg-ghost { border: 2px dashed {PRIMARY}; background: alpha({PRIMARY}, .08); }
 .pg-block.flash { outline: 3px solid {PRIMARY}; outline-offset: 3px; }
-.pg-gap .pg-plus { opacity: 0; min-width: 22px; min-height: 22px; padding: 0; border-radius: 11px;
-  background-color: {PRIMARY}; color: {ON_PRIMARY}; transition: opacity {FX_FAST}, border-radius {SP_FAST}; }
+.pg-gap .pg-plus { opacity: 0; transition: opacity {FX_FAST}; }
+/* a MenuButton draws through its inner button: colour that, or the theme's own (dark in dark mode) shows */
+.pg-gap .pg-plus > button { min-width: 22px; min-height: 22px; padding: 0; border-radius: 11px;
+  background: {PRIMARY}; color: {ON_PRIMARY}; box-shadow: none; }
 .pg-gap .pg-plus .icon { font-size: 18px; min-width: 18px; color: {ON_PRIMARY}; }
 .pg-gap:hover .pg-plus, .pg-gap .pg-plus:checked { opacity: 1; }
 entry.pg-entry.pg-signer, entry.pg-entry.pg-field-label { padding-left: 0; padding-right: 0; }
@@ -252,6 +254,7 @@ entry.pg-entry.pg-cell.pg-top, entry.pg-entry.pg-cell.pg-top:hover, entry.pg-ent
 entry.pg-entry.pg-cell.pg-left, entry.pg-entry.pg-cell.pg-left:hover, entry.pg-entry.pg-cell.pg-left:focus-within { border-left-width: 1px; }
 entry.pg-entry.pg-total, entry.pg-entry.pg-total:hover, entry.pg-entry.pg-total:focus-within { background-color: #f1f1f1; }
 entry.pg-entry.pg-cell:hover { background-image: linear-gradient(alpha({PRIMARY}, .10), alpha({PRIMARY}, .10)); }
+entry.pg-entry.pg-cell.pg-ref { box-shadow: inset 0 0 0 2px #2f6fde; background-image: linear-gradient(alpha(#2f6fde, .10), alpha(#2f6fde, .10)); }
 entry.pg-entry.pg-cell.pg-sel { background-image: linear-gradient(alpha({PRIMARY}, .28), alpha({PRIMARY}, .28)); }
 entry.pg-entry.pg-cell:focus-within { box-shadow: inset 0 0 0 2px {PRIMARY}; }
 entry.pg-entry.pg-x-cell, entry.pg-entry.pg-x-cell:hover, entry.pg-entry.pg-x-cell:focus-within {
