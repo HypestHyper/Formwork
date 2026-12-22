@@ -1,0 +1,1084 @@
+{
+ "commit": "79195b017e6d70151337856c59e7d13d311d6630",
+ "entries": {
+  "af_ZA": {
+   "aff": [
+    4969,
+    "33348f4ed8e11a04f146edc79debd6c983d4cc2d"
+   ],
+   "dic": [
+    1214886,
+    "582bf75110080f296d1d597f27eb9c98d1ea5c2e"
+   ],
+   "path": "af_ZA/af_ZA"
+  },
+  "an_ES": {
+   "aff": [
+    541818,
+    "9b1dbb17e6cd4a135d6f29f0f4a4112dafae7eca"
+   ],
+   "dic": [
+    727798,
+    "e3eb186c6db05c43d3249845a038d6ac45823bdf"
+   ],
+   "path": "an_ES/an_ES"
+  },
+  "ar": {
+   "aff": [
+    86949,
+    "42285cff6415879518b46bd05ce9d89e4a30d153"
+   ],
+   "dic": [
+    7217161,
+    "3fc60d11d07d869c979e1b7c22d96453cb13fb67"
+   ],
+   "path": "ar/ar"
+  },
+  "as_IN": {
+   "aff": [
+    271,
+    "d7870e21959c22d88b293b51d10dd725c1264d0b"
+   ],
+   "dic": [
+    1912331,
+    "3c043cb93209d1dd5b37219276e3f1e667d07d38"
+   ],
+   "path": "as_IN/as_IN"
+  },
+  "be-official": {
+   "aff": [
+    184150,
+    "4c1aa6651e3e51cbc9835e69e62dd22e333afaaf"
+   ],
+   "dic": [
+    10607006,
+    "dd9de938f5d059e8478cc7ddf1dab65de2ab0e65"
+   ],
+   "path": "be_BY/be-official"
+  },
+  "bg_BG": {
+   "aff": [
+    58189,
+    "84e1bbb99c8a16980074db28c487621a9aa59272"
+   ],
+   "dic": [
+    1566331,
+    "0b19dc57f5b9934f3ba7c8b86caa0769dcbc436b"
+   ],
+   "path": "bg_BG/bg_BG"
+  },
+  "bn_BD": {
+   "aff": [
+    125422,
+    "969885f6f73bd6fe655979110238d4d20753c844"
+   ],
+   "dic": [
+    2237684,
+    "dbd9ff9e6899b9440a3d2b3d2aa933422321fbfd"
+   ],
+   "path": "bn_BD/bn_BD"
+  },
+  "bo": {
+   "aff": [
+    1706,
+    "f583723c1669f88aa09205c26e8e7562b63f04b8"
+   ],
+   "dic": [
+    4637,
+    "b8731ef0b40e752453378f00604bb00eeb2b7f02"
+   ],
+   "path": "bo/bo"
+  },
+  "br_FR": {
+   "aff": [
+    13544,
+    "b4cef0c1d8b28535dc5563ebc22f884ddd3a9dc4"
+   ],
+   "dic": [
+    3968237,
+    "f3d000ecae6962ed538750e280a5e08a7ae5e479"
+   ],
+   "path": "br_FR/br_FR"
+  },
+  "bs_BA": {
+   "aff": [
+    17468,
+    "196ab5e9d9f84eeb19904ef8794a87d0eeb88e33"
+   ],
+   "dic": [
+    339863,
+    "47e994509e95a049e98992fc663e5a66f6e88f85"
+   ],
+   "path": "bs_BA/bs_BA"
+  },
+  "ca": {
+   "aff": [
+    52471,
+    "bec76152f8d7e528a889b3689e6a63f3d30624bc"
+   ],
+   "dic": [
+    3086130,
+    "f781edfad28fa81201bc7f414ebece62846b0e61"
+   ],
+   "path": "ca/dictionaries/ca"
+  },
+  "ca-valencia": {
+   "aff": [
+    52680,
+    "e299925e1e53743229f6127bb0a3d4fee7cd8444"
+   ],
+   "dic": [
+    3091032,
+    "5de3c30f835dfbf0d84f92a20ba655621b7a5938"
+   ],
+   "path": "ca/dictionaries/ca-valencia"
+  },
+  "ckb": {
+   "aff": [
+    125024,
+    "df5601ab487784e5b9d43c1804638f77d36e2746"
+   ],
+   "dic": [
+    713467,
+    "989ea0341844e40893f713dde2b9b801782856ad"
+   ],
+   "path": "ckb/dictionaries/ckb"
+  },
+  "cs_CZ": {
+   "aff": [
+    111575,
+    "9ebd2c44607cb515a1f69d96c3215cd27ccb523c"
+   ],
+   "dic": [
+    3656362,
+    "eef8d834994a592926e0e2aed005f38beaed7deb"
+   ],
+   "path": "cs_CZ/cs_CZ"
+  },
+  "da_DK": {
+   "aff": [
+    82864,
+    "97b224bff19f29c702a3df1237444ca9a877547e"
+   ],
+   "dic": [
+    3894244,
+    "f5e6ca77405c2d0725c4ba0ecc3ae26f4204cb20"
+   ],
+   "path": "da_DK/da_DK"
+  },
+  "de_AT_frami": {
+   "aff": [
+    19068,
+    "9be547c4587d5c9dedd606d3c220ead41f786575"
+   ],
+   "dic": [
+    4359309,
+    "7858516abf677eca5deb8090050466047bb81f56"
+   ],
+   "path": "de/de_AT_frami"
+  },
+  "de_CH_frami": {
+   "aff": [
+    19068,
+    "1bccc156ea871ad7529906f2061f09747769672e"
+   ],
+   "dic": [
+    4358308,
+    "ea103c61bf42b5239e9ba824d962c491a5181a00"
+   ],
+   "path": "de/de_CH_frami"
+  },
+  "de_DE_frami": {
+   "aff": [
+    19067,
+    "12b9b584bd0806589bb499ae2967ae42b5cf87a6"
+   ],
+   "dic": [
+    4356903,
+    "3d02c29db21679f65331a1ba5bb068babbb5fb45"
+   ],
+   "path": "de/de_DE_frami"
+  },
+  "el_GR": {
+   "aff": [
+    15647,
+    "5d1c46c359b26ca4ce79ecb0ad5a33055664e40b"
+   ],
+   "dic": [
+    10125390,
+    "6e95b425672375218813f3d446372ae54e65710c"
+   ],
+   "path": "el_GR/el_GR"
+  },
+  "en_AU": {
+   "aff": [
+    3205,
+    "290acfe87caf0f7ef44cf04dba4cd3b3cf2dbc58"
+   ],
+   "dic": [
+    554336,
+    "c7e8ccb71535d1c854ee0ba71cf27cfc93ac48ba"
+   ],
+   "path": "en/en_AU"
+  },
+  "en_CA": {
+   "aff": [
+    3205,
+    "290acfe87caf0f7ef44cf04dba4cd3b3cf2dbc58"
+   ],
+   "dic": [
+    551583,
+    "8399e7ca1906e0f89f0fe4da5a05b67f4ccf787f"
+   ],
+   "path": "en/en_CA"
+  },
+  "en_GB": {
+   "aff": [
+    44158,
+    "9a084c73a41341c96ca25cb35d35aba8542d56f2"
+   ],
+   "dic": [
+    1230571,
+    "3237865eb11f85c34a650f18757c9c54f3d98bd3"
+   ],
+   "path": "en/en_GB"
+  },
+  "en_US": {
+   "aff": [
+    3205,
+    "290acfe87caf0f7ef44cf04dba4cd3b3cf2dbc58"
+   ],
+   "dic": [
+    551762,
+    "b41fd203e6daf76934db99dec6572a230516368a"
+   ],
+   "path": "en/en_US"
+  },
+  "en_ZA": {
+   "aff": [
+    43842,
+    "4929331c4d2e52110fdbc5c31cc5b0ed63b4c5e7"
+   ],
+   "dic": [
+    998279,
+    "b21796b381fe54063796a3b57ac88f3145d7f476"
+   ],
+   "path": "en/en_ZA"
+  },
+  "eo": {
+   "aff": [
+    19129,
+    "aa9d4c3fd54a6bee943d0f10ac05fc7645429eac"
+   ],
+   "dic": [
+    377989,
+    "eb21e2ad0c89df2afb305b9999a8a97527195231"
+   ],
+   "path": "eo/eo"
+  },
+  "es_AR": {
+   "aff": [
+    171527,
+    "47abbea470d6833f167bbef45fdfc069798f2d98"
+   ],
+   "dic": [
+    707817,
+    "29b1759a105c35f8a701b0411b7c46368450448f"
+   ],
+   "path": "es/es_AR"
+  },
+  "es_BO": {
+   "aff": [
+    162395,
+    "166b7c3219494e3c9d890fc3c90c519b09c0989f"
+   ],
+   "dic": [
+    702886,
+    "7dd6700d1c4e04cd347bac6b7b636ea328fb2934"
+   ],
+   "path": "es/es_BO"
+  },
+  "es_CL": {
+   "aff": [
+    162395,
+    "166b7c3219494e3c9d890fc3c90c519b09c0989f"
+   ],
+   "dic": [
+    705568,
+    "c6a97dbb763423b1f0b70f4a82396479dc38bf63"
+   ],
+   "path": "es/es_CL"
+  },
+  "es_CO": {
+   "aff": [
+    160081,
+    "7006bd57f81057ca2a372a6476b9251a9af9baeb"
+   ],
+   "dic": [
+    751422,
+    "a964745f64f1f6b1294cfc801207478b007bf296"
+   ],
+   "path": "es/es_CO"
+  },
+  "es_CR": {
+   "aff": [
+    162395,
+    "166b7c3219494e3c9d890fc3c90c519b09c0989f"
+   ],
+   "dic": [
+    700936,
+    "1db3bd51307d40912ce0b047b3c4c4e2dda626ed"
+   ],
+   "path": "es/es_CR"
+  },
+  "es_CU": {
+   "aff": [
+    162395,
+    "166b7c3219494e3c9d890fc3c90c519b09c0989f"
+   ],
+   "dic": [
+    702808,
+    "883b1c603b2bd2bb28cde446ec636fc1de2f3af4"
+   ],
+   "path": "es/es_CU"
+  },
+  "es_DO": {
+   "aff": [
+    162395,
+    "166b7c3219494e3c9d890fc3c90c519b09c0989f"
+   ],
+   "dic": [
+    699651,
+    "fe4f9f3d446e5ade8665affee25b7ae7014c8f1b"
+   ],
+   "path": "es/es_DO"
+  },
+  "es_EC": {
+   "aff": [
+    162395,
+    "166b7c3219494e3c9d890fc3c90c519b09c0989f"
+   ],
+   "dic": [
+    701539,
+    "e100469c7cf75f6a0d313090e71cd3f2069e8cd4"
+   ],
+   "path": "es/es_EC"
+  },
+  "es_ES": {
+   "aff": [
+    169202,
+    "8ece2647bffe4e36f5deaf38f1a40e7452e9edf6"
+   ],
+   "dic": [
+    715989,
+    "4a1b9b29175abc663949c16aacd5650475cc4f85"
+   ],
+   "path": "es/es_ES"
+  },
+  "es_GQ": {
+   "aff": [
+    171524,
+    "410df2287a06cf30af8e5d8f9b3ada29bd01dcfc"
+   ],
+   "dic": [
+    835304,
+    "1ebe40e99e2424a49eb7b2a5259c6d5878b54a4c"
+   ],
+   "path": "es/es_GQ"
+  },
+  "es_GT": {
+   "aff": [
+    162395,
+    "d7f251cd3671d05d92ad9a99d44e3c6d04bd06b3"
+   ],
+   "dic": [
+    700565,
+    "3e185112ce60c30fa24dd7eab38854f1d9ad2039"
+   ],
+   "path": "es/es_GT"
+  },
+  "es_HN": {
+   "aff": [
+    162395,
+    "166b7c3219494e3c9d890fc3c90c519b09c0989f"
+   ],
+   "dic": [
+    702581,
+    "5344a6cf425e42935c0018a73baa3d2fafd994a2"
+   ],
+   "path": "es/es_HN"
+  },
+  "es_MX": {
+   "aff": [
+    160081,
+    "e8fc101aabecedfa1423da4d51a2f620eee46762"
+   ],
+   "dic": [
+    723507,
+    "60fbc98976417a58bae2a74b1fb95d747f963614"
+   ],
+   "path": "es/es_MX"
+  },
+  "es_NI": {
+   "aff": [
+    162395,
+    "166b7c3219494e3c9d890fc3c90c519b09c0989f"
+   ],
+   "dic": [
+    701487,
+    "4a611b9fc9844ed224beb010ef03d02b48a5b64b"
+   ],
+   "path": "es/es_NI"
+  },
+  "es_PA": {
+   "aff": [
+    162395,
+    "166b7c3219494e3c9d890fc3c90c519b09c0989f"
+   ],
+   "dic": [
+    700221,
+    "f0ea34f296376586625053f5586c2c61e93fcb0f"
+   ],
+   "path": "es/es_PA"
+  },
+  "es_PE": {
+   "aff": [
+    160081,
+    "e8fc101aabecedfa1423da4d51a2f620eee46762"
+   ],
+   "dic": [
+    715404,
+    "e67af62a78d8403a50179a4732596756e05b9d58"
+   ],
+   "path": "es/es_PE"
+  },
+  "es_PH": {
+   "aff": [
+    171524,
+    "410df2287a06cf30af8e5d8f9b3ada29bd01dcfc"
+   ],
+   "dic": [
+    797554,
+    "c0f65a80787721a638f75a331c76bc722c20e0db"
+   ],
+   "path": "es/es_PH"
+  },
+  "es_PR": {
+   "aff": [
+    162395,
+    "166b7c3219494e3c9d890fc3c90c519b09c0989f"
+   ],
+   "dic": [
+    699760,
+    "4da6c9876035a22a55b536b2df840eb74802b146"
+   ],
+   "path": "es/es_PR"
+  },
+  "es_PY": {
+   "aff": [
+    162395,
+    "166b7c3219494e3c9d890fc3c90c519b09c0989f"
+   ],
+   "dic": [
+    700375,
+    "d21d98551cd34ba08b247d6caf55b737ea03b266"
+   ],
+   "path": "es/es_PY"
+  },
+  "es_SV": {
+   "aff": [
+    162395,
+    "166b7c3219494e3c9d890fc3c90c519b09c0989f"
+   ],
+   "dic": [
+    700941,
+    "47cdc64d95f30cec9fce13c033e979ea9b97e9af"
+   ],
+   "path": "es/es_SV"
+  },
+  "es_US": {
+   "aff": [
+    171524,
+    "410df2287a06cf30af8e5d8f9b3ada29bd01dcfc"
+   ],
+   "dic": [
+    696235,
+    "ad0c81ddefa64af750a6279ddb56e7676e114a88"
+   ],
+   "path": "es/es_US"
+  },
+  "es_UY": {
+   "aff": [
+    162371,
+    "830666f27e284dbb58fcf02e08028ca992d81add"
+   ],
+   "dic": [
+    702491,
+    "e12a18218d4085b52774ba29b7f367c713dfc810"
+   ],
+   "path": "es/es_UY"
+  },
+  "es_VE": {
+   "aff": [
+    160081,
+    "e8fc101aabecedfa1423da4d51a2f620eee46762"
+   ],
+   "dic": [
+    704472,
+    "16f99378d884d32dfec0c93ea429f396be8ffce0"
+   ],
+   "path": "es/es_VE"
+  },
+  "et_EE": {
+   "aff": [
+    236336,
+    "303980f77944bbadc87b2ff3aa422764c98fafb0"
+   ],
+   "dic": [
+    4383841,
+    "639e86962a4a892768b3f53bf3e9ceb2f180f418"
+   ],
+   "path": "et_EE/et_EE"
+  },
+  "fa-IR": {
+   "aff": [
+    5439,
+    "35f26b106baec21af94e7e9a62867ab607f4999e"
+   ],
+   "dic": [
+    2575990,
+    "a9de32bc9833896f47f8b6fc82691ee710252ea2"
+   ],
+   "path": "fa_IR/fa-IR"
+  },
+  "fr": {
+   "aff": [
+    199870,
+    "bc5cee894fa19d37c10b65192128677fbbc68ccb"
+   ],
+   "dic": [
+    1236490,
+    "fdb058b940dbb690ac17c0c8e231497d678d216e"
+   ],
+   "path": "fr_FR/dictionaries/fr"
+  },
+  "gd_GB": {
+   "aff": [
+    8228,
+    "bb6a63b02a87643961df97ff0553c46b0448f1d9"
+   ],
+   "dic": [
+    4806682,
+    "c5e8eb419c3cd2b8c4f085e8272453d727ed3105"
+   ],
+   "path": "gd_GB/gd_GB"
+  },
+  "gl_ES": {
+   "aff": [
+    1163541,
+    "6af2e365c9a13fbebe12ae66495da8585767426a"
+   ],
+   "dic": [
+    8325262,
+    "d707bfc8741e52a6932cc9f0e1fe6c161fbdf2ec"
+   ],
+   "path": "gl/gl_ES"
+  },
+  "gu_IN": {
+   "aff": [
+    174,
+    "201a8688d0fbcd0b7981cb84b4688e3c04bab82d"
+   ],
+   "dic": [
+    3792870,
+    "1f88a0834f1355d00bafc6ab44546f3864954421"
+   ],
+   "path": "gu_IN/gu_IN"
+  },
+  "gug": {
+   "aff": [
+    154,
+    "0a6c117cc1a9d9bd776ed26a093828263cfd9b72"
+   ],
+   "dic": [
+    33689,
+    "4ed87976a2de3171ddf96049ffa7a23b2189ffcc"
+   ],
+   "path": "gug/gug"
+  },
+  "he_IL": {
+   "aff": [
+    78883,
+    "eaaa52e2eb54a0426d8f14491b4623757101733b"
+   ],
+   "dic": [
+    7796259,
+    "1893d41682b72b53f328021f4a9563e5b06f1c09"
+   ],
+   "path": "he_IL/he_IL"
+  },
+  "hi_IN": {
+   "aff": [
+    12671,
+    "6fca3ed326ab982de207ae120efc1659fc90d093"
+   ],
+   "dic": [
+    5004835,
+    "146545b06232a3fbd241f5709e999e29062bfa47"
+   ],
+   "path": "hi_IN/hi_IN"
+  },
+  "hr_HR": {
+   "aff": [
+    95802,
+    "3e9131271e063e5e41a2f14a93fa91c0eab6ef64"
+   ],
+   "dic": [
+    731819,
+    "050409744d22ee4dc7f1f83afa2f49b076f80bad"
+   ],
+   "path": "hr_HR/hr_HR"
+  },
+  "hu_HU": {
+   "aff": [
+    2316267,
+    "b808cb467449684a642b631a205ecbddc9dc8e1c"
+   ],
+   "dic": [
+    1786144,
+    "a39532ed2967a62ee6218c8e363fb97642a3a472"
+   ],
+   "path": "hu_HU/hu_HU"
+  },
+  "id_ID": {
+   "aff": [
+    15274,
+    "6b1b68cdc83246434c2c87358dbd56470c26b17a"
+   ],
+   "dic": [
+    453700,
+    "b7dbe8e70d11262536d56d710a9072b6e186084a"
+   ],
+   "path": "id/id_ID"
+  },
+  "is": {
+   "aff": [
+    309734,
+    "888cc1a5adfdd8f9460851c129d80d3a58771bba"
+   ],
+   "dic": [
+    2454138,
+    "e17932e4e8dbd2dc401d20aba15f53ef2de697fa"
+   ],
+   "path": "is/is"
+  },
+  "it_IT": {
+   "aff": [
+    70054,
+    "33baffde761b2e2ca2fe9b3bcf54d928b29f3cd4"
+   ],
+   "dic": [
+    1295083,
+    "bb7549a2819ffd722ea7ff3509c56e7316ae84f0"
+   ],
+   "path": "it_IT/it_IT"
+  },
+  "kmr_Latn": {
+   "aff": [
+    5500,
+    "502c19dc60989f443938f7210e6dc64509f540e4"
+   ],
+   "dic": [
+    41578,
+    "087d93414b0cf4a4c5af1d79fbea98be8a28e325"
+   ],
+   "path": "kmr_Latn/kmr_Latn"
+  },
+  "kn_IN": {
+   "aff": [
+    9374,
+    "fba392988626691a70022ec0d484cdd7ff2db3be"
+   ],
+   "dic": [
+    94099,
+    "fbb58a6fc0b0d02f9fcc03f1a697f82c7b047a4f"
+   ],
+   "path": "kn_IN/kn_IN"
+  },
+  "ko_KR": {
+   "aff": [
+    11094418,
+    "07da872819098044aca77f45f77028bf3781d3b8"
+   ],
+   "dic": [
+    2864524,
+    "88ba338618c7ab5d3128bff77f6b8706ddc1d87a"
+   ],
+   "path": "ko_KR/ko_KR"
+  },
+  "lij_IT": {
+   "aff": [
+    29638,
+    "b43b189456ca8f8e324cc64d1c171e192fb13ee4"
+   ],
+   "dic": [
+    535959,
+    "e7c53529b15534f8500ee2894f97860b880f1af6"
+   ],
+   "path": "lij_IT/lij_IT"
+  },
+  "lo_LA": {
+   "aff": [
+    10,
+    "979e3c22848ef7ff29a867191ddafaacbc4d4fbc"
+   ],
+   "dic": [
+    671495,
+    "839675812444d1e68e235edecc606166c5ac69be"
+   ],
+   "path": "lo_LA/lo_LA"
+  },
+  "lt": {
+   "aff": [
+    99714,
+    "29cdfc05350e4e9fa5a6f72358792db5c8735a0b"
+   ],
+   "dic": [
+    1181184,
+    "31af587645d2ad1d1e1f3718bc88203cb2dd996e"
+   ],
+   "path": "lt_LT/lt"
+  },
+  "lv_LV": {
+   "aff": [
+    130475,
+    "ad29c4cee3d2e3a5731bf23a249273d45e692d5c"
+   ],
+   "dic": [
+    1844831,
+    "fcdad2047aea7fd27914490ff73ccba90878680b"
+   ],
+   "path": "lv_LV/lv_LV"
+  },
+  "mn_MN": {
+   "aff": [
+    519162,
+    "0389df5bd5cb99db9916186a83c7c116575fc7cd"
+   ],
+   "dic": [
+    18075185,
+    "1a4c7880d43a294696eb0e7b98cecf6d9e04afe5"
+   ],
+   "path": "mn_MN/mn_MN"
+  },
+  "mr_IN": {
+   "aff": [
+    30158,
+    "047cf17415d0c59b8b40e0dad7d09f8354e341c7"
+   ],
+   "dic": [
+    1036511,
+    "0f03f896cdd85fddaf0329fba523f9c7cbf23a75"
+   ],
+   "path": "mr_IN/mr_IN"
+  },
+  "nb_NO": {
+   "aff": [
+    17382,
+    "33ec7dfa33e3ee3528a469ec07e817d1a504a3b6"
+   ],
+   "dic": [
+    9336265,
+    "761ead5428d126099bbb8c4e3522a15a6249aa40"
+   ],
+   "path": "no/nb_NO"
+  },
+  "ne_NP": {
+   "aff": [
+    14162,
+    "a3adc577d3117e95c073892d0b187f5c9c9d31be"
+   ],
+   "dic": [
+    874372,
+    "074a083cd85a458cd53653600b1438b3e40e750b"
+   ],
+   "path": "ne_NP/ne_NP"
+  },
+  "nl_NL": {
+   "aff": [
+    46557,
+    "28c160b72e6e6779d910d91e105a3df9b26f79c3"
+   ],
+   "dic": [
+    2488246,
+    "444fd9c6243b0e4c873786f32e086fd9ed0a6075"
+   ],
+   "path": "nl_NL/nl_NL"
+  },
+  "nn_NO": {
+   "aff": [
+    13616,
+    "561b8e48e5adc290a4232abd7f0251b42d65fdf4"
+   ],
+   "dic": [
+    6467674,
+    "166c3a7b254a0f42a230549e358ddfce5ed582a8"
+   ],
+   "path": "no/nn_NO"
+  },
+  "oc_FR": {
+   "aff": [
+    21385,
+    "0f99aacb42a9a836c36c8f1698828a5adff4953b"
+   ],
+   "dic": [
+    2766428,
+    "18d63d0fc1bfc61bb7127c835220291ab3ab7eeb"
+   ],
+   "path": "oc_FR/oc_FR"
+  },
+  "or_IN": {
+   "aff": [
+    30535,
+    "d319ac7c9d95b34b58da34d0e44829b3e5e8ab40"
+   ],
+   "dic": [
+    21458,
+    "6d99fd941aaa62590954e81f607cdc6265c88337"
+   ],
+   "path": "or_IN/or_IN"
+  },
+  "pa_IN": {
+   "aff": [
+    2513,
+    "7dc4e17b11394bb6522c8e1cfcac9bff0b5b7426"
+   ],
+   "dic": [
+    37108,
+    "215d762387adcec0af9c6eb3f4de65fab4cb1e4c"
+   ],
+   "path": "pa_IN/pa_IN"
+  },
+  "pl_PL": {
+   "aff": [
+    257542,
+    "a57905a9ca3473313613322c05ed63ea75f11839"
+   ],
+   "dic": [
+    5252096,
+    "0a6df9f690a40c87269eb2b1863f06741129d15a"
+   ],
+   "path": "pl_PL/pl_PL"
+  },
+  "pt_BR": {
+   "aff": [
+    979792,
+    "4664ad6fc893e5683c1140eab8c1e1faeca802d3"
+   ],
+   "dic": [
+    4477695,
+    "849c1dcaf873e72e364f7a64b6f1f2a679bbb097"
+   ],
+   "path": "pt_BR/pt_BR"
+  },
+  "pt_PT": {
+   "aff": [
+    95089,
+    "ef6aaf55ccc2cfba2948cf5a92eb5f4849634c12"
+   ],
+   "dic": [
+    1485977,
+    "2b6da831cdf48eeb3df605ad2841732ef5f13981"
+   ],
+   "path": "pt_PT/pt_PT"
+  },
+  "ro_RO": {
+   "aff": [
+    55195,
+    "757892ee0d74c778cedebfdd2a07ef135ddd3e7b"
+   ],
+   "dic": [
+    2202394,
+    "1a843e14aaa3458b6550a06567d648749903293c"
+   ],
+   "path": "ro/ro_RO"
+  },
+  "ru_RU": {
+   "aff": [
+    71236,
+    "b6bef6d261914c579542b59c89dd03b83ae5927c"
+   ],
+   "dic": [
+    3473191,
+    "e5cfd3614c2303be12da481198b5d914e592da9c"
+   ],
+   "path": "ru_RU/ru_RU"
+  },
+  "sa_IN": {
+   "aff": [
+    7394,
+    "16e694609510c8dff0a745ff668fedaea94706e7"
+   ],
+   "dic": [
+    15529706,
+    "39cdaa4cbeb396cdbf4aa3f88e8460ddfff61382"
+   ],
+   "path": "sa_IN/sa_IN"
+  },
+  "si_LK": {
+   "aff": [
+    197175,
+    "aba49c35e78a5fd341479c2a27ba5723b11395f9"
+   ],
+   "dic": [
+    851377,
+    "11a46f977ddc4b342ac0df7a30d4dc5eb48565d2"
+   ],
+   "path": "si_LK/si_LK"
+  },
+  "sk_SK": {
+   "aff": [
+    225271,
+    "a1a9eaab1e519059c4c4667486805bbbf2d6144b"
+   ],
+   "dic": [
+    3362212,
+    "7ce548b22afc2644a1e5f16b830e71ac147070b6"
+   ],
+   "path": "sk_SK/sk_SK"
+  },
+  "sl_SI": {
+   "aff": [
+    14730,
+    "9f2397ee45c3343d2da8a973490cf2bbb6848a1a"
+   ],
+   "dic": [
+    2967766,
+    "6a3ce6bd62cd017a731c47492fb5cd81fb136e38"
+   ],
+   "path": "sl_SI/sl_SI"
+  },
+  "sq_AL": {
+   "aff": [
+    7764,
+    "62978266524af9304e2c296b3ef76521b0338fd4"
+   ],
+   "dic": [
+    2726785,
+    "f52338bef93ac732f8a77f8e9201372526caf8ef"
+   ],
+   "path": "sq_AL/sq_AL"
+  },
+  "sr": {
+   "aff": [
+    901060,
+    "4d34e90c5cc2f540de81868024178f1c00148b50"
+   ],
+   "dic": [
+    5878745,
+    "428c7492fc867827733e9c5df29eab419efed167"
+   ],
+   "path": "sr/sr"
+  },
+  "sr-Latn": {
+   "aff": [
+    684540,
+    "73cfaf094c12292cdcdcbc1daa536169a4901985"
+   ],
+   "dic": [
+    3817505,
+    "f876334232b1bc5bcee737cefb395ffa4e2220a8"
+   ],
+   "path": "sr/sr-Latn"
+  },
+  "sv_FI": {
+   "aff": [
+    18583,
+    "7dd3ebfecb88db77f5018b92bde6eeb7ed91909f"
+   ],
+   "dic": [
+    2339367,
+    "2ca5343a3f5c6075b171a7722b9388ba5b11eb51"
+   ],
+   "path": "sv_SE/dictionaries/sv_FI"
+  },
+  "sv_SE": {
+   "aff": [
+    18582,
+    "e92dc32f272a6dda7adec0e06e1457e11e7ee9a3"
+   ],
+   "dic": [
+    3938932,
+    "5dc894a20218a96c12ba64e6a3ee3c007efac1d3"
+   ],
+   "path": "sv_SE/dictionaries/sv_SE"
+  },
+  "sw_TZ": {
+   "aff": [
+    974,
+    "c1371abd05488f2d4f7dd27c35da5939a75dbbb7"
+   ],
+   "dic": [
+    630844,
+    "228cb40b9eca1fbaade783ba04e48a5a5963809a"
+   ],
+   "path": "sw_TZ/sw_TZ"
+  },
+  "ta_IN": {
+   "aff": [
+    12114,
+    "985b2107110dd6bff12e6321956053afdbb168ff"
+   ],
+   "dic": [
+    2422307,
+    "95af60d3f9accc163587d96c5640b5853f470854"
+   ],
+   "path": "ta_IN/ta_IN"
+  },
+  "te_IN": {
+   "aff": [
+    160,
+    "148aca62107fa52eb2f8f2671e5ba2a6bd0724d8"
+   ],
+   "dic": [
+    3402272,
+    "cfed8626ecbd39e0ccd694c685d9fa4c34c33f2b"
+   ],
+   "path": "te_IN/te_IN"
+  },
+  "tr_TR": {
+   "aff": [
+    2283891,
+    "975fb9eb39d1759d2a6fe5bc358b6a9ad22d41e9"
+   ],
+   "dic": [
+    36136702,
+    "341ed7c918b9b2a53db363a880ba897209e4d0fc"
+   ],
+   "path": "tr_TR/tr_TR"
+  },
+  "uk_UA": {
+   "aff": [
+    211759,
+    "2a604054953b9997b1b7250427fb244736a1c66b"
+   ],
+   "dic": [
+    8919324,
+    "ff848bbb610332bec2fa867f91d7489154c3585d"
+   ],
+   "path": "uk_UA/uk_UA"
+  },
+  "vi_VN": {
+   "aff": [
+    788,
+    "fd69df8a9e1b37865c3e31bc7b1786640ed2ee51"
+   ],
+   "dic": [
+    39852,
+    "d9395e9b75c613a830cb5a360e5932ab03d97c4c"
+   ],
+   "path": "vi/vi_VN"
+  }
+ },
+ "repo": "LibreOffice/dictionaries"
+}

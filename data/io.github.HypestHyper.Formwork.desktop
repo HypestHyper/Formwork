@@ -1,0 +1,13 @@
+[Desktop Entry]
+Type=Application
+Name=Formwork
+GenericName=Forms and documents
+Comment=Build, fill, search and print standardized documents
+Exec=formwork %F
+Icon=io.github.HypestHyper.Formwork
+Terminal=false
+Categories=Office;WordProcessor;Viewer;
+Keywords=form;template;table;pdf;scan;ocr;print;letterhead;
+MimeType=application/pdf;image/png;image/jpeg;image/tiff;
+StartupNotify=true
+DBusActivatable=false

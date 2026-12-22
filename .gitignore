@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+*.egg-info/
+.pytest_cache/
+dist/
+build/
+.devdata/
+.coverage
+htmlcov/
+
+# the real filled form used for local import testing (personal data: never commit)
+Screenshot_*
+
+# local tool files
+.token-savior-cache.json
+CLAUDE.md

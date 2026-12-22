@@ -1,0 +1,31 @@
+[project]
+name = "formwork"
+version = "0.1.0"
+description = "Build, fill, search and print standardized documents"
+requires-python = ">=3.11"
+license = "GPL-3.0-or-later"
+license-files = ["LICENSE"]
+dependencies = []
+
+[project.optional-dependencies]
+pdf = ["weasyprint", "pypdf"]  # pypdf: the PDF editor (page order, form filling, merging)
+import = ["pillow"]  # picture -> editable form
+dev = ["pytest", "pypdf"]
+
+[project.scripts]
+formwork = "formwork.ui.app:main"
+
+[build-system]
+requires = ["setuptools>=77"]  # SPDX licence string
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["formwork*"]
+
+[tool.setuptools.package-data]
+"formwork.ui" = ["data/*", "data/fonts/*"]
+"formwork.spelling" = ["data/*.json"]
+"formwork" = ["locale/*/LC_MESSAGES/*.mo"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

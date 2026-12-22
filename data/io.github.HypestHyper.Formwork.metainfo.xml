@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>io.github.HypestHyper.Formwork</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>GPL-3.0-or-later</project_license>
+  <name>Formwork</name>
+  <summary>Build, fill, search and print standardized documents</summary>
+  <developer id="io.github.hypesthyper">
+    <name>HypestHyper</name>
+  </developer>
+  <description>
+    <p>
+      Formwork makes the paperwork you fill in again and again: forms, classroom tests, tables with
+      formulas and letterheads. Print them blank to write on, or filled in with computed totals.
+    </p>
+    <ul>
+      <li>A page editor with tables that calculate, like a spreadsheet</li>
+      <li>Templates with header, footer, logo, page numbers and binding marks</li>
+      <li>Turn a photo or scan of a paper form into an editable copy</li>
+      <li>A PDF editor: comment, fill and sign, reorder pages, protect</li>
+      <li>Full-text search over documents and scans, with OCR</li>
+    </ul>
+  </description>
+  <launchable type="desktop-id">io.github.HypestHyper.Formwork.desktop</launchable>
+  <screenshots>
+    <screenshot type="default">
+      <caption>A form with a letterhead, a table that calculates, and the print preview</caption>
+      <image>https://raw.githubusercontent.com/HypestHyper/Formwork/main/docs/screenshots/main-light.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>Table tools: formulas and totals</caption>
+      <image>https://raw.githubusercontent.com/HypestHyper/Formwork/main/docs/screenshots/table.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>Export a filled form, or a blank one to write on</caption>
+      <image>https://raw.githubusercontent.com/HypestHyper/Formwork/main/docs/screenshots/export.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>Text wrapping around a picture and a shape with its own text</caption>
+      <image>https://raw.githubusercontent.com/HypestHyper/Formwork/main/docs/screenshots/shapes.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>The PDF editor</caption>
+      <image>https://raw.githubusercontent.com/HypestHyper/Formwork/main/docs/screenshots/pdf.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>The dark style</caption>
+      <image>https://raw.githubusercontent.com/HypestHyper/Formwork/main/docs/screenshots/main-dark.png</image>
+    </screenshot>
+  </screenshots>
+  <url type="homepage">https://github.com/HypestHyper/Formwork</url>
+  <url type="bugtracker">https://github.com/HypestHyper/Formwork/issues</url>
+  <content_rating type="oars-1.1"/>
+  <supports>
+    <control>pointing</control>
+    <control>keyboard</control>
+  </supports>
+  <requires>
+    <display_length compare="ge">360</display_length>
+  </requires>
+  <provides>
+    <binary>formwork</binary>
+  </provides>
+  <releases>
+    <release version="0.1.0" date="2026-12-22">
+      <description><p>First release.</p></description>
+    </release>
+  </releases>
+</component>
