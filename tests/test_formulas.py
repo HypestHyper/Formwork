@@ -105,6 +105,7 @@ def test_ro_function_names_evaluate():
     canon = canonicalize("=SUMA(A1;B1)", RO)
     assert canon == "=SUM(A1,B1)"
     assert parse(canon) is not None
+    assert canonicalize("=DACĂ(A1>1;NUMĂRĂ(B1:B3);ŞI(1;1))", RO) == "=IF(A1>1,COUNT(B1:B3),AND(1,1))"  # typed with accents
 
 
 def test_number_formatting_parsing():

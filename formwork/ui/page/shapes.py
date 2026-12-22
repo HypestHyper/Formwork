@@ -22,9 +22,9 @@ from ..icons import icon
 from .sheet import menu_key, pointer_delta, popover_menu
 from ...i18n import _
 
-TOOLS = (("circle", _("Circle"), "add_circle", _("Drag to size the circle")),
+TOOLS = (("circle", _("Circle"), "radio_button_unchecked", _("Drag to size the circle")),
          ("rectangle", _("Rectangle"), "crop_square", _("Drag from one corner to the other")),
-         ("ellipse", _("Ellipse"), "add_circle", _("Drag across the area the ellipse fills")),
+         ("ellipse", _("Ellipse"), "egg", _("Drag across the area the ellipse fills")),
          ("corners", _("Corner by corner"), "edit", _("Click each corner; click the first one again, or press Enter, to finish")),
          ("freehand", _("Pen"), "draw", _("Hold the button and draw the outline")))
 CLOSE_MM = 4.0  # a click this near the first corner closes the shape

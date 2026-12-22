@@ -184,3 +184,5 @@ sell
 data_table
 aspect_ratio
 fullscreen
+egg
+radio_button_unchecked

@@ -88,6 +88,11 @@ class EditorView(Gtk.Box):
         self._count_timer = 0
         self._ctx = self._make_ctx()
         self.is_block = isinstance(session, BlockSession)  # a saved block on a page of its own
+        # the last text field with the cursor: a ribbon menu takes the focus as it opens, before it can ask
+        self._last_text: Gtk.Widget | None = None
+        self._focus_watch = (None, 0)
+        self.connect("map", self._watch_focus)
+        self.connect("unmap", self._unwatch_focus)
 
         self.ribbon = self._build_ribbon()
         self.append(self.ribbon)
@@ -299,7 +304,7 @@ class EditorView(Gtk.Box):
                 (_("Symbol"), "special_character", _("Type a symbol where the cursor is: © € ° ± × → ✓ …"), self._symbol_menu)):
             pop = Gtk.Popover()
             # what had the cursor before the menu took the focus, to type into it afterwards
-            pop.connect("show", lambda p, b=build: (setattr(self, "_typing_in", self._text_focus),
+            pop.connect("show", lambda p, b=build: (setattr(self, "_typing_in", self._text_focus or self._last_text),
                                                     setattr(self, "_typing_at", self.canvas._cursor()), p.set_child(b(p))))
             ins.add(big_menu_button(label, ic, pop, tooltip=tip))
         hf = r.add_group("insert-hf", _("Header & footer"))
@@ -334,7 +339,7 @@ class EditorView(Gtk.Box):
         bg = r.add_group("background", _("Page background"))
         for label, ic, tip, build in (
                 (_("Watermark"), "water_drop", _("Faint words across every page: DRAFT, CONFIDENTIAL, …"), self._watermark_menu),
-                (_("Page color"), "palette", _("A light colour behind the whole page"), self._color_menu),
+                (_("Page colour"), "palette", _("A light colour behind the whole page"), self._color_menu),
                 (_("Page borders"), "border_outer", _("A line round every page"), self._border_menu)):
             pop = Gtk.Popover()
             pop.connect("show", lambda p, b=build: p.set_child(b(p)))
@@ -453,6 +458,21 @@ class EditorView(Gtk.Box):
         if focus is None or not focus.activate_action(f"clipboard.{action}", None):
             self.toast(_("Click in the text first") if action == "paste" else _("Select some text first"))
 
+    def _watch_focus(self, *_a) -> None:
+        root = self.get_root()
+        if root is not None and self._focus_watch[0] is None:
+            self._focus_watch = (root, root.connect("notify::focus-widget", self._note_focus))
+
+    def _unwatch_focus(self, *_a) -> None:
+        root, handler = self._focus_watch
+        if root is not None:
+            root.disconnect(handler)
+        self._focus_watch = (None, 0)
+
+    def _note_focus(self, *_a) -> None:
+        if self._text_focus is not None:
+            self._last_text = self._text_focus
+
     @property
     def _text_focus(self) -> Gtk.Widget | None:
         root = self.get_root()
@@ -469,15 +489,19 @@ class EditorView(Gtk.Box):
         if w is None or w.get_root() is None:
             self.toast(_("Click in the text first"))
             return
-        w.grab_focus()
         if isinstance(w, Gtk.TextView):
+            w.grab_focus()
             buf = w.get_buffer()
             buf.delete_selection(True, True)
             buf.insert_at_cursor(text)
         else:
-            w.delete_selection()
-            pos = w.insert_text(text, w.get_position())
-            w.set_position(pos)
+            sel, pos = w.get_selection_bounds(), w.get_position()
+            # plain grab_focus() selects the whole field, and the text would replace it
+            (w.grab_focus_without_selecting if hasattr(w, "grab_focus_without_selecting") else w.grab_focus)()
+            if sel:
+                w.delete_text(*sel)
+                pos = sel[0]
+            w.set_position(w.insert_text(text, pos))
 
     def _menu_rows(self, pop: Gtk.Popover, items: list[tuple[str, str]]) -> Gtk.Widget:
         box = Gtk.Box(orientation=Gtk.Orientation.VERTICAL, margin_top=4, margin_bottom=4)

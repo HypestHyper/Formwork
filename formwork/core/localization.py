@@ -6,6 +6,7 @@ A Locale only affects what the user types and sees.
 
 from __future__ import annotations
 
+import unicodedata
 from dataclasses import dataclass, field
 from decimal import ROUND_HALF_UP, Decimal, InvalidOperation
 
@@ -30,11 +31,15 @@ class Locale:
         return self.functions.get(canonical, canonical)
 
     def canonical_function(self, local: str) -> str:
-        up = local.upper()
+        up = _plain(local.upper())  # DACĂ typed with its accent is DACA
         for canon, loc in self.functions.items():
-            if loc.upper() == up:
+            if _plain(loc.upper()) == up:
                 return canon
-        return up
+        return local.upper()
+
+
+def _plain(name: str) -> str:
+    return "".join(ch for ch in unicodedata.normalize("NFKD", name) if not unicodedata.combining(ch))
 
 
 locales: Registry[Locale] = Registry("locale")

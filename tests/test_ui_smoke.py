@@ -165,6 +165,25 @@ def test_table_edit_recalculates_and_formula_bar(app):
     assert block.rows[0][3] == "=SUM(B1:C1)" and te._helper is not None
 
 
+def test_insert_symbol_types_into_the_table_cell_that_had_the_cursor(app):
+    win, te = _table_editor(app)
+    view = win.view
+    cell = te.cells[(1, 0)]
+    cell.grab_focus()
+    before = cell.get_text()
+    cell.set_position(-1)
+    pump()
+    symbol = next(m for m in _widgets(view.ribbon, Gtk.MenuButton) if m.get_tooltip_text() and "©" in m.get_tooltip_text())
+    symbol.popup()  # the menu takes the focus as it opens
+    pump(0.2)
+    euro = next(b for b in _widgets(symbol.get_popover(), Gtk.Button) if b.get_label() == "€")
+    euro.emit("clicked")
+    pump(0.2)
+    assert cell.get_text() == before + "€"
+    cell.set_text(before)
+    pump()
+
+
 def test_localized_formula_typing_is_stored_canonically(app):
     win, te = _table_editor(app)
     tot = te.cells[(None, 1)]

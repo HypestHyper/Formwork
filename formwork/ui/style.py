@@ -34,6 +34,7 @@ windowcontrols button image { padding: 0; background: none; }
 .app-title { font-size: 16px; font-weight: 700; }
 .display { font-size: 28px; font-weight: 700; }
 .title { font-size: 22px; font-weight: 700; }
+row .title { font-size: inherit; font-weight: inherit; }  /* list row names stay body text */
 .heading { font-size: 16px; font-weight: 700; }
 .body { font-size: 14px; }
 .small { font-size: 14px; }
@@ -184,11 +185,12 @@ textview.pg-text { background: transparent; color: #000000; padding: 1px 3px; ma
 /* (the negative margin: text wraps at the printed width, not 6px short of it) */
 textview.pg-text:hover { background-color: rgba(0,0,0,.035); }
 textview.pg-text:focus-within { background-color: alpha({PRIMARY}, .10); }
-.pg-placeholder { color: rgba(0,0,0,.38); padding: 1px 4px; }
+.pg-placeholder, .pg-paper label.pg-placeholder { color: rgba(0,0,0,.38); padding: 1px 4px; }  /* not the paper's black */
 .pg-block { border-radius: 3px; }
 .pg-block:hover { outline: 1px dashed rgba(0,0,0,.28); outline-offset: 0; }
 .pg-block.selected { outline: 2px solid {PRIMARY}; outline-offset: 0; }
-.pg-move { opacity: 0; color: {PRIMARY}; margin-left: -20px; }
+.pg-move { opacity: 0; color: {PRIMARY}; margin-left: -20px; background: #ffffff; border-radius: 4px; }
+.pg-paper .pg-move label.icon { color: {PAPER_ACCENT}; }  /* on white also where it overhangs the dark desk */
 .pg-block:hover .pg-move, .pg-block.selected .pg-move { opacity: 1; }
 button.menu-row.chosen { background: alpha({PRIMARY}, .22); }
 .pg-ghost { border: 2px dashed {PRIMARY}; background: alpha({PRIMARY}, .08); }
@@ -271,7 +273,7 @@ popover spinbutton, popover spinbutton text, .pg-paper popover spinbutton text, 
 menubutton.pg-sign-pad > button { background: transparent; border: none; border-bottom: 1px solid #000000; border-radius: 0;
   padding: 0; min-height: 0; box-shadow: none; }
 menubutton.pg-sign-pad > button:hover { background-color: rgba(0,0,0,.045); }
-.pg-paper label.pg-sign-hint { color: rgba(0,0,0,.42); font-size: 11px; opacity: 0; }
+.pg-paper label.pg-sign-hint { color: rgba(0,0,0,.58); font-size: 11px; opacity: 0; }
 menubutton.pg-sign-pad > button:hover label.pg-sign-hint, menubutton.pg-sign-pad > button:focus-visible label.pg-sign-hint { opacity: 1; }
 popover button.sig-card { background-color: #ffffff; border-radius: 10px; padding: 2px 8px 2px 2px; min-height: 56px; }
 popover button.sig-card label, .pg-paper popover button.sig-card label { color: #555555; }
@@ -389,7 +391,7 @@ button.home-nav-item label, button.home-nav-item .icon { color: {ON_PRIMARY}; }
 button.home-tile { background-color: transparent; box-shadow: none; padding: 6px; border-radius: 6px; min-width: 0; }
 button.home-tile:hover { background-color: {SURFACE_CONTAINER_HIGH}; }
 .home-sheet { background: #ffffff; box-shadow: 0 0 0 1px {OUTLINE_VARIANT}; border-radius: 2px; }
-.home-sheet .icon { color: {PRIMARY_TEXT}; }
+.home-sheet .icon { color: {PAPER_ACCENT}; }
 button.home-tile:hover .home-sheet { box-shadow: 0 0 0 2px {PRIMARY}; }
 list.home-recent { background: transparent; }
 list.home-recent > row { border-radius: 4px; }

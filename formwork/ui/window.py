@@ -220,7 +220,8 @@ class MainWindow(Adw.ApplicationWindow):
         col.append(self.search)
 
         self.chips = Gtk.Revealer(transition_type=Gtk.RevealerTransitionType.SLIDE_DOWN)
-        chip_row = Gtk.Box(spacing=6)
+        wraps = hasattr(Adw, "WrapBox")  # chips wrap in a narrow library panel (Libadwaita 1.7+), else scroll
+        chip_row = Adw.WrapBox(child_spacing=6, line_spacing=6) if wraps else Gtk.Box(spacing=6)
         first_chip = None
         for key, label in (("", _("All")), *KIND_LABEL.items()):
             chip = Gtk.ToggleButton(label=label)
@@ -231,8 +232,8 @@ class MainWindow(Adw.ApplicationWindow):
                 chip.set_group(first_chip)
             chip.connect("toggled", self._on_chip, key)
             chip_row.append(chip)
-        self.chips.set_child(Gtk.ScrolledWindow(child=chip_row, vscrollbar_policy=Gtk.PolicyType.NEVER,
-                                                hscrollbar_policy=Gtk.PolicyType.AUTOMATIC))
+        self.chips.set_child(chip_row if wraps else Gtk.ScrolledWindow(
+            child=chip_row, vscrollbar_policy=Gtk.PolicyType.NEVER, hscrollbar_policy=Gtk.PolicyType.AUTOMATIC))
         col.append(self.chips)
 
         bar = Gtk.Box(spacing=2)  # not homogeneous: the active tab shows its name, the others stay icon-sized
@@ -877,10 +878,10 @@ class MainWindow(Adw.ApplicationWindow):
     def _show_import_notes(self, result) -> None:
         dlg = Adw.AlertDialog(heading=_("Imported “{title}”").format(title=result.document.title),
                               body="\n".join(result.notes + [
-                                  "Reading is not perfect: check the text. Click the page, then “Original” in the "
-                                  "tool bar to compare."
+                                  _("Reading is not perfect: check the text. Click the page, then “Original” in the "
+                                    "tool bar to compare.")
                                   if any(b.type == "exact" for b in result.document.blocks()) else
-                                  "Check the text and tables, then print or export it."]))
+                                  _("Check the text and tables, then print or export it.")]))
         dlg.add_response("ok", _("Start editing"))
         dlg.set_default_response("ok")
         selectable_tree(dlg)

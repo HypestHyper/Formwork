@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Formwork\n"
 "Report-Msgid-Bugs-To: https://github.com/HypestHyper/Formwork/issues\n"
-"POT-Creation-Date: 2026-12-22 14:06+0200\n"
+"POT-Creation-Date: 2026-12-22 19:29+0200\n"
 "PO-Revision-Date: 2026-12-22 13:17+0200\n"
 "Last-Translator: Automatically generated\n"
 "Language-Team: none\n"
@@ -94,8 +94,8 @@ msgid "First page only"
 msgstr "Solo la primera página"
 
 #: formwork/core/fields.py:29 formwork/ui/editor/blocks.py:53
-#: formwork/ui/editor/table.py:33 formwork/ui/editor/view.py:264
-#: formwork/ui/editor/view.py:265 formwork/ui/editor/view.py:267
+#: formwork/ui/editor/table.py:33 formwork/ui/editor/view.py:269
+#: formwork/ui/editor/view.py:270 formwork/ui/editor/view.py:272
 #: formwork/ui/menu.py:41 formwork/ui/page/exact_view.py:576
 #: formwork/ui/page/exact_view.py:687 formwork/ui/page/insert.py:39
 #: formwork/ui/pdfeditor.py:54 formwork/ui/pdfeditor.py:353
@@ -255,7 +255,10 @@ msgid ""
 "Placed everything where it is on the picture: {text} lines of text, {fields} "
 "fill-in spots, tables: {tables}, pictures (signature, stamp or logo): "
 "{pictures}."
-msgstr "Todo se colocó como en la imagen: {text} líneas de texto, {fields} espacios para rellenar, tablas: {tables}, imágenes (firma, sello o logotipo): {pictures}."
+msgstr ""
+"Todo se colocó como en la imagen: {text} líneas de texto, {fields} espacios "
+"para rellenar, tablas: {tables}, imágenes (firma, sello o logotipo): "
+"{pictures}."
 
 #: formwork/importer/layout.py:117 formwork/ui/page/insert.py:30
 #, python-brace-format
@@ -265,7 +268,9 @@ msgstr "Columna {value}"
 #: formwork/importer/layout.py:175
 msgid ""
 "A “Total” row was turned into computed totals; the app recalculates them."
-msgstr "Una fila «Total» se convirtió en totales calculados; la aplicación los recalcula."
+msgstr ""
+"Una fila «Total» se convirtió en totales calculados; la aplicación los "
+"recalcula."
 
 #: formwork/importer/layout.py:203 formwork/ui/editor/blocks.py:54
 #: formwork/ui/menu.py:41 formwork/ui/page/insert.py:40
@@ -322,7 +327,9 @@ msgstr "Formulario importado"
 #: formwork/importer/pipeline.py:111
 msgid ""
 "Tesseract isn't installed. Install the `tesseract` package to read pictures."
-msgstr "Tesseract no está instalado. Instala el paquete `tesseract` para leer imágenes."
+msgstr ""
+"Tesseract no está instalado. Instala el paquete `tesseract` para leer "
+"imágenes."
 
 #: formwork/importer/pipeline.py:113
 msgid "Preparing the picture"
@@ -351,19 +358,25 @@ msgstr "La foto estaba inclinada y se enderezó {value:.1f}°."
 
 #: formwork/importer/pipeline.py:140
 msgid "No text was found. Is the picture sharp and the right way up?"
-msgstr "No se encontró texto. ¿La imagen está nítida y en la posición correcta?"
+msgstr ""
+"No se encontró texto. ¿La imagen está nítida y en la posición correcta?"
 
 #: formwork/ocr/backend.py:49
 msgid ""
 "Open Preferences and use “Download” next to the language, or install it with "
 "your package manager, e.g. tesseract-data-ron (Arch), tesseract-ocr-ron "
 "(Debian/Ubuntu), tesseract-langpack-ron (Fedora)."
-msgstr "Abre Preferencias y usa «Descargar» junto al idioma, o instálalo con tu gestor de paquetes, p. ej. tesseract-data-spa (Arch), tesseract-ocr-spa (Debian/Ubuntu), tesseract-langpack-spa (Fedora)."
+msgstr ""
+"Abre Preferencias y usa «Descargar» junto al idioma, o instálalo con tu "
+"gestor de paquetes, p. ej. tesseract-data-spa (Arch), tesseract-ocr-spa "
+"(Debian/Ubuntu), tesseract-langpack-spa (Fedora)."
 
 #: formwork/ocr/backend.py:73 formwork/ocr/pipeline.py:41
 msgid ""
 "Tesseract isn't installed. Install the `tesseract` package to read scans."
-msgstr "Tesseract no está instalado. Instala el paquete `tesseract` para leer escaneos."
+msgstr ""
+"Tesseract no está instalado. Instala el paquete `tesseract` para leer "
+"escaneos."
 
 #: formwork/ocr/backend.py:104
 #, python-brace-format
@@ -405,12 +418,12 @@ msgstr "Usa una imagen (PNG, JPEG, TIFF, BMP, WebP) o un PDF."
 msgid "That PDF has {n} pages; the limit is {MAX_PAGES}."
 msgstr "Ese PDF tiene {n} páginas; el límite es {MAX_PAGES}."
 
-#: formwork/ocr/tessdata.py:42 formwork/ui/editor/view.py:676
+#: formwork/ocr/tessdata.py:42 formwork/ui/editor/view.py:700
 msgid "Romanian"
 msgstr "Rumano"
 
-#: formwork/ocr/tessdata.py:43 formwork/ui/editor/view.py:376
-#: formwork/ui/editor/view.py:676 formwork/ui/editor/view.py:785
+#: formwork/ocr/tessdata.py:43 formwork/ui/editor/view.py:381
+#: formwork/ui/editor/view.py:700 formwork/ui/editor/view.py:809
 msgid "English"
 msgstr "Inglés"
 
@@ -446,7 +459,8 @@ msgstr "«{code}» no está en la lista de descargas."
 #: formwork/ocr/tessdata.py:111
 #, python-brace-format
 msgid "There is no best-quality file for “{code}” in the download list."
-msgstr "No hay archivo de máxima calidad para «{code}» en la lista de descargas."
+msgstr ""
+"No hay archivo de máxima calidad para «{code}» en la lista de descargas."
 
 #: formwork/ocr/tessdata.py:124
 msgid "The download is larger than expected, so it was stopped."
@@ -456,14 +470,18 @@ msgstr "La descarga es más grande de lo esperado, así que se detuvo."
 #, python-brace-format
 msgid ""
 "The downloaded {name} data didn't match its checksum, so it was discarded."
-msgstr "Los datos descargados de {name} no coinciden con su suma de comprobación, así que se descartaron."
+msgstr ""
+"Los datos descargados de {name} no coinciden con su suma de comprobación, "
+"así que se descartaron."
 
 #: formwork/ocr/tessdata.py:131
 #, python-brace-format
 msgid ""
 "Can't reach the download server ({value}). Check your connection, or install "
 "the language with your package manager."
-msgstr "No se puede contactar con el servidor de descargas ({value}). Comprueba tu conexión o instala el idioma con tu gestor de paquetes."
+msgstr ""
+"No se puede contactar con el servidor de descargas ({value}). Comprueba tu "
+"conexión o instala el idioma con tu gestor de paquetes."
 
 #: formwork/ocr/tessdata.py:133
 #, python-brace-format
@@ -492,27 +510,35 @@ msgstr "Esa imagen no tiene tamaño."
 msgid "Finished size {size}  ·  {n} sheet  ({cols} across, {rows} down)"
 msgid_plural ""
 "Finished size {size}  ·  {n} sheets  ({cols} across, {rows} down)"
-msgstr[0] "Tamaño final {size}  ·  {n} hoja  ({cols} a lo ancho, {rows} a lo alto)"
-msgstr[1] "Tamaño final {size}  ·  {n} hojas  ({cols} a lo ancho, {rows} a lo alto)"
+msgstr[0] ""
+"Tamaño final {size}  ·  {n} hoja  ({cols} a lo ancho, {rows} a lo alto)"
+msgstr[1] ""
+"Tamaño final {size}  ·  {n} hojas  ({cols} a lo ancho, {rows} a lo alto)"
 
 #: formwork/render/poster.py:94
 msgid ""
 "1. Print at 100 % (not \"fit to page\"). Check: the ruler below must measure "
 "10 cm."
-msgstr "1. Imprime al 100 % (no «ajustar a la página»). Comprobación: la regla de abajo debe medir 10 cm."
+msgstr ""
+"1. Imprime al 100 % (no «ajustar a la página»). Comprobación: la regla de "
+"abajo debe medir 10 cm."
 
 #: formwork/render/poster.py:95
 #, python-brace-format
 msgid ""
 "2. Cut off the white border of each sheet on the left and top edges, keeping "
 "the {overlap:g} mm overlap."
-msgstr "2. Recorta el borde blanco de cada hoja por la izquierda y por arriba, dejando el solapamiento de {overlap:g} mm."
+msgstr ""
+"2. Recorta el borde blanco de cada hoja por la izquierda y por arriba, "
+"dejando el solapamiento de {overlap:g} mm."
 
 #: formwork/render/poster.py:96
 msgid ""
 "3. Lay the sheets out as on this map and glue each one over the grey line of "
 "its neighbour."
-msgstr "3. Coloca las hojas como en este mapa y pega cada una sobre la línea gris de su vecina."
+msgstr ""
+"3. Coloca las hojas como en este mapa y pega cada una sobre la línea gris de "
+"su vecina."
 
 #: formwork/render/poster.py:163
 #, python-brace-format
@@ -524,42 +550,42 @@ msgstr "{number}  ·  fila {value}, columna {value2}"
 msgid "Poster"
 msgstr "Póster"
 
-#: formwork/ui/app.py:180 formwork/ui/editor/view.py:1032
-#: formwork/ui/window.py:119 formwork/ui/window.py:337
-#: formwork/ui/window.py:544 formwork/ui/window.py:562
+#: formwork/ui/app.py:183 formwork/ui/editor/view.py:1056
+#: formwork/ui/window.py:119 formwork/ui/window.py:345
+#: formwork/ui/window.py:552 formwork/ui/window.py:570
 msgid "Formwork"
 msgstr "Formwork"
 
-#: formwork/ui/app.py:181
+#: formwork/ui/app.py:184
 msgid "Build, fill, search and print standardized documents."
 msgstr "Crea, rellena, busca e imprime documentos normalizados."
 
-#: formwork/ui/app.py:201 formwork/ui/window.py:284
+#: formwork/ui/app.py:204 formwork/ui/window.py:286
 msgid "Import form from picture…"
 msgstr "Importar formulario desde una imagen…"
 
-#: formwork/ui/app.py:202
+#: formwork/ui/app.py:205
 msgid "Print a picture at real size…"
 msgstr "Imprimir una imagen a tamaño real…"
 
-#: formwork/ui/app.py:203
+#: formwork/ui/app.py:206
 msgid "Backups…"
 msgstr "Copias de seguridad…"
 
-#: formwork/ui/app.py:204 formwork/ui/home.py:88 formwork/ui/prefs.py:29
-#: formwork/ui/shortcuts.py:21
+#: formwork/ui/app.py:207 formwork/ui/home.py:96 formwork/ui/prefs.py:29
+#: formwork/ui/shortcuts.py:22
 msgid "Preferences"
 msgstr "Preferencias"
 
-#: formwork/ui/app.py:205 formwork/ui/home.py:89 formwork/ui/shortcuts.py:30
+#: formwork/ui/app.py:208 formwork/ui/home.py:97 formwork/ui/shortcuts.py:31
 msgid "Keyboard shortcuts"
 msgstr "Atajos de teclado"
 
-#: formwork/ui/app.py:206
+#: formwork/ui/app.py:209
 msgid "About Formwork"
 msgstr "Acerca de Formwork"
 
-#: formwork/ui/app.py:207 formwork/ui/shortcuts.py:21
+#: formwork/ui/app.py:210 formwork/ui/shortcuts.py:22
 msgid "Quit"
 msgstr "Salir"
 
@@ -577,7 +603,9 @@ msgstr "Esa ubicación no se puede usar. Elige una carpeta de este equipo."
 msgid ""
 "“{type}” blocks aren't supported by this version. The data is kept and will "
 "print as nothing."
-msgstr "Los bloques «{type}» no son compatibles con esta versión. Los datos se conservan y no se imprimen."
+msgstr ""
+"Los bloques «{type}» no son compatibles con esta versión. Los datos se "
+"conservan y no se imprimen."
 
 #: formwork/ui/editor/blocks.py:52 formwork/ui/menu.py:41
 #: formwork/ui/page/insert.py:38 formwork/ui/page/views.py:305
@@ -589,8 +617,8 @@ msgstr "Título"
 msgid "Label"
 msgstr "Etiqueta"
 
-#: formwork/ui/editor/blocks.py:55 formwork/ui/editor/view.py:282
-#: formwork/ui/menu.py:41 formwork/ui/page/canvas.py:1820
+#: formwork/ui/editor/blocks.py:55 formwork/ui/editor/view.py:287
+#: formwork/ui/menu.py:41 formwork/ui/page/canvas.py:1831
 #: formwork/ui/page/insert.py:134 formwork/ui/page/views.py:578
 msgid "Table"
 msgstr "Tabla"
@@ -604,7 +632,7 @@ msgstr "Línea de firma"
 msgid "Spacer"
 msgstr "Espacio"
 
-#: formwork/ui/editor/blocks.py:59 formwork/ui/editor/view.py:293
+#: formwork/ui/editor/blocks.py:59 formwork/ui/editor/view.py:298
 msgid "Shape"
 msgstr "Forma"
 
@@ -687,18 +715,21 @@ msgstr "lo contrario"
 msgid "[{c}] column"
 msgstr "columna [{c}]"
 
-#: formwork/ui/editor/formula.py:113
+#: formwork/ui/editor/formula.py:123
 msgid ""
 "Click a cell to add it, drag for a range, click a heading for the column.\n"
 "Tab completes, Enter finishes, Esc undoes."
-msgstr "Haz clic en una celda para añadirla, arrastra para un rango, haz clic en un encabezado para la columna.\nTab completa, Intro termina, Esc deshace."
+msgstr ""
+"Haz clic en una celda para añadirla, arrastra para un rango, haz clic en un "
+"encabezado para la columna.\n"
+"Tab completa, Intro termina, Esc deshace."
 
-#: formwork/ui/editor/formula.py:124
+#: formwork/ui/editor/formula.py:134
 #, python-brace-format
 msgid "Formula in {address}"
 msgstr "Fórmula en {address}"
 
-#: formwork/ui/editor/formula.py:125
+#: formwork/ui/editor/formula.py:135
 #, python-brace-format
 msgid "Result: {result}"
 msgstr "Resultado: {result}"
@@ -719,8 +750,8 @@ msgstr "Máximo"
 msgid "Minimum"
 msgstr "Mínimo"
 
-#: formwork/ui/editor/table.py:34 formwork/ui/editor/view.py:804
-#: formwork/ui/editor/view.py:927 formwork/ui/home.py:206
+#: formwork/ui/editor/table.py:34 formwork/ui/editor/view.py:828
+#: formwork/ui/editor/view.py:951 formwork/ui/home.py:214
 msgid "None"
 msgstr "Ninguno"
 
@@ -732,179 +763,181 @@ msgstr "Suma"
 msgid "Auto"
 msgstr "Auto"
 
-#: formwork/ui/editor/table.py:88
+#: formwork/ui/editor/table.py:111
 msgid "Table title (optional)"
 msgstr "Título de la tabla (opcional)"
 
-#: formwork/ui/editor/table.py:90
+#: formwork/ui/editor/table.py:113
 msgid "Blank rows"
 msgstr "Filas en blanco"
 
-#: formwork/ui/editor/table.py:95
+#: formwork/ui/editor/table.py:118
 msgid "How many empty rows to print in Blank mode"
 msgstr "Cuántas filas vacías se imprimen en modo En blanco"
 
-#: formwork/ui/editor/table.py:103
+#: formwork/ui/editor/table.py:126
 msgid ""
 "Select a cell to edit its value or formula, e.g. =[Index nou]-[Index vechi]"
-msgstr "Selecciona una celda para editar su valor o fórmula, p. ej. =[Index nou]-[Index vechi]"
+msgstr ""
+"Selecciona una celda para editar su valor o fórmula, p. ej. =[Index nou]-"
+"[Index vechi]"
 
-#: formwork/ui/editor/table.py:115
+#: formwork/ui/editor/table.py:138
 msgid "Add column"
 msgstr "Añadir columna"
 
-#: formwork/ui/editor/table.py:115
+#: formwork/ui/editor/table.py:138
 msgid "Add row"
 msgstr "Añadir fila"
 
-#: formwork/ui/editor/table.py:304
+#: formwork/ui/editor/table.py:327
 msgid "Table title"
 msgstr "Título de la tabla"
 
-#: formwork/ui/editor/table.py:322 formwork/ui/editor/table.py:784
+#: formwork/ui/editor/table.py:345 formwork/ui/editor/table.py:808
 msgid "Column"
 msgstr "Columna"
 
-#: formwork/ui/editor/table.py:560 formwork/ui/editor/view.py:244
-#: formwork/ui/menu.py:25 formwork/ui/menu.py:247
-#: formwork/ui/page/canvas.py:1807 formwork/ui/page/frames.py:504
+#: formwork/ui/editor/table.py:583 formwork/ui/editor/view.py:249
+#: formwork/ui/menu.py:25 formwork/ui/menu.py:253
+#: formwork/ui/page/canvas.py:1818 formwork/ui/page/frames.py:504
 #: formwork/ui/page/sheet.py:248
 msgid "Cut"
 msgstr "Cortar"
 
-#: formwork/ui/editor/table.py:561 formwork/ui/editor/view.py:245
-#: formwork/ui/menu.py:25 formwork/ui/menu.py:248
-#: formwork/ui/page/canvas.py:1808 formwork/ui/page/frames.py:505
+#: formwork/ui/editor/table.py:584 formwork/ui/editor/view.py:250
+#: formwork/ui/menu.py:25 formwork/ui/menu.py:254
+#: formwork/ui/page/canvas.py:1819 formwork/ui/page/frames.py:505
 #: formwork/ui/page/sheet.py:249 formwork/ui/pdfeditor.py:336
 msgid "Copy"
 msgstr "Copiar"
 
-#: formwork/ui/editor/table.py:562 formwork/ui/editor/view.py:243
-#: formwork/ui/menu.py:25 formwork/ui/menu.py:249
-#: formwork/ui/page/canvas.py:671 formwork/ui/page/canvas.py:1809
+#: formwork/ui/editor/table.py:585 formwork/ui/editor/view.py:248
+#: formwork/ui/menu.py:25 formwork/ui/menu.py:255
+#: formwork/ui/page/canvas.py:676 formwork/ui/page/canvas.py:1820
 #: formwork/ui/page/exact_view.py:210 formwork/ui/page/frames.py:507
 #: formwork/ui/page/insert.py:202 formwork/ui/page/sheet.py:250
 msgid "Paste"
 msgstr "Pegar"
 
-#: formwork/ui/editor/table.py:563 formwork/ui/menu.py:26
+#: formwork/ui/editor/table.py:586 formwork/ui/menu.py:26
 msgid "Clear cells"
 msgstr "Borrar celdas"
 
-#: formwork/ui/editor/table.py:569 formwork/ui/menu.py:27
+#: formwork/ui/editor/table.py:592 formwork/ui/menu.py:27
 msgid "Insert row above"
 msgstr "Insertar fila encima"
 
-#: formwork/ui/editor/table.py:570 formwork/ui/menu.py:27
+#: formwork/ui/editor/table.py:593 formwork/ui/menu.py:27
 msgid "Insert row below"
 msgstr "Insertar fila debajo"
 
-#: formwork/ui/editor/table.py:571 formwork/ui/menu.py:27
+#: formwork/ui/editor/table.py:594 formwork/ui/menu.py:27
 msgid "Insert column left"
 msgstr "Insertar columna a la izquierda"
 
-#: formwork/ui/editor/table.py:572 formwork/ui/menu.py:28
+#: formwork/ui/editor/table.py:595 formwork/ui/menu.py:28
 msgid "Insert column right"
 msgstr "Insertar columna a la derecha"
 
-#: formwork/ui/editor/table.py:573 formwork/ui/menu.py:28
+#: formwork/ui/editor/table.py:596 formwork/ui/menu.py:28
 #: formwork/ui/page/views.py:568
 msgid "Delete row"
 msgstr "Eliminar fila"
 
-#: formwork/ui/editor/table.py:574 formwork/ui/editor/table.py:1195
+#: formwork/ui/editor/table.py:597 formwork/ui/editor/table.py:1267
 #: formwork/ui/menu.py:28 formwork/ui/page/views.py:569
 msgid "Delete column"
 msgstr "Eliminar columna"
 
-#: formwork/ui/editor/table.py:576 formwork/ui/menu.py:29
+#: formwork/ui/editor/table.py:599 formwork/ui/menu.py:29
 #: formwork/ui/page/views.py:553
 msgid "Merge cells"
 msgstr "Combinar celdas"
 
-#: formwork/ui/editor/table.py:577 formwork/ui/menu.py:29
+#: formwork/ui/editor/table.py:600 formwork/ui/menu.py:29
 #: formwork/ui/page/views.py:554
 msgid "Split cell"
 msgstr "Dividir celda"
 
-#: formwork/ui/editor/table.py:578 formwork/ui/menu.py:29
+#: formwork/ui/editor/table.py:601 formwork/ui/menu.py:29
 msgid "Format column…"
 msgstr "Formato de columna…"
 
-#: formwork/ui/editor/table.py:579
+#: formwork/ui/editor/table.py:602
 msgid "Formula…"
 msgstr "Fórmula…"
 
-#: formwork/ui/editor/table.py:582 formwork/ui/menu.py:29
+#: formwork/ui/editor/table.py:605 formwork/ui/menu.py:29
 msgid "Total row"
 msgstr "Fila de total"
 
-#: formwork/ui/editor/table.py:585 formwork/ui/menu.py:30
+#: formwork/ui/editor/table.py:608 formwork/ui/menu.py:30
 msgid "Repeat header row"
 msgstr "Repetir fila de encabezado"
 
-#: formwork/ui/editor/table.py:587
+#: formwork/ui/editor/table.py:610
 msgid "Add title"
 msgstr "Añadir título"
 
-#: formwork/ui/editor/table.py:625 formwork/ui/editor/table.py:1105
-#: formwork/ui/editor/table.py:1122
+#: formwork/ui/editor/table.py:648 formwork/ui/editor/table.py:1177
+#: formwork/ui/editor/table.py:1194
 #, python-brace-format
 msgid "Column {n}"
 msgstr "Columna {n}"
 
-#: formwork/ui/editor/table.py:743
+#: formwork/ui/editor/table.py:767
 #, python-brace-format
 msgid "{name} (repeated header)"
 msgstr "{name} (encabezado repetido)"
 
-#: formwork/ui/editor/table.py:802
+#: formwork/ui/editor/table.py:826
 #, python-brace-format
 msgid "Delete row {value}"
 msgstr "Eliminar fila {value}"
 
-#: formwork/ui/editor/table.py:805
+#: formwork/ui/editor/table.py:829
 msgid "Totals row: type a formula such as =SUM([Column])"
 msgstr "Fila de total: escribe una fórmula, p. ej. =SUM([Columna])"
 
-#: formwork/ui/editor/table.py:1155
+#: formwork/ui/editor/table.py:1227
 msgid "Column options"
 msgstr "Opciones de columna"
 
-#: formwork/ui/editor/table.py:1160
+#: formwork/ui/editor/table.py:1232
 #, python-brace-format
 msgid "Options for column {name}"
 msgstr "Opciones de la columna {name}"
 
-#: formwork/ui/editor/table.py:1176 formwork/ui/sidebar.py:429
+#: formwork/ui/editor/table.py:1248 formwork/ui/sidebar.py:429
 msgid "Type"
 msgstr "Tipo"
 
-#: formwork/ui/editor/table.py:1177
+#: formwork/ui/editor/table.py:1249
 msgid "Decimals"
 msgstr "Decimales"
 
-#: formwork/ui/editor/table.py:1179
+#: formwork/ui/editor/table.py:1251
 msgid "e.g. =[Index nou]-[Index vechi]"
 msgstr "p. ej. =[Index nou]-[Index vechi]"
 
-#: formwork/ui/editor/table.py:1180
+#: formwork/ui/editor/table.py:1252
 msgid "Default formula for new rows"
 msgstr "Fórmula predeterminada para filas nuevas"
 
-#: formwork/ui/editor/table.py:1181
+#: formwork/ui/editor/table.py:1253
 msgid "Apply to all rows"
 msgstr "Aplicar a todas las filas"
 
-#: formwork/ui/editor/table.py:1190 formwork/ui/page/exact_view.py:382
+#: formwork/ui/editor/table.py:1262 formwork/ui/page/exact_view.py:382
 msgid "Total"
 msgstr "Total"
 
-#: formwork/ui/editor/table.py:1192
+#: formwork/ui/editor/table.py:1264
 msgid "Move left"
 msgstr "Mover a la izquierda"
 
-#: formwork/ui/editor/table.py:1193
+#: formwork/ui/editor/table.py:1265
 msgid "Move right"
 msgstr "Mover a la derecha"
 
@@ -965,786 +998,800 @@ msgstr "Arena"
 msgid "Sky"
 msgstr "Cielo"
 
-#: formwork/ui/editor/view.py:136 formwork/ui/editor/view.py:182
+#: formwork/ui/editor/view.py:141 formwork/ui/editor/view.py:187
 #: formwork/ui/pdfeditor.py:112 formwork/ui/pdfeditor.py:1277
 #: formwork/ui/templateeditor.py:67 formwork/ui/templateeditor.py:217
-#: formwork/ui/window.py:396 formwork/ui/window.py:1200
+#: formwork/ui/window.py:404 formwork/ui/window.py:1208
 msgid "All changes saved"
 msgstr "Todos los cambios guardados"
 
-#: formwork/ui/editor/view.py:164 formwork/ui/pdfeditor.py:1265
+#: formwork/ui/editor/view.py:169 formwork/ui/pdfeditor.py:1265
 #: formwork/ui/templateeditor.py:202
 msgid "Saving…"
 msgstr "Guardando…"
 
-#: formwork/ui/editor/view.py:186
+#: formwork/ui/editor/view.py:191
 #, python-brace-format
 msgid "Can't save changes: {e}. Your edits stay open; Formwork keeps retrying."
-msgstr "No se pueden guardar los cambios: {e}. Tus ediciones siguen abiertas; Formwork lo sigue intentando."
+msgstr ""
+"No se pueden guardar los cambios: {e}. Tus ediciones siguen abiertas; "
+"Formwork lo sigue intentando."
 
-#: formwork/ui/editor/view.py:189
+#: formwork/ui/editor/view.py:194
 msgid "The last changes couldn't be saved."
 msgstr "Los últimos cambios no se pudieron guardar."
 
-#: formwork/ui/editor/view.py:191
+#: formwork/ui/editor/view.py:196
 msgid "Not saved. Retrying…"
 msgstr "Sin guardar. Reintentando…"
 
-#: formwork/ui/editor/view.py:217
+#: formwork/ui/editor/view.py:222
 msgid "Document title"
 msgstr "Título del documento"
 
-#: formwork/ui/editor/view.py:225
+#: formwork/ui/editor/view.py:230
 msgid "Export to PDF or print (Ctrl+P)"
 msgstr "Exportar a PDF o imprimir (Ctrl+P)"
 
-#: formwork/ui/editor/view.py:228
+#: formwork/ui/editor/view.py:233
 msgid "Export / Print"
 msgstr "Exportar / Imprimir"
 
-#: formwork/ui/editor/view.py:237 formwork/ui/editor/view.py:238
+#: formwork/ui/editor/view.py:242 formwork/ui/editor/view.py:243
 #: formwork/ui/pdfeditor.py:328 formwork/ui/pdfeditor.py:329
 #: formwork/ui/templateeditor.py:130
 msgid "Undo"
 msgstr "Deshacer"
 
-#: formwork/ui/editor/view.py:238 formwork/ui/pdfeditor.py:329
+#: formwork/ui/editor/view.py:243 formwork/ui/pdfeditor.py:329
 #: formwork/ui/templateeditor.py:130
 msgid "Undo (Ctrl+Z)"
 msgstr "Deshacer (Ctrl+Z)"
 
-#: formwork/ui/editor/view.py:239 formwork/ui/pdfeditor.py:330
+#: formwork/ui/editor/view.py:244 formwork/ui/pdfeditor.py:330
 #: formwork/ui/templateeditor.py:131
 msgid "Redo"
 msgstr "Rehacer"
 
-#: formwork/ui/editor/view.py:239 formwork/ui/pdfeditor.py:330
+#: formwork/ui/editor/view.py:244 formwork/ui/pdfeditor.py:330
 #: formwork/ui/templateeditor.py:131
 msgid "Redo (Ctrl+Shift+Z)"
 msgstr "Rehacer (Ctrl+Mayús+Z)"
 
-#: formwork/ui/editor/view.py:242
+#: formwork/ui/editor/view.py:247
 msgid "Clipboard"
 msgstr "Portapapeles"
 
-#: formwork/ui/editor/view.py:243
+#: formwork/ui/editor/view.py:248
 msgid "Paste (Ctrl+V)"
 msgstr "Pegar (Ctrl+V)"
 
-#: formwork/ui/editor/view.py:244
+#: formwork/ui/editor/view.py:249
 msgid "Cut (Ctrl+X)"
 msgstr "Cortar (Ctrl+X)"
 
-#: formwork/ui/editor/view.py:245
+#: formwork/ui/editor/view.py:250
 msgid "Copy (Ctrl+C)"
 msgstr "Copiar (Ctrl+C)"
 
-#: formwork/ui/editor/view.py:249
+#: formwork/ui/editor/view.py:254
 msgid "Editing"
 msgstr "Edición"
 
-#: formwork/ui/editor/view.py:250 formwork/ui/findbar.py:23
+#: formwork/ui/editor/view.py:255 formwork/ui/findbar.py:23
 #: formwork/ui/pdfeditor.py:455
 msgid "Find"
 msgstr "Buscar"
 
-#: formwork/ui/editor/view.py:250
+#: formwork/ui/editor/view.py:255
 msgid "Find (Ctrl+F)"
 msgstr "Buscar (Ctrl+F)"
 
-#: formwork/ui/editor/view.py:251 formwork/ui/editor/view.py:367
+#: formwork/ui/editor/view.py:256 formwork/ui/editor/view.py:372
 msgid "Find and replace (Ctrl+H)"
 msgstr "Buscar y reemplazar (Ctrl+H)"
 
-#: formwork/ui/editor/view.py:251
+#: formwork/ui/editor/view.py:256
 msgid "Replace"
 msgstr "Reemplazar"
 
-#: formwork/ui/editor/view.py:252 formwork/ui/editor/view.py:363
-#: formwork/ui/shortcuts.py:20 formwork/ui/spellui.py:242
+#: formwork/ui/editor/view.py:257 formwork/ui/editor/view.py:368
+#: formwork/ui/shortcuts.py:21 formwork/ui/spellui.py:242
 msgid "Spelling"
 msgstr "Ortografía"
 
-#: formwork/ui/editor/view.py:253
+#: formwork/ui/editor/view.py:258
 msgid "Check spelling (F7)"
 msgstr "Revisar ortografía (F7)"
 
-#: formwork/ui/editor/view.py:256 formwork/ui/menu.py:43
+#: formwork/ui/editor/view.py:261 formwork/ui/menu.py:43
 #: formwork/ui/page/insert.py:231 formwork/ui/sidebar.py:267
-#: formwork/ui/window.py:1171
+#: formwork/ui/window.py:1179
 msgid "Insert"
 msgstr "Insertar"
 
-#: formwork/ui/editor/view.py:257 formwork/ui/home.py:203
-#: formwork/ui/home.py:211 formwork/ui/pdfeditor.py:343
+#: formwork/ui/editor/view.py:262 formwork/ui/home.py:211
+#: formwork/ui/home.py:219 formwork/ui/pdfeditor.py:343
 #: formwork/ui/pdfeditor.py:411 formwork/ui/pdfeditor.py:457
 msgid "Pages"
 msgstr "Páginas"
 
-#: formwork/ui/editor/view.py:258
+#: formwork/ui/editor/view.py:263
 msgid "Add a page after the last one"
 msgstr "Añadir una página después de la última"
 
-#: formwork/ui/editor/view.py:258 formwork/ui/pdfeditor.py:420
+#: formwork/ui/editor/view.py:263 formwork/ui/pdfeditor.py:420
 msgid "Blank page"
 msgstr "Página en blanco"
 
-#: formwork/ui/editor/view.py:261
+#: formwork/ui/editor/view.py:266 formwork/ui/shortcuts.py:20
 msgid "Page break"
 msgstr "Salto de página"
 
-#: formwork/ui/editor/view.py:262
+#: formwork/ui/editor/view.py:267
 msgid "Start a new page here; in a paragraph, at the cursor (Ctrl+Enter)"
-msgstr "Empezar una página nueva aquí; en un párrafo, en el cursor (Ctrl+Intro)"
+msgstr ""
+"Empezar una página nueva aquí; en un párrafo, en el cursor (Ctrl+Intro)"
 
-#: formwork/ui/editor/view.py:263
+#: formwork/ui/editor/view.py:268
 msgid "Tables"
 msgstr "Tablas"
 
-#: formwork/ui/editor/view.py:266 formwork/ui/editor/view.py:296
+#: formwork/ui/editor/view.py:271 formwork/ui/editor/view.py:301
 #, python-brace-format
 msgid "Add {value}"
 msgstr "Añadir {value}"
 
-#: formwork/ui/editor/view.py:275
+#: formwork/ui/editor/view.py:280
 msgid "From Excel or CSV…"
 msgstr "Desde Excel o CSV…"
 
-#: formwork/ui/editor/view.py:282
+#: formwork/ui/editor/view.py:287
 msgid "Insert a table: hover to choose the size"
 msgstr "Insertar una tabla: pasa el ratón para elegir el tamaño"
 
-#: formwork/ui/editor/view.py:284
+#: formwork/ui/editor/view.py:289
 msgid "Illustrations"
 msgstr "Ilustraciones"
 
-#: formwork/ui/editor/view.py:286
+#: formwork/ui/editor/view.py:291
 msgid "Place a signature on the page"
 msgstr "Colocar una firma en la página"
 
-#: formwork/ui/editor/view.py:286 formwork/ui/page/insert.py:145
+#: formwork/ui/editor/view.py:291 formwork/ui/page/insert.py:145
 #: formwork/ui/page/views.py:419 formwork/ui/pdfeditor.py:378
 #: formwork/ui/signature.py:62 formwork/ui/signature.py:73
 msgid "Signature"
 msgstr "Firma"
 
-#: formwork/ui/editor/view.py:287
+#: formwork/ui/editor/view.py:292
 msgid "Insert a photo; the text wraps around it"
 msgstr "Insertar una foto; el texto la rodea"
 
-#: formwork/ui/editor/view.py:287 formwork/ui/page/insert.py:214
+#: formwork/ui/editor/view.py:292 formwork/ui/page/insert.py:214
 #: formwork/ui/pdfeditor.py:56 formwork/ui/pdfeditor.py:380
 #: formwork/ui/templateeditor.py:37 formwork/ui/templateeditor.py:133
 msgid "Picture"
 msgstr "Imagen"
 
-#: formwork/ui/editor/view.py:293
+#: formwork/ui/editor/view.py:298
 msgid "Draw the shape text stays inside"
 msgstr "Dibuja la forma dentro de la que queda el texto"
 
-#: formwork/ui/editor/view.py:298
+#: formwork/ui/editor/view.py:303
 msgid "Date & time"
 msgstr "Fecha y hora"
 
-#: formwork/ui/editor/view.py:298
+#: formwork/ui/editor/view.py:303
 msgid "Type today's date or the time where the cursor is"
 msgstr "Escribe la fecha de hoy o la hora en el cursor"
 
-#: formwork/ui/editor/view.py:299
+#: formwork/ui/editor/view.py:304
 msgid "Symbol"
 msgstr "Símbolo"
 
-#: formwork/ui/editor/view.py:299
+#: formwork/ui/editor/view.py:304
 msgid "Type a symbol where the cursor is: © € ° ± × → ✓ …"
 msgstr "Escribe un símbolo en el cursor: © € ° ± × → ✓ …"
 
-#: formwork/ui/editor/view.py:305 formwork/ui/editor/view.py:306
+#: formwork/ui/editor/view.py:310 formwork/ui/editor/view.py:311
 msgid "Header & footer"
 msgstr "Encabezado y pie de página"
 
-#: formwork/ui/editor/view.py:307
+#: formwork/ui/editor/view.py:312
 msgid "Header, footer, logo and page numbers come from the page template"
-msgstr "El encabezado, el pie, el logotipo y los números de página vienen de la plantilla de página"
+msgstr ""
+"El encabezado, el pie, el logotipo y los números de página vienen de la "
+"plantilla de página"
 
-#: formwork/ui/editor/view.py:310
+#: formwork/ui/editor/view.py:315
 msgid "Number the pages, and choose the first number"
 msgstr "Numera las páginas y elige el primer número"
 
-#: formwork/ui/editor/view.py:310 formwork/ui/export.py:67
+#: formwork/ui/editor/view.py:315 formwork/ui/export.py:67
 #: formwork/ui/pdfeditor.py:433 formwork/ui/templateeditor.py:608
 msgid "Page numbers"
 msgstr "Números de página"
 
-#: formwork/ui/editor/view.py:314
+#: formwork/ui/editor/view.py:319
 msgid "Layout"
 msgstr "Diseño"
 
-#: formwork/ui/editor/view.py:315 formwork/ui/editor/view.py:329
-#: formwork/ui/home.py:208
+#: formwork/ui/editor/view.py:320 formwork/ui/editor/view.py:334
+#: formwork/ui/home.py:216
 msgid "Page setup"
 msgstr "Configurar página"
 
-#: formwork/ui/editor/view.py:317
+#: formwork/ui/editor/view.py:322
 msgid "Margins"
 msgstr "Márgenes"
 
-#: formwork/ui/editor/view.py:317
+#: formwork/ui/editor/view.py:322
 msgid "Page margins"
 msgstr "Márgenes de página"
 
-#: formwork/ui/editor/view.py:318 formwork/ui/editor/view.py:781
+#: formwork/ui/editor/view.py:323 formwork/ui/editor/view.py:805
 msgid "Orientation"
 msgstr "Orientación"
 
-#: formwork/ui/editor/view.py:318
+#: formwork/ui/editor/view.py:323
 msgid "Portrait or landscape"
 msgstr "Vertical u horizontal"
 
-#: formwork/ui/editor/view.py:319 formwork/ui/editor/view.py:781
+#: formwork/ui/editor/view.py:324 formwork/ui/editor/view.py:805
 #: formwork/ui/poster.py:89
 msgid "Landscape"
 msgstr "Horizontal"
 
-#: formwork/ui/editor/view.py:319 formwork/ui/editor/view.py:781
+#: formwork/ui/editor/view.py:324 formwork/ui/editor/view.py:805
 #: formwork/ui/poster.py:89
 msgid "Portrait"
 msgstr "Vertical"
 
-#: formwork/ui/editor/view.py:320
+#: formwork/ui/editor/view.py:325
 msgid "Paper size"
 msgstr "Tamaño del papel"
 
-#: formwork/ui/editor/view.py:320 formwork/ui/prefs.py:103
+#: formwork/ui/editor/view.py:325 formwork/ui/prefs.py:103
 #: formwork/ui/sidebar.py:429
 msgid "Size"
 msgstr "Tamaño"
 
-#: formwork/ui/editor/view.py:321
+#: formwork/ui/editor/view.py:326
 msgid "Copies"
 msgstr "Copias"
 
-#: formwork/ui/editor/view.py:321 formwork/ui/editor/view.py:398
+#: formwork/ui/editor/view.py:326 formwork/ui/editor/view.py:403
 msgid "Copies of the form per sheet (2 = two half-page copies)"
 msgstr "Copias del formulario por hoja (2 = dos copias de media página)"
 
-#: formwork/ui/editor/view.py:322 formwork/ui/editor/view.py:397
+#: formwork/ui/editor/view.py:327 formwork/ui/editor/view.py:402
 #, python-brace-format
 msgid "{n} per sheet"
 msgstr "{n} por hoja"
 
-#: formwork/ui/editor/view.py:325
+#: formwork/ui/editor/view.py:330
 msgid "All page settings: paper, margins, copies, template, language"
-msgstr "Todos los ajustes de página: papel, márgenes, copias, plantilla, idioma"
+msgstr ""
+"Todos los ajustes de página: papel, márgenes, copias, plantilla, idioma"
 
-#: formwork/ui/editor/view.py:334
+#: formwork/ui/editor/view.py:339
 msgid "Page background"
 msgstr "Fondo de página"
 
-#: formwork/ui/editor/view.py:336
+#: formwork/ui/editor/view.py:341
 msgid "Faint words across every page: DRAFT, CONFIDENTIAL, …"
 msgstr "Palabras tenues en cada página: BORRADOR, CONFIDENCIAL, …"
 
-#: formwork/ui/editor/view.py:336 formwork/ui/pdfeditor.py:436
+#: formwork/ui/editor/view.py:341 formwork/ui/pdfeditor.py:436
 #: formwork/ui/pdfeditor.py:1551
 msgid "Watermark"
 msgstr "Marca de agua"
 
-#: formwork/ui/editor/view.py:337
+#: formwork/ui/editor/view.py:342
 msgid "A light colour behind the whole page"
 msgstr "Un color claro detrás de toda la página"
 
-#: formwork/ui/editor/view.py:337
-msgid "Page color"
+#: formwork/ui/editor/view.py:342
+msgid "Page colour"
 msgstr "Color de página"
 
-#: formwork/ui/editor/view.py:338
+#: formwork/ui/editor/view.py:343
 msgid "A line round every page"
 msgstr "Una línea alrededor de cada página"
 
-#: formwork/ui/editor/view.py:338
+#: formwork/ui/editor/view.py:343
 msgid "Page borders"
 msgstr "Bordes de página"
 
-#: formwork/ui/editor/view.py:342 formwork/ui/editor/view.py:811
-#: formwork/ui/templateeditor.py:149 formwork/ui/window.py:667
-#: formwork/ui/window.py:1354
+#: formwork/ui/editor/view.py:347 formwork/ui/editor/view.py:835
+#: formwork/ui/templateeditor.py:149 formwork/ui/window.py:675
+#: formwork/ui/window.py:1362
 msgid "Template"
 msgstr "Plantilla"
 
-#: formwork/ui/editor/view.py:343 formwork/ui/window.py:48
+#: formwork/ui/editor/view.py:348 formwork/ui/window.py:48
 #: formwork/ui/window.py:52
 msgid "Templates"
 msgstr "Plantillas"
 
-#: formwork/ui/editor/view.py:344
+#: formwork/ui/editor/view.py:349
 msgid "Page templates: header, footer, page numbers, binding"
-msgstr "Plantillas de página: encabezado, pie, números de página, encuadernación"
+msgstr ""
+"Plantillas de página: encabezado, pie, números de página, encuadernación"
 
-#: formwork/ui/editor/view.py:345
+#: formwork/ui/editor/view.py:350
 msgid "Arrange"
 msgstr "Organizar"
 
-#: formwork/ui/editor/view.py:347
+#: formwork/ui/editor/view.py:352
 msgid "Move the selected block up"
 msgstr "Subir el bloque seleccionado"
 
-#: formwork/ui/editor/view.py:347 formwork/ui/editor/view.py:357
+#: formwork/ui/editor/view.py:352 formwork/ui/editor/view.py:362
 msgid "Up"
 msgstr "Subir"
 
-#: formwork/ui/editor/view.py:348 formwork/ui/editor/view.py:357
+#: formwork/ui/editor/view.py:353 formwork/ui/editor/view.py:362
 msgid "Down"
 msgstr "Bajar"
 
-#: formwork/ui/editor/view.py:348
+#: formwork/ui/editor/view.py:353
 msgid "Move the selected block down"
 msgstr "Bajar el bloque seleccionado"
 
-#: formwork/ui/editor/view.py:349 formwork/ui/menu.py:26
+#: formwork/ui/editor/view.py:354 formwork/ui/menu.py:26
 #: formwork/ui/page/frames.py:508 formwork/ui/page/insert.py:253
 #: formwork/ui/sidebar.py:250 formwork/ui/templateeditor.py:694
 msgid "Duplicate"
 msgstr "Duplicar"
 
-#: formwork/ui/editor/view.py:349
+#: formwork/ui/editor/view.py:354
 msgid "Duplicate the selected block"
 msgstr "Duplicar el bloque seleccionado"
 
-#: formwork/ui/editor/view.py:350
+#: formwork/ui/editor/view.py:355
 msgid "Save block"
 msgstr "Guardar bloque"
 
-#: formwork/ui/editor/view.py:350
+#: formwork/ui/editor/view.py:355
 msgid "Save the selected block to Blocks"
 msgstr "Guardar el bloque seleccionado en Bloques"
 
-#: formwork/ui/editor/view.py:351 formwork/ui/menu.py:26
-#: formwork/ui/menu.py:250 formwork/ui/page/exact_view.py:530
+#: formwork/ui/editor/view.py:356 formwork/ui/menu.py:26
+#: formwork/ui/menu.py:256 formwork/ui/page/exact_view.py:530
 #: formwork/ui/page/frames.py:509 formwork/ui/page/insert.py:255
 #: formwork/ui/page/sheet.py:251 formwork/ui/pdfeditor.py:368
 #: formwork/ui/pdfeditor.py:418 formwork/ui/sidebar.py:324
-#: formwork/ui/templateeditor.py:238 formwork/ui/window.py:488
-#: formwork/ui/window.py:521 formwork/ui/window.py:1174
-#: formwork/ui/window.py:1258 formwork/ui/window.py:1310
-#: formwork/ui/window.py:1318
+#: formwork/ui/templateeditor.py:238 formwork/ui/window.py:496
+#: formwork/ui/window.py:529 formwork/ui/window.py:1182
+#: formwork/ui/window.py:1266 formwork/ui/window.py:1318
+#: formwork/ui/window.py:1326
 msgid "Delete"
 msgstr "Eliminar"
 
-#: formwork/ui/editor/view.py:351
+#: formwork/ui/editor/view.py:356
 msgid "Delete the selected block"
 msgstr "Eliminar el bloque seleccionado"
 
-#: formwork/ui/editor/view.py:352 formwork/ui/editor/view.py:357
+#: formwork/ui/editor/view.py:357 formwork/ui/editor/view.py:362
 msgid "Position"
 msgstr "Posición"
 
-#: formwork/ui/editor/view.py:352
+#: formwork/ui/editor/view.py:357
 msgid ""
 "Position the selected block freely, or put it back in line with the text"
-msgstr "Coloca libremente el bloque seleccionado o devuélvelo a la línea del texto"
+msgstr ""
+"Coloca libremente el bloque seleccionado o devuélvelo a la línea del texto"
 
-#: formwork/ui/editor/view.py:356
+#: formwork/ui/editor/view.py:361
 msgid "Block"
 msgstr "Bloque"
 
-#: formwork/ui/editor/view.py:361
+#: formwork/ui/editor/view.py:366
 msgid "Review"
 msgstr "Revisar"
 
-#: formwork/ui/editor/view.py:362
+#: formwork/ui/editor/view.py:367
 msgid "Proofing"
 msgstr "Revisión"
 
-#: formwork/ui/editor/view.py:363
+#: formwork/ui/editor/view.py:368
 msgid "Check spelling and missing accents (F7)"
 msgstr "Revisar ortografía y tildes que faltan (F7)"
 
-#: formwork/ui/editor/view.py:367 formwork/ui/shortcuts.py:16
+#: formwork/ui/editor/view.py:372 formwork/ui/shortcuts.py:17
 msgid "Find and replace"
 msgstr "Buscar y reemplazar"
 
-#: formwork/ui/editor/view.py:368
+#: formwork/ui/editor/view.py:373
 msgid "No words yet"
 msgstr "Aún no hay palabras"
 
-#: formwork/ui/editor/view.py:368
+#: formwork/ui/editor/view.py:373
 msgid "Word count"
 msgstr "Contar palabras"
 
-#: formwork/ui/editor/view.py:369
+#: formwork/ui/editor/view.py:374
 msgid "How many words the document has"
 msgstr "Cuántas palabras tiene el documento"
 
-#: formwork/ui/editor/view.py:370
+#: formwork/ui/editor/view.py:375
 msgid "Versions"
 msgstr "Versiones"
 
-#: formwork/ui/editor/view.py:371 formwork/ui/home.py:207
+#: formwork/ui/editor/view.py:376 formwork/ui/home.py:215
 #: formwork/ui/tools.py:295
 msgid "Version history"
 msgstr "Historial de versiones"
 
-#: formwork/ui/editor/view.py:372
+#: formwork/ui/editor/view.py:377
 msgid "Earlier saved versions of this document"
 msgstr "Versiones guardadas anteriormente de este documento"
 
-#: formwork/ui/editor/view.py:374 formwork/ui/editor/view.py:375
-#: formwork/ui/home.py:206 formwork/ui/spellui.py:304
+#: formwork/ui/editor/view.py:379 formwork/ui/editor/view.py:380
+#: formwork/ui/home.py:214 formwork/ui/spellui.py:304
 msgid "Language"
 msgstr "Idioma"
 
-#: formwork/ui/editor/view.py:376 formwork/ui/editor/view.py:785
+#: formwork/ui/editor/view.py:381 formwork/ui/editor/view.py:809
 msgid "Română"
 msgstr "Română"
 
-#: formwork/ui/editor/view.py:377
+#: formwork/ui/editor/view.py:382
 msgid "The document's language: spelling, dates and numbers (1,5 or 1.5)"
 msgstr "Idioma del documento: ortografía, fechas y números (1,5 o 1.5)"
 
-#: formwork/ui/editor/view.py:378 formwork/ui/home.py:206
+#: formwork/ui/editor/view.py:383 formwork/ui/home.py:214
 msgid "Tags"
 msgstr "Etiquetas"
 
-#: formwork/ui/editor/view.py:379
+#: formwork/ui/editor/view.py:384
 msgid "Tags to find this document by in the library"
 msgstr "Etiquetas para encontrar este documento en la biblioteca"
 
-#: formwork/ui/editor/view.py:383 formwork/ui/pdfeditor.py:373
+#: formwork/ui/editor/view.py:388 formwork/ui/pdfeditor.py:373
 msgid "Fill"
 msgstr "Rellenar"
 
-#: formwork/ui/editor/view.py:384
+#: formwork/ui/editor/view.py:389
 msgid "Fill in"
 msgstr "Rellenar"
 
-#: formwork/ui/editor/view.py:385 formwork/ui/tools.py:110
+#: formwork/ui/editor/view.py:390 formwork/ui/tools.py:110
 msgid "Fill from a list"
 msgstr "Rellenar desde una lista"
 
-#: formwork/ui/editor/view.py:386
+#: formwork/ui/editor/view.py:391
 msgid "One filled copy per row of a spreadsheet or CSV file"
 msgstr "Una copia rellenada por cada fila de una hoja de cálculo o CSV"
 
-#: formwork/ui/editor/view.py:387
+#: formwork/ui/editor/view.py:392
 msgid "Next copy"
 msgstr "Copia siguiente"
 
-#: formwork/ui/editor/view.py:388
+#: formwork/ui/editor/view.py:393
 msgid "A new copy for next time, carrying values over (next month's form)"
-msgstr "Una copia nueva para la próxima vez, con los valores trasladados (el formulario del mes siguiente)"
+msgstr ""
+"Una copia nueva para la próxima vez, con los valores trasladados (el "
+"formulario del mes siguiente)"
 
-#: formwork/ui/editor/view.py:391 formwork/ui/home.py:80
+#: formwork/ui/editor/view.py:396 formwork/ui/home.py:88
 #: formwork/ui/pdfeditor.py:347 formwork/ui/pdfeditor.py:1563
 msgid "Print"
 msgstr "Imprimir"
 
-#: formwork/ui/editor/view.py:392
+#: formwork/ui/editor/view.py:397
 msgid "Blank form"
 msgstr "Formulario en blanco"
 
-#: formwork/ui/editor/view.py:393
+#: formwork/ui/editor/view.py:398
 msgid "Print or save the form empty, with lines to write on"
 msgstr "Imprime o guarda el formulario vacío, con líneas para escribir"
 
-#: formwork/ui/editor/view.py:394
+#: formwork/ui/editor/view.py:399
 msgid "Filled form"
 msgstr "Formulario rellenado"
 
-#: formwork/ui/editor/view.py:395
+#: formwork/ui/editor/view.py:400
 msgid "Print or save the form with its values and totals"
 msgstr "Imprime o guarda el formulario con sus valores y totales"
 
-#: formwork/ui/editor/view.py:396 formwork/ui/editor/view.py:783
+#: formwork/ui/editor/view.py:401 formwork/ui/editor/view.py:807
 msgid "Copies per sheet"
 msgstr "Copias por hoja"
 
-#: formwork/ui/editor/view.py:401 formwork/ui/pdfeditor.py:450
-#: formwork/ui/shortcuts.py:20
+#: formwork/ui/editor/view.py:406 formwork/ui/pdfeditor.py:450
+#: formwork/ui/shortcuts.py:21
 msgid "View"
 msgstr "Vista"
 
-#: formwork/ui/editor/view.py:402 formwork/ui/editor/view.py:639
-#: formwork/ui/editor/view.py:640 formwork/ui/pdfeditor.py:451
-#: formwork/ui/shortcuts.py:20
+#: formwork/ui/editor/view.py:407 formwork/ui/editor/view.py:663
+#: formwork/ui/editor/view.py:664 formwork/ui/pdfeditor.py:451
+#: formwork/ui/shortcuts.py:21
 msgid "Zoom"
 msgstr "Zoom"
 
-#: formwork/ui/editor/view.py:403 formwork/ui/pdfeditor.py:452
+#: formwork/ui/editor/view.py:408 formwork/ui/pdfeditor.py:452
 msgid "Fit"
 msgstr "Ajustar"
 
-#: formwork/ui/editor/view.py:403 formwork/ui/editor/view.py:645
+#: formwork/ui/editor/view.py:408 formwork/ui/editor/view.py:669
 msgid "Fit the page to the window"
 msgstr "Ajustar la página a la ventana"
 
-#: formwork/ui/editor/view.py:404
+#: formwork/ui/editor/view.py:409
 msgid "Real size"
 msgstr "Tamaño real"
 
-#: formwork/ui/editor/view.py:405 formwork/ui/editor/view.py:644
+#: formwork/ui/editor/view.py:410 formwork/ui/editor/view.py:668
 #: formwork/ui/pdfeditor.py:453 formwork/ui/pdfeditor.py:541
 msgid "Zoom in"
 msgstr "Acercar"
 
-#: formwork/ui/editor/view.py:405 formwork/ui/editor/view.py:644
+#: formwork/ui/editor/view.py:410 formwork/ui/editor/view.py:668
 #: formwork/ui/pdfeditor.py:453
 msgid "Zoom in (Ctrl+scroll)"
 msgstr "Acercar (Ctrl+rueda)"
 
-#: formwork/ui/editor/view.py:406 formwork/ui/editor/view.py:635
+#: formwork/ui/editor/view.py:411 formwork/ui/editor/view.py:659
 #: formwork/ui/pdfeditor.py:454 formwork/ui/pdfeditor.py:540
 msgid "Zoom out"
 msgstr "Alejar"
 
-#: formwork/ui/editor/view.py:406 formwork/ui/editor/view.py:635
+#: formwork/ui/editor/view.py:411 formwork/ui/editor/view.py:659
 #: formwork/ui/pdfeditor.py:454
 msgid "Zoom out (Ctrl+scroll)"
 msgstr "Alejar (Ctrl+rueda)"
 
-#: formwork/ui/editor/view.py:410 formwork/ui/pdfeditor.py:456
+#: formwork/ui/editor/view.py:415 formwork/ui/pdfeditor.py:456
 #: formwork/ui/spellui.py:391
 msgid "Show"
 msgstr "Mostrar"
 
-#: formwork/ui/editor/view.py:411
+#: formwork/ui/editor/view.py:416
 msgid "Guides"
 msgstr "Guías"
 
-#: formwork/ui/editor/view.py:411
-msgid "Show margins, holes and folds on screen (never printed from here)"
-msgstr "Mostrar en pantalla márgenes, agujeros y pliegues (nunca se imprimen desde aquí)"
-
 #: formwork/ui/editor/view.py:416
+msgid "Show margins, holes and folds on screen (never printed from here)"
+msgstr ""
+"Mostrar en pantalla márgenes, agujeros y pliegues (nunca se imprimen desde "
+"aquí)"
+
+#: formwork/ui/editor/view.py:421
 msgid "Print preview"
 msgstr "Vista previa de impresión"
 
-#: formwork/ui/editor/view.py:416
+#: formwork/ui/editor/view.py:421
 msgid "Show the exact printed result beside the page (F9)"
 msgstr "Mostrar el resultado impreso exacto junto a la página (F9)"
 
-#: formwork/ui/editor/view.py:422
+#: formwork/ui/editor/view.py:427
 msgid "Navigation"
 msgstr "Navegación"
 
-#: formwork/ui/editor/view.py:422
+#: formwork/ui/editor/view.py:427
 msgid "The document's headings: click one to go there"
 msgstr "Los títulos del documento: haz clic en uno para ir allí"
 
-#: formwork/ui/editor/view.py:424 formwork/ui/shortcuts.py:20
-#: formwork/ui/window.py:208
+#: formwork/ui/editor/view.py:429 formwork/ui/shortcuts.py:21
+#: formwork/ui/window.py:209
 msgid "Library"
 msgstr "Biblioteca"
 
-#: formwork/ui/editor/view.py:424
+#: formwork/ui/editor/view.py:429
 msgid "Show or hide the library (F8)"
 msgstr "Mostrar u ocultar la biblioteca (F8)"
 
-#: formwork/ui/editor/view.py:427
+#: formwork/ui/editor/view.py:432
 msgid "Window"
 msgstr "Ventana"
 
-#: formwork/ui/editor/view.py:428 formwork/ui/shortcuts.py:20
+#: formwork/ui/editor/view.py:433 formwork/ui/shortcuts.py:21
 msgid "Full screen"
 msgstr "Pantalla completa"
 
-#: formwork/ui/editor/view.py:428
+#: formwork/ui/editor/view.py:433
 msgid "Full screen (F11)"
 msgstr "Pantalla completa (F11)"
 
-#: formwork/ui/editor/view.py:433 formwork/ui/editor/view.py:434
-#: formwork/ui/editor/view.py:613
+#: formwork/ui/editor/view.py:438 formwork/ui/editor/view.py:439
+#: formwork/ui/editor/view.py:637
 msgid "Format"
 msgstr "Formato"
 
-#: formwork/ui/editor/view.py:454 formwork/ui/editor/view.py:470
+#: formwork/ui/editor/view.py:459 formwork/ui/editor/view.py:490
 msgid "Click in the text first"
 msgstr "Haz clic primero en el texto"
 
-#: formwork/ui/editor/view.py:454
+#: formwork/ui/editor/view.py:459
 msgid "Select some text first"
 msgstr "Selecciona primero algo de texto"
 
-#: formwork/ui/editor/view.py:514
+#: formwork/ui/editor/view.py:538
 msgid "No headings yet: use the Heading styles on Home."
 msgstr "Aún no hay títulos: usa los estilos de Título en Inicio."
 
-#: formwork/ui/editor/view.py:592
+#: formwork/ui/editor/view.py:616
 msgid "Click a block on the page first"
 msgstr "Haz clic primero en un bloque de la página"
 
-#: formwork/ui/editor/view.py:613
+#: formwork/ui/editor/view.py:637
 #, python-brace-format
 msgid "Format · {name}"
 msgstr "Formato · {name}"
 
-#: formwork/ui/editor/view.py:628
+#: formwork/ui/editor/view.py:652
 msgid "Page 1 of 1"
 msgstr "Página 1 de 1"
 
-#: formwork/ui/editor/view.py:662
+#: formwork/ui/editor/view.py:686
 #, python-brace-format
 msgid "Page {value} of {count}"
 msgstr "Página {value} de {count}"
 
-#: formwork/ui/editor/view.py:674
+#: formwork/ui/editor/view.py:698
 #, python-brace-format
 msgid "{n} word"
 msgid_plural "{n} words"
 msgstr[0] "{n} palabra"
 msgstr[1] "{n} palabras"
 
-#: formwork/ui/editor/view.py:760 formwork/ui/editor/view.py:804
-#: formwork/ui/home.py:202 formwork/ui/home.py:247 formwork/ui/home.py:300
+#: formwork/ui/editor/view.py:784 formwork/ui/editor/view.py:828
+#: formwork/ui/home.py:210 formwork/ui/home.py:255 formwork/ui/home.py:308
 #: formwork/ui/pdfeditor.py:1306 formwork/ui/sidebar.py:329
 #: formwork/ui/tools.py:378 formwork/ui/window.py:64 formwork/ui/window.py:77
-#: formwork/ui/window.py:85 formwork/ui/window.py:95 formwork/ui/window.py:398
-#: formwork/ui/window.py:476
+#: formwork/ui/window.py:85 formwork/ui/window.py:95 formwork/ui/window.py:406
+#: formwork/ui/window.py:484
 msgid "Untitled"
 msgstr "Sin título"
 
-#: formwork/ui/editor/view.py:780 formwork/ui/home.py:205
+#: formwork/ui/editor/view.py:804 formwork/ui/home.py:213
 msgid "Paper"
 msgstr "Papel"
 
-#: formwork/ui/editor/view.py:785
+#: formwork/ui/editor/view.py:809
 msgid "Language and number format"
 msgstr "Idioma y formato de números"
 
-#: formwork/ui/editor/view.py:791
+#: formwork/ui/editor/view.py:815
 msgid "Match the language above"
 msgstr "Igual que el idioma de arriba"
 
-#: formwork/ui/editor/view.py:791 formwork/ui/spellui.py:292
+#: formwork/ui/editor/view.py:815 formwork/ui/spellui.py:292
 msgid "Off"
 msgstr "Desactivado"
 
-#: formwork/ui/editor/view.py:802
+#: formwork/ui/editor/view.py:826
 msgid "Spelling dictionary"
 msgstr "Diccionario ortográfico"
 
-#: formwork/ui/editor/view.py:824
+#: formwork/ui/editor/view.py:848
 msgid "Bottom"
 msgstr "Abajo"
 
-#: formwork/ui/editor/view.py:824 formwork/ui/page/views.py:67
+#: formwork/ui/editor/view.py:848 formwork/ui/page/views.py:67
 #: formwork/ui/pdfeditor.py:413 formwork/ui/templateeditor.py:668
 msgid "Left"
 msgstr "Izquierda"
 
-#: formwork/ui/editor/view.py:824 formwork/ui/page/views.py:67
+#: formwork/ui/editor/view.py:848 formwork/ui/page/views.py:67
 #: formwork/ui/pdfeditor.py:414 formwork/ui/templateeditor.py:669
 msgid "Right"
 msgstr "Derecha"
 
-#: formwork/ui/editor/view.py:824
+#: formwork/ui/editor/view.py:848
 msgid "Top"
 msgstr "Arriba"
 
-#: formwork/ui/editor/view.py:826 formwork/ui/templateeditor.py:569
+#: formwork/ui/editor/view.py:850 formwork/ui/templateeditor.py:569
 msgid "Margins (mm)"
 msgstr "Márgenes (mm)"
 
-#: formwork/ui/editor/view.py:828
+#: formwork/ui/editor/view.py:852
 msgid "Use the template's margins"
 msgstr "Usar los márgenes de la plantilla"
 
-#: formwork/ui/editor/view.py:850
+#: formwork/ui/editor/view.py:874
 msgid "More page settings…"
 msgstr "Más ajustes de página…"
 
-#: formwork/ui/editor/view.py:897
+#: formwork/ui/editor/view.py:921
 msgid "Use"
 msgstr "Usar"
 
-#: formwork/ui/editor/view.py:897
+#: formwork/ui/editor/view.py:921
 msgid "Watermark text"
 msgstr "Texto de la marca de agua"
 
-#: formwork/ui/editor/view.py:901
+#: formwork/ui/editor/view.py:925
 msgid "Custom text…"
 msgstr "Texto personalizado…"
 
-#: formwork/ui/editor/view.py:903
+#: formwork/ui/editor/view.py:927
 msgid "Across"
 msgstr "Horizontal"
 
-#: formwork/ui/editor/view.py:903
+#: formwork/ui/editor/view.py:927
 msgid "Diagonal"
 msgstr "Diagonal"
 
-#: formwork/ui/editor/view.py:904
+#: formwork/ui/editor/view.py:928
 msgid "Remove watermark"
 msgstr "Quitar la marca de agua"
 
-#: formwork/ui/editor/view.py:924
+#: formwork/ui/editor/view.py:948
 msgid "Thick line"
 msgstr "Línea gruesa"
 
-#: formwork/ui/editor/view.py:924
+#: formwork/ui/editor/view.py:948
 msgid "Thin line"
 msgstr "Línea fina"
 
-#: formwork/ui/editor/view.py:925
+#: formwork/ui/editor/view.py:949
 msgid "Dashed"
 msgstr "Discontinua"
 
-#: formwork/ui/editor/view.py:925
+#: formwork/ui/editor/view.py:949
 msgid "Double line"
 msgstr "Línea doble"
 
-#: formwork/ui/editor/view.py:926
+#: formwork/ui/editor/view.py:950
 msgid "Dotted"
 msgstr "Punteada"
 
-#: formwork/ui/editor/view.py:977 formwork/ui/page/canvas.py:721
+#: formwork/ui/editor/view.py:1001 formwork/ui/page/canvas.py:726
 #: formwork/ui/pdfeditor.py:1550
 msgid "Add page numbers"
 msgstr "Añadir números de página"
 
-#: formwork/ui/editor/view.py:979 formwork/ui/page/canvas.py:723
+#: formwork/ui/editor/view.py:1003 formwork/ui/page/canvas.py:728
 msgid "Remove page numbers"
 msgstr "Quitar los números de página"
 
-#: formwork/ui/editor/view.py:981
+#: formwork/ui/editor/view.py:1005
 msgid "Change them in the template…"
 msgstr "Cambiarlos en la plantilla…"
 
-#: formwork/ui/editor/view.py:988 formwork/ui/page/canvas.py:709
+#: formwork/ui/editor/view.py:1012 formwork/ui/page/canvas.py:714
 msgid "Start at"
 msgstr "Empezar en"
 
-#: formwork/ui/editor/view.py:991
+#: formwork/ui/editor/view.py:1015
 msgid "First page number"
 msgstr "Número de la primera página"
 
-#: formwork/ui/editor/view.py:995
+#: formwork/ui/editor/view.py:1019
 msgid ""
 "Right-click a page for more: hide one page's number, start numbering there"
-msgstr "Clic derecho en una página para más: ocultar el número de una página, empezar a numerar allí"
+msgstr ""
+"Clic derecho en una página para más: ocultar el número de una página, "
+"empezar a numerar allí"
 
-#: formwork/ui/editor/view.py:1010
+#: formwork/ui/editor/view.py:1034
 #, python-brace-format
 msgid "Export failed: {error}"
 msgstr "Falló la exportación: {error}"
 
-#: formwork/ui/editor/view.py:1015 formwork/ui/pdfeditor.py:1781
+#: formwork/ui/editor/view.py:1039 formwork/ui/pdfeditor.py:1781
 #: formwork/ui/sidebar.py:410
 #, python-brace-format
 msgid "Can't write {name}: {strerror}"
 msgstr "No se puede escribir {name}: {strerror}"
 
-#: formwork/ui/editor/view.py:1017 formwork/ui/pdfeditor.py:1785
+#: formwork/ui/editor/view.py:1041 formwork/ui/pdfeditor.py:1785
 #: formwork/ui/poster.py:285 formwork/ui/sidebar.py:394
 #: formwork/ui/tools.py:416
 msgid "Saved"
 msgstr "Guardado"
 
-#: formwork/ui/editor/view.py:1030
+#: formwork/ui/editor/view.py:1054
 #, python-brace-format
 msgid "Can't print: {error}"
 msgstr "No se puede imprimir: {error}"
 
-#: formwork/ui/editor/view.py:1033 formwork/ui/pdfeditor.py:1797
+#: formwork/ui/editor/view.py:1057 formwork/ui/pdfeditor.py:1797
 #: formwork/ui/poster.py:304
 msgid "Printing failed"
 msgstr "Falló la impresión"
@@ -1832,7 +1879,7 @@ msgstr "Guardar como PDF"
 msgid "PDF documents"
 msgstr "Documentos PDF"
 
-#: formwork/ui/files.py:31 formwork/ui/window.py:985
+#: formwork/ui/files.py:31 formwork/ui/window.py:993
 msgid "Show in folder"
 msgstr "Mostrar en la carpeta"
 
@@ -2029,222 +2076,228 @@ msgstr "Haz clic primero en un párrafo o título"
 msgid "This can't be changed here"
 msgstr "Esto no se puede cambiar aquí"
 
-#: formwork/ui/home.py:69
+#: formwork/ui/home.py:77
 msgid "Back"
 msgstr "Atrás"
 
-#: formwork/ui/home.py:69
+#: formwork/ui/home.py:77
 msgid "Back to the document (Escape)"
 msgstr "Volver al documento (Esc)"
 
-#: formwork/ui/home.py:73 formwork/ui/home.py:94 formwork/ui/ribbon.py:233
+#: formwork/ui/home.py:81 formwork/ui/home.py:102 formwork/ui/ribbon.py:233
 msgid "Home"
 msgstr "Inicio"
 
-#: formwork/ui/home.py:73
+#: formwork/ui/home.py:81
 msgid "Start: new and recent"
 msgstr "Inicio: nuevo y reciente"
 
-#: formwork/ui/home.py:74 formwork/ui/home.py:95 formwork/ui/home.py:104
+#: formwork/ui/home.py:82 formwork/ui/home.py:103 formwork/ui/home.py:112
 msgid "New"
 msgstr "Nuevo"
 
-#: formwork/ui/home.py:74
+#: formwork/ui/home.py:82
 msgid "Start a document, from a template, a paper form or a PDF"
-msgstr "Empieza un documento, desde una plantilla, un formulario en papel o un PDF"
+msgstr ""
+"Empieza un documento, desde una plantilla, un formulario en papel o un PDF"
 
-#: formwork/ui/home.py:75
+#: formwork/ui/home.py:83
 msgid "Everything in your library, and files on disk"
 msgstr "Todo lo de tu biblioteca y los archivos del disco"
 
-#: formwork/ui/home.py:75 formwork/ui/home.py:110 formwork/ui/sidebar.py:260
+#: formwork/ui/home.py:83 formwork/ui/home.py:118 formwork/ui/sidebar.py:260
 #: formwork/ui/sidebar.py:271
 msgid "Open"
 msgstr "Abrir"
 
-#: formwork/ui/home.py:76
+#: formwork/ui/home.py:84
 msgid "About the open document"
 msgstr "Acerca del documento abierto"
 
-#: formwork/ui/home.py:76 formwork/ui/home.py:132
+#: formwork/ui/home.py:84 formwork/ui/home.py:140
 msgid "Info"
 msgstr "Información"
 
-#: formwork/ui/home.py:79
+#: formwork/ui/home.py:87
 msgid "Save a copy"
 msgstr "Guardar una copia"
 
-#: formwork/ui/home.py:79
+#: formwork/ui/home.py:87
 msgid "Save as PDF, Excel or a file to share (Ctrl+P)"
 msgstr "Guardar como PDF, Excel o un archivo para compartir (Ctrl+P)"
 
-#: formwork/ui/home.py:80 formwork/ui/pdfeditor.py:347
+#: formwork/ui/home.py:88 formwork/ui/pdfeditor.py:347
 msgid "Print (Ctrl+P)"
 msgstr "Imprimir (Ctrl+P)"
 
-#: formwork/ui/home.py:81 formwork/ui/sidebar.py:444 formwork/ui/window.py:534
+#: formwork/ui/home.py:89 formwork/ui/sidebar.py:444 formwork/ui/window.py:542
 msgid "Close"
 msgstr "Cerrar"
 
-#: formwork/ui/home.py:81
+#: formwork/ui/home.py:89
 msgid "Close the open document (Ctrl+W)"
 msgstr "Cerrar el documento abierto (Ctrl+W)"
 
-#: formwork/ui/home.py:84
+#: formwork/ui/home.py:92
 msgid "Import paper form…"
 msgstr "Importar formulario en papel…"
 
-#: formwork/ui/home.py:85 formwork/ui/home.py:291
+#: formwork/ui/home.py:93 formwork/ui/home.py:299
 msgid "Turn a photo or scan of a paper form into one you can fill (Ctrl+I)"
-msgstr "Convierte una foto o escaneo de un formulario en papel en uno que puedas rellenar (Ctrl+I)"
+msgstr ""
+"Convierte una foto o escaneo de un formulario en papel en uno que puedas "
+"rellenar (Ctrl+I)"
 
-#: formwork/ui/home.py:86
+#: formwork/ui/home.py:94
 msgid "Print a picture at real size over several sheets"
 msgstr "Imprime una imagen a tamaño real en varias hojas"
 
-#: formwork/ui/home.py:86
+#: formwork/ui/home.py:94
 msgid "Print big…"
 msgstr "Imprimir en grande…"
 
-#: formwork/ui/home.py:87 formwork/ui/tools.py:335
+#: formwork/ui/home.py:95 formwork/ui/tools.py:335
 msgid "Backups"
 msgstr "Copias de seguridad"
 
-#: formwork/ui/home.py:88
+#: formwork/ui/home.py:96
 msgid "Options"
 msgstr "Opciones"
 
-#: formwork/ui/home.py:90
+#: formwork/ui/home.py:98
 msgid "About"
 msgstr "Acerca de"
 
-#: formwork/ui/home.py:99
+#: formwork/ui/home.py:107
 msgid "Recent"
 msgstr "Recientes"
 
-#: formwork/ui/home.py:100
+#: formwork/ui/home.py:108
 msgid "Nothing yet. Documents you make or open show up here."
 msgstr "Nada todavía. Los documentos que crees o abras aparecen aquí."
 
-#: formwork/ui/home.py:111
+#: formwork/ui/home.py:119
 msgid "Search by name"
 msgstr "Buscar por nombre"
 
-#: formwork/ui/home.py:115 formwork/ui/shortcuts.py:15 formwork/ui/window.py:46
+#: formwork/ui/home.py:123 formwork/ui/shortcuts.py:15 formwork/ui/window.py:46
 #: formwork/ui/window.py:52
 msgid "Documents"
 msgstr "Documentos"
 
-#: formwork/ui/home.py:115
+#: formwork/ui/home.py:123
 msgid "Everything"
 msgstr "Todo"
 
-#: formwork/ui/home.py:115 formwork/ui/window.py:49 formwork/ui/window.py:52
+#: formwork/ui/home.py:123 formwork/ui/window.py:49 formwork/ui/window.py:52
 msgid "PDFs & scans"
 msgstr "PDF y escaneos"
 
-#: formwork/ui/home.py:118
+#: formwork/ui/home.py:126
 msgid "Browse…"
 msgstr "Examinar…"
 
-#: formwork/ui/home.py:118
+#: formwork/ui/home.py:126
 msgid "Open a PDF or a picture from disk (Ctrl+O)"
 msgstr "Abrir un PDF o una imagen del disco (Ctrl+O)"
 
-#: formwork/ui/home.py:123
+#: formwork/ui/home.py:131
 msgid "Nothing found."
 msgstr "No se encontró nada."
 
-#: formwork/ui/home.py:126
+#: formwork/ui/home.py:134
 msgid "Saved blocks, templates and folders are in the library panel (F8)"
-msgstr "Los bloques guardados, las plantillas y las carpetas están en el panel de la biblioteca (F8)"
+msgstr ""
+"Los bloques guardados, las plantillas y las carpetas están en el panel de la "
+"biblioteca (F8)"
 
-#: formwork/ui/home.py:202 formwork/ui/home.py:272
+#: formwork/ui/home.py:210 formwork/ui/home.py:280
 msgid "Document"
 msgstr "Documento"
 
-#: formwork/ui/home.py:202 formwork/ui/home.py:211
+#: formwork/ui/home.py:210 formwork/ui/home.py:219
 msgid "Kind"
 msgstr "Tipo"
 
-#: formwork/ui/home.py:202 formwork/ui/home.py:211 formwork/ui/scanview.py:31
+#: formwork/ui/home.py:210 formwork/ui/home.py:219 formwork/ui/scanview.py:31
 msgid "Title"
 msgstr "Título"
 
-#: formwork/ui/home.py:204
+#: formwork/ui/home.py:212
 msgid "Words"
 msgstr "Palabras"
 
-#: formwork/ui/home.py:212
+#: formwork/ui/home.py:220
 msgid "Added"
 msgstr "Añadido"
 
-#: formwork/ui/home.py:212
+#: formwork/ui/home.py:220
 msgid "Comments and marks"
 msgstr "Comentarios y marcas"
 
-#: formwork/ui/home.py:213 formwork/ui/pdfeditor.py:162
+#: formwork/ui/home.py:221 formwork/ui/pdfeditor.py:162
 #: formwork/ui/pdfeditor.py:466
 msgid "Comments"
 msgstr "Comentarios"
 
-#: formwork/ui/home.py:214
+#: formwork/ui/home.py:222
 msgid "Text of the PDF"
 msgstr "Texto del PDF"
 
-#: formwork/ui/home.py:216
+#: formwork/ui/home.py:224
 msgid "Open a document or a PDF to see its details here."
 msgstr "Abre un documento o un PDF para ver aquí sus detalles."
 
-#: formwork/ui/home.py:269
+#: formwork/ui/home.py:277
 #, python-brace-format
 msgid "{what}, folder {where}"
 msgstr "{what}, carpeta {where}"
 
-#: formwork/ui/home.py:276
+#: formwork/ui/home.py:284
 #, python-brace-format
 msgid "PDF, {n} page"
 msgid_plural "PDF, {n} pages"
 msgstr[0] "PDF, {n} página"
 msgstr[1] "PDF, {n} páginas"
 
-#: formwork/ui/home.py:277
+#: formwork/ui/home.py:285
 #, python-brace-format
 msgid "Scan, {n} page"
 msgid_plural "Scan, {n} pages"
 msgstr[0] "Escaneo, {n} página"
 msgstr[1] "Escaneo, {n} páginas"
 
-#: formwork/ui/home.py:289
+#: formwork/ui/home.py:297
 msgid "Blank document"
 msgstr "Documento en blanco"
 
-#: formwork/ui/home.py:289
+#: formwork/ui/home.py:297
 msgid "New blank document (Ctrl+N)"
 msgstr "Nuevo documento en blanco (Ctrl+N)"
 
-#: formwork/ui/home.py:290
+#: formwork/ui/home.py:298
 msgid "Paper form"
 msgstr "Formulario en papel"
 
-#: formwork/ui/home.py:292
+#: formwork/ui/home.py:300
 msgid "Open a PDF"
 msgstr "Abrir un PDF"
 
-#: formwork/ui/home.py:293
+#: formwork/ui/home.py:301
 msgid "Open a PDF to fill, sign, mark up or rearrange its pages"
-msgstr "Abre un PDF para rellenarlo, firmarlo, anotarlo o reordenar sus páginas"
+msgstr ""
+"Abre un PDF para rellenarlo, firmarlo, anotarlo o reordenar sus páginas"
 
-#: formwork/ui/home.py:296
+#: formwork/ui/home.py:304
 #, python-brace-format
 msgid "New document on “{name}”"
 msgstr "Documento nuevo con «{name}»"
 
-#: formwork/ui/home.py:302
+#: formwork/ui/home.py:310
 msgid "More templates"
 msgstr "Más plantillas"
 
-#: formwork/ui/home.py:303
+#: formwork/ui/home.py:311
 #, python-brace-format
 msgid "All {shown} templates"
 msgstr "Las {shown} plantillas"
@@ -2258,7 +2311,7 @@ msgstr "Necesita {value} (¿está instalado WeasyPrint?)"
 msgid "Copy with contents"
 msgstr "Copiar con el contenido"
 
-#: formwork/ui/menu.py:26 formwork/ui/menu.py:252
+#: formwork/ui/menu.py:26 formwork/ui/menu.py:258
 msgid "Select all"
 msgstr "Seleccionar todo"
 
@@ -2390,12 +2443,12 @@ msgstr "Posición solo en esta página"
 msgid "Reset position"
 msgstr "Restablecer posición"
 
-#: formwork/ui/menu.py:42 formwork/ui/page/canvas.py:673
+#: formwork/ui/menu.py:42 formwork/ui/page/canvas.py:678
 msgid "Insert text box"
 msgstr "Insertar cuadro de texto"
 
-#: formwork/ui/menu.py:43 formwork/ui/page/canvas.py:674
-#: formwork/ui/page/canvas.py:728
+#: formwork/ui/menu.py:43 formwork/ui/page/canvas.py:679
+#: formwork/ui/page/canvas.py:733
 msgid "Insert shape…"
 msgstr "Insertar forma…"
 
@@ -2444,11 +2497,11 @@ msgstr "Bajar"
 msgid "Move up"
 msgstr "Subir"
 
-#: formwork/ui/menu.py:47 formwork/ui/page/canvas.py:1827
+#: formwork/ui/menu.py:47 formwork/ui/page/canvas.py:1838
 msgid "From Blocks"
 msgstr "Desde Bloques"
 
-#: formwork/ui/menu.py:47 formwork/ui/page/canvas.py:1823
+#: formwork/ui/menu.py:47 formwork/ui/page/canvas.py:1834
 #: formwork/ui/page/exact_view.py:215
 msgid "Picture…"
 msgstr "Imagen…"
@@ -2458,83 +2511,83 @@ msgstr "Imagen…"
 msgid "{label}, on"
 msgstr "{label}, activado"
 
-#: formwork/ui/page/canvas.py:678
+#: formwork/ui/page/canvas.py:683
 #, python-brace-format
 msgid "Page {n} of {count}"
 msgstr "Página {n} de {count}"
 
-#: formwork/ui/page/canvas.py:680
+#: formwork/ui/page/canvas.py:685
 msgid " · no number"
 msgstr " · sin número"
 
-#: formwork/ui/page/canvas.py:680
+#: formwork/ui/page/canvas.py:685
 #, python-brace-format
 msgid " · numbered {value}"
 msgstr " · numerada {value}"
 
-#: formwork/ui/page/canvas.py:681
+#: formwork/ui/page/canvas.py:686
 msgid "Page numbering and this page"
 msgstr "Numeración y esta página"
 
-#: formwork/ui/page/canvas.py:705
+#: formwork/ui/page/canvas.py:710
 msgid "Hide page number"
 msgstr "Ocultar el número de página"
 
-#: formwork/ui/page/canvas.py:705
+#: formwork/ui/page/canvas.py:710
 msgid "Show page number"
 msgstr "Mostrar el número de página"
 
-#: formwork/ui/page/canvas.py:707
+#: formwork/ui/page/canvas.py:712
 msgid "Start numbering here"
 msgstr "Empezar a numerar aquí"
 
-#: formwork/ui/page/canvas.py:712 formwork/ui/pdfeditor.py:508
+#: formwork/ui/page/canvas.py:717 formwork/ui/pdfeditor.py:508
 msgid "First number"
 msgstr "Primer número"
 
-#: formwork/ui/page/canvas.py:718
+#: formwork/ui/page/canvas.py:723
 msgid "Hide header and footer"
 msgstr "Ocultar encabezado y pie"
 
-#: formwork/ui/page/canvas.py:718
+#: formwork/ui/page/canvas.py:723
 msgid "Show header and footer"
 msgstr "Mostrar encabezado y pie"
 
-#: formwork/ui/page/canvas.py:726
+#: formwork/ui/page/canvas.py:731
 msgid "Different margins for this page"
 msgstr "Márgenes distintos para esta página"
 
-#: formwork/ui/page/canvas.py:726
+#: formwork/ui/page/canvas.py:731
 msgid "Use document margins"
 msgstr "Usar los márgenes del documento"
 
-#: formwork/ui/page/canvas.py:732
+#: formwork/ui/page/canvas.py:737
 msgid "Delete this page and its content"
 msgstr "Eliminar esta página y su contenido"
 
-#: formwork/ui/page/canvas.py:733
+#: formwork/ui/page/canvas.py:738
 #, python-brace-format
 msgid "Delete pages {value}–{value2} (one run of content)"
 msgstr "Eliminar las páginas {value}–{value2} (un solo bloque de contenido)"
 
-#: formwork/ui/page/canvas.py:778
+#: formwork/ui/page/canvas.py:783
 msgid "That picture can't be read."
 msgstr "Esa imagen no se puede leer."
 
-#: formwork/ui/page/canvas.py:781 formwork/ui/page/canvas.py:896
+#: formwork/ui/page/canvas.py:786 formwork/ui/page/canvas.py:901
 msgid "This document already holds as many pictures as it can."
 msgstr "Este documento ya tiene todas las imágenes que admite."
 
-#: formwork/ui/page/canvas.py:1016
+#: formwork/ui/page/canvas.py:1021
 msgid "Right-click to add text, a table, a picture…"
 msgstr "Clic derecho para añadir texto, una tabla, una imagen…"
 
-#: formwork/ui/page/canvas.py:1634 formwork/ui/page/canvas.py:1637
+#: formwork/ui/page/canvas.py:1645 formwork/ui/page/canvas.py:1648
 #: formwork/ui/page/insert.py:174
 msgid "Insert here"
 msgstr "Insertar aquí"
 
-#: formwork/ui/page/canvas.py:1683
+#: formwork/ui/page/canvas.py:1694
 msgid "Drag to move anywhere on the page"
 msgstr "Arrastra para moverlo a cualquier parte de la página"
 
@@ -2613,7 +2666,8 @@ msgstr "Mover"
 
 #: formwork/ui/page/exact_view.py:776
 msgid "Move boxes with the mouse (Alt+arrows nudge the focused one)"
-msgstr "Mueve los cuadros con el ratón (Alt+flechas desplaza el que tiene el foco)"
+msgstr ""
+"Mueve los cuadros con el ratón (Alt+flechas desplaza el que tiene el foco)"
 
 #: formwork/ui/page/exact_view.py:777
 msgid "Add a text box below the focused one"
@@ -2723,7 +2777,8 @@ msgstr "Forma: haz clic para escribir, arrastra para mover"
 #: formwork/ui/page/frames.py:47
 #, python-brace-format
 msgid "{inside}, drag the corner to resize, right-click for more"
-msgstr "{inside}, arrastra la esquina para cambiar el tamaño, clic derecho para más"
+msgstr ""
+"{inside}, arrastra la esquina para cambiar el tamaño, clic derecho para más"
 
 #: formwork/ui/page/frames.py:69
 #, python-brace-format
@@ -2820,7 +2875,9 @@ msgstr "{cols} columnas × {rows} filas"
 
 #: formwork/ui/page/insert.py:192
 msgid "A label with a line to fill in: text, number, date, period or choice"
-msgstr "Una etiqueta con una línea para rellenar: texto, número, fecha, periodo u opción"
+msgstr ""
+"Una etiqueta con una línea para rellenar: texto, número, fecha, periodo u "
+"opción"
 
 #: formwork/ui/page/insert.py:205
 msgid "Paste what you copied here: text, a table, a picture (Ctrl+V)"
@@ -2830,7 +2887,7 @@ msgstr "Pega aquí lo que copiaste: texto, una tabla, una imagen (Ctrl+V)"
 msgid "Saved blocks"
 msgstr "Bloques guardados"
 
-#: formwork/ui/page/insert.py:238 formwork/ui/window.py:1172
+#: formwork/ui/page/insert.py:238 formwork/ui/window.py:1180
 msgid "Insert a blank copy"
 msgstr "Insertar una copia en blanco"
 
@@ -2876,7 +2933,9 @@ msgstr "Elipse"
 
 #: formwork/ui/page/shapes.py:28
 msgid "Click each corner; click the first one again, or press Enter, to finish"
-msgstr "Haz clic en cada esquina; vuelve a hacer clic en la primera, o pulsa Intro, para terminar"
+msgstr ""
+"Haz clic en cada esquina; vuelve a hacer clic en la primera, o pulsa Intro, "
+"para terminar"
 
 #: formwork/ui/page/shapes.py:28
 msgid "Corner by corner"
@@ -2913,7 +2972,9 @@ msgstr "Quitar todas las formas de esta página"
 #: formwork/ui/page/shapes.py:177
 msgid ""
 "Shapes can reach the paper's edge. Most printers leave 5 mm there blank."
-msgstr "Las formas pueden llegar al borde del papel. La mayoría de las impresoras dejan ahí 5 mm en blanco."
+msgstr ""
+"Las formas pueden llegar al borde del papel. La mayoría de las impresoras "
+"dejan ahí 5 mm en blanco."
 
 #: formwork/ui/page/shapes.py:193
 msgid "Page number: drag to move it, right-click for more"
@@ -2931,7 +2992,9 @@ msgstr "Mostrar como «{example}»"
 
 #: formwork/ui/page/sheet.py:71
 msgid "Drag to move, drag the corner to resize, right-click for more"
-msgstr "Arrastra para mover, arrastra la esquina para cambiar el tamaño, clic derecho para más"
+msgstr ""
+"Arrastra para mover, arrastra la esquina para cambiar el tamaño, clic "
+"derecho para más"
 
 #: formwork/ui/page/sheet.py:72
 msgid "Picture on the page"
@@ -3206,7 +3269,9 @@ msgstr "Seleccionar"
 
 #: formwork/ui/pdfeditor.py:335
 msgid "Select text to copy or mark, or click a mark to move it (Escape)"
-msgstr "Selecciona texto para copiarlo o marcarlo, o haz clic en una marca para moverla (Esc)"
+msgstr ""
+"Selecciona texto para copiarlo o marcarlo, o haz clic en una marca para "
+"moverla (Esc)"
 
 #: formwork/ui/pdfeditor.py:336
 msgid "Copy the selected text (Ctrl+C)"
@@ -3480,7 +3545,9 @@ msgstr "Recortar"
 
 #: formwork/ui/pdfeditor.py:425
 msgid "Drag a box round what to keep; the rest is cut off when saved"
-msgstr "Arrastra un cuadro alrededor de lo que quieres conservar; el resto se corta al guardar"
+msgstr ""
+"Arrastra un cuadro alrededor de lo que quieres conservar; el resto se corta "
+"al guardar"
 
 #: formwork/ui/pdfeditor.py:427
 msgid "Crop every page like the current one"
@@ -3521,7 +3588,9 @@ msgstr "Censurar"
 #: formwork/ui/pdfeditor.py:442
 msgid ""
 "Drag over what must go: it is blacked out and removed for good when you save"
-msgstr "Arrastra sobre lo que debe desaparecer: se tapa en negro y se elimina para siempre al guardar"
+msgstr ""
+"Arrastra sobre lo que debe desaparecer: se tapa en negro y se elimina para "
+"siempre al guardar"
 
 #: formwork/ui/pdfeditor.py:443
 msgid "Drag to cover something with white"
@@ -3682,7 +3751,9 @@ msgstr "Copiado"
 msgid ""
 "Drag over text to select it; click a mark to move it, drag its corner to "
 "resize, double-click to edit"
-msgstr "Arrastra sobre el texto para seleccionarlo; haz clic en una marca para moverla, arrastra su esquina para cambiar el tamaño, doble clic para editar"
+msgstr ""
+"Arrastra sobre el texto para seleccionarlo; haz clic en una marca para "
+"moverla, arrastra su esquina para cambiar el tamaño, doble clic para editar"
 
 #: formwork/ui/pdfeditor.py:1072
 msgid "Drag over the words to highlight"
@@ -3714,7 +3785,8 @@ msgstr "Haz clic para sellar"
 
 #: formwork/ui/pdfeditor.py:1076
 msgid "Drag over what must be removed; it goes for good when you save"
-msgstr "Arrastra sobre lo que hay que eliminar; desaparece para siempre al guardar"
+msgstr ""
+"Arrastra sobre lo que hay que eliminar; desaparece para siempre al guardar"
 
 #: formwork/ui/pdfeditor.py:1077
 msgid "Drag over what to cover with white"
@@ -3724,7 +3796,9 @@ msgstr "Arrastra sobre lo que quieres cubrir con blanco"
 msgid ""
 "Drag where people will type (or click for a standard size); double-click a "
 "field to rename it"
-msgstr "Arrastra donde se escribirá (o haz clic para un tamaño estándar); doble clic en un campo para cambiarle el nombre"
+msgstr ""
+"Arrastra donde se escribirá (o haz clic para un tamaño estándar); doble clic "
+"en un campo para cambiarle el nombre"
 
 #: formwork/ui/pdfeditor.py:1079
 msgid "Drag a box for several lines of text"
@@ -3736,7 +3810,9 @@ msgstr "Haz clic donde va la casilla"
 
 #: formwork/ui/pdfeditor.py:1081
 msgid "Drag a box round what to keep; the dimmed part is cut off when you save"
-msgstr "Arrastra un cuadro alrededor de lo que quieres conservar; la parte atenuada se corta al guardar"
+msgstr ""
+"Arrastra un cuadro alrededor de lo que quieres conservar; la parte atenuada "
+"se corta al guardar"
 
 #: formwork/ui/pdfeditor.py:1117
 msgid " (Ctrl+Enter to finish)"
@@ -3748,7 +3824,8 @@ msgstr "Demasiado pequeño: arrastra un cuadro más grande"
 
 #: formwork/ui/pdfeditor.py:1190
 msgid "Crop one page first (Crop tool), then use it on all"
-msgstr "Recorta primero una página (herramienta Recortar) y luego aplícalo a todas"
+msgstr ""
+"Recorta primero una página (herramienta Recortar) y luego aplícalo a todas"
 
 #: formwork/ui/pdfeditor.py:1200
 msgid "Can't read that picture"
@@ -3842,7 +3919,7 @@ msgstr "Ir a la página {value}"
 
 #: formwork/ui/pdfeditor.py:1508 formwork/ui/pdfeditor.py:1509
 #: formwork/ui/sidebar.py:226 formwork/ui/sidebar.py:374
-#: formwork/ui/window.py:1247
+#: formwork/ui/window.py:1255
 msgid "Rename"
 msgstr "Cambiar nombre"
 
@@ -3935,13 +4012,17 @@ msgstr "Imprimir el PDF con tus cambios (Ctrl+P)"
 msgid ""
 "No comments yet.\n"
 "Highlight text or add a note from the Comment tab."
-msgstr "Aún no hay comentarios.\nResalta texto o añade una nota desde la pestaña Comentar."
+msgstr ""
+"Aún no hay comentarios.\n"
+"Resalta texto o añade una nota desde la pestaña Comentar."
 
 #: formwork/ui/pdfeditor.py:1656
 msgid ""
 "This PDF has no form fields. Use Text, Tick and Date to fill it in anywhere, "
 "or add fields with Prepare form."
-msgstr "Este PDF no tiene campos de formulario. Usa Texto, Marca y Fecha para rellenarlo donde quieras, o añade campos con Preparar formulario."
+msgstr ""
+"Este PDF no tiene campos de formulario. Usa Texto, Marca y Fecha para "
+"rellenarlo donde quieras, o añade campos con Preparar formulario."
 
 #: formwork/ui/pdfeditor.py:1719
 msgid "Save as a new PDF"
@@ -3958,7 +4039,8 @@ msgstr "Solo las páginas elegidas ({value})"
 
 #: formwork/ui/pdfeditor.py:1725
 msgid "Form fields become plain text (can't be changed later)"
-msgstr "Los campos de formulario pasan a texto simple (ya no se pueden cambiar)"
+msgstr ""
+"Los campos de formulario pasan a texto simple (ya no se pueden cambiar)"
 
 #: formwork/ui/pdfeditor.py:1728
 msgid "Smaller file"
@@ -3972,7 +4054,10 @@ msgstr "Contraseña para abrirlo (opcional)"
 msgid ""
 "Pages with redactions are saved as pictures, so what was under the black "
 "boxes is gone for good. Their text can no longer be selected."
-msgstr "Las páginas censuradas se guardan como imágenes, así que lo que había bajo los cuadros negros desaparece para siempre. Su texto ya no se puede seleccionar."
+msgstr ""
+"Las páginas censuradas se guardan como imágenes, así que lo que había bajo "
+"los cuadros negros desaparece para siempre. Su texto ya no se puede "
+"seleccionar."
 
 #: formwork/ui/pdfeditor.py:1740
 msgid "Save…"
@@ -4011,7 +4096,8 @@ msgstr "2. Marca una distancia conocida"
 #: formwork/ui/poster.py:66
 msgid ""
 "Click two points on the picture, then type how far apart they are in reality."
-msgstr "Haz clic en dos puntos de la imagen y escribe la distancia real entre ellos."
+msgstr ""
+"Haz clic en dos puntos de la imagen y escribe la distancia real entre ellos."
 
 #: formwork/ui/poster.py:75
 msgid "Real distance between the points"
@@ -4145,7 +4231,9 @@ msgstr "Dónde están tus archivos"
 msgid ""
 "Your documents, blocks, templates and scans are kept in\n"
 "{value}"
-msgstr "Tus documentos, bloques, plantillas y escaneos se guardan en\n{value}"
+msgstr ""
+"Tus documentos, bloques, plantillas y escaneos se guardan en\n"
+"{value}"
 
 #: formwork/ui/prefs.py:134
 msgid "Scan languages"
@@ -4155,7 +4243,9 @@ msgstr "Idiomas de escaneo"
 msgid ""
 "Used to read pictures and scans. Switch on the languages your papers are "
 "written in. Auto and Mixed choose among those."
-msgstr "Se usan para leer imágenes y escaneos. Activa los idiomas en que están escritos tus papeles. Auto y Mixto eligen entre ellos."
+msgstr ""
+"Se usan para leer imágenes y escaneos. Activa los idiomas en que están "
+"escritos tus papeles. Auto y Mixto eligen entre ellos."
 
 #: formwork/ui/prefs.py:159
 msgid "Restart Formwork to see the new language."
@@ -4181,7 +4271,9 @@ msgstr "Idioma del escaneo"
 msgid ""
 "Auto finds the language among those switched on. Mixed reads with all of "
 "them at once. Or name the language yourself."
-msgstr "Auto encuentra el idioma entre los activados. Mixto lee con todos a la vez. O indica tú el idioma."
+msgstr ""
+"Auto encuentra el idioma entre los activados. Mixto lee con todos a la vez. "
+"O indica tú el idioma."
 
 #: formwork/ui/prefs.py:206
 msgid "Language to read in"
@@ -4247,7 +4339,9 @@ msgstr "Quitar {name}"
 #: formwork/ui/prefs.py:367
 msgid ""
 "Installed by your system's package manager, so it can only be removed there"
-msgstr "Instalado por el gestor de paquetes del sistema, así que solo se puede quitar allí"
+msgstr ""
+"Instalado por el gestor de paquetes del sistema, así que solo se puede "
+"quitar allí"
 
 #: formwork/ui/prefs.py:375
 #, python-brace-format
@@ -4284,7 +4378,10 @@ msgid ""
 "Pick the languages you write in. Dictionaries already on your system are "
 "used as they are. Downloads come from the LibreOffice dictionaries and are "
 "checked before they are installed."
-msgstr "Elige los idiomas en los que escribes. Los diccionarios que ya tiene tu sistema se usan tal cual. Las descargas vienen de los diccionarios de LibreOffice y se comprueban antes de instalarlas."
+msgstr ""
+"Elige los idiomas en los que escribes. Los diccionarios que ya tiene tu "
+"sistema se usan tal cual. Las descargas vienen de los diccionarios de "
+"LibreOffice y se comprueban antes de instalarlas."
 
 #: formwork/ui/prefs.py:444
 msgid "Search languages"
@@ -4311,7 +4408,9 @@ msgstr "Descargar"
 msgid ""
 "{name} is ready. It builds words by joining others, so a few correct words "
 "may be flagged."
-msgstr "{name} está listo. Forma palabras uniendo otras, así que algunas palabras correctas pueden marcarse."
+msgstr ""
+"{name} está listo. Forma palabras uniendo otras, así que algunas palabras "
+"correctas pueden marcarse."
 
 #: formwork/ui/prefs.py:539
 msgid "Add your own dictionary…"
@@ -4347,7 +4446,7 @@ msgid "Rendering…"
 msgstr "Generando…"
 
 #: formwork/ui/preview.py:121 formwork/ui/scanview.py:38
-#: formwork/ui/window.py:674
+#: formwork/ui/window.py:682
 #, python-brace-format
 msgid "{n} page"
 msgid_plural "{n} pages"
@@ -4398,7 +4497,9 @@ msgstr " · leído como {langs}"
 
 #: formwork/ui/scanview.py:39
 msgid " · The text is what search finds. Fix recognition mistakes here."
-msgstr " · El texto es lo que encuentra la búsqueda. Corrige aquí los errores de reconocimiento."
+msgstr ""
+" · El texto es lo que encuentra la búsqueda. Corrige aquí los errores de "
+"reconocimiento."
 
 #: formwork/ui/scanview.py:52
 msgid "Loading pages…"
@@ -4454,114 +4555,142 @@ msgid "Ctrl+F"
 msgstr "Ctrl+F"
 
 #: formwork/ui/shortcuts.py:16
-msgid "Ctrl+H"
-msgstr "Ctrl+H"
-
-#: formwork/ui/shortcuts.py:16
 msgid "Ctrl+P"
 msgstr "Ctrl+P"
 
 #: formwork/ui/shortcuts.py:16
-msgid "Search the library"
-msgstr "Buscar en la biblioteca"
+msgid "Find (the library when no document is open)"
+msgstr "Buscar (en la biblioteca si no hay ningún documento abierto)"
 
 #: formwork/ui/shortcuts.py:17
+msgid "Ctrl+H"
+msgstr "Ctrl+H"
+
+#: formwork/ui/shortcuts.py:17
+msgid "Ctrl+O"
+msgstr "Ctrl+O"
+
+#: formwork/ui/shortcuts.py:17
+msgid "Ctrl+S"
+msgstr "Ctrl+S"
+
+#: formwork/ui/shortcuts.py:17
+msgid "Open a file"
+msgstr "Abrir un archivo"
+
+#: formwork/ui/shortcuts.py:17
+msgid "Save now"
+msgstr "Guardar ahora"
+
+#: formwork/ui/shortcuts.py:18
+msgid "Alt+F"
+msgstr "Alt+F"
+
+#: formwork/ui/shortcuts.py:18
 msgid "Ctrl+I"
 msgstr "Ctrl+I"
 
-#: formwork/ui/shortcuts.py:17
+#: formwork/ui/shortcuts.py:18
+msgid "File menu"
+msgstr "Menú Archivo"
+
+#: formwork/ui/shortcuts.py:18
 msgid "Import form from picture (outside text)"
 msgstr "Importar formulario desde una imagen (fuera del texto)"
 
-#: formwork/ui/shortcuts.py:18
+#: formwork/ui/shortcuts.py:19
 msgid "Bold, italic, underline"
 msgstr "Negrita, cursiva, subrayado"
 
-#: formwork/ui/shortcuts.py:18
+#: formwork/ui/shortcuts.py:19
 msgid "Ctrl+B / Ctrl+I / Ctrl+U"
 msgstr "Ctrl+B / Ctrl+I / Ctrl+U"
 
-#: formwork/ui/shortcuts.py:18
+#: formwork/ui/shortcuts.py:19
 msgid "Ctrl+Z / Ctrl+Shift+Z"
 msgstr "Ctrl+Z / Ctrl+Mayús+Z"
 
-#: formwork/ui/shortcuts.py:18
+#: formwork/ui/shortcuts.py:19
 msgid "Undo / redo"
 msgstr "Deshacer / rehacer"
 
-#: formwork/ui/shortcuts.py:18
+#: formwork/ui/shortcuts.py:19
 msgid "Writing"
 msgstr "Escritura"
 
-#: formwork/ui/shortcuts.py:19
+#: formwork/ui/shortcuts.py:20
+msgid "Ctrl+Enter"
+msgstr "Ctrl+Intro"
+
+#: formwork/ui/shortcuts.py:20
 msgid "Select table cells"
 msgstr "Seleccionar celdas de tabla"
 
-#: formwork/ui/shortcuts.py:19
+#: formwork/ui/shortcuts.py:20
 msgid "Shift+arrows"
 msgstr "Mayús+flechas"
 
-#: formwork/ui/shortcuts.py:20
+#: formwork/ui/shortcuts.py:21
 msgid "Ctrl+scroll"
 msgstr "Ctrl+rueda"
 
-#: formwork/ui/shortcuts.py:20
+#: formwork/ui/shortcuts.py:21
 msgid "Preview"
 msgstr "Vista previa"
 
-#: formwork/ui/shortcuts.py:21
+#: formwork/ui/shortcuts.py:22
 msgid "Ctrl+,"
 msgstr "Ctrl+,"
 
-#: formwork/ui/shortcuts.py:21
+#: formwork/ui/shortcuts.py:22
 msgid "Ctrl+Q"
 msgstr "Ctrl+Q"
 
-#: formwork/ui/shortcuts.py:22
+#: formwork/ui/shortcuts.py:23
 msgid "Arrows"
 msgstr "Flechas"
 
-#: formwork/ui/shortcuts.py:22
+#: formwork/ui/shortcuts.py:23
 msgid "Focused picture, shape or page number"
 msgstr "Imagen, forma o número de página con el foco"
 
-#: formwork/ui/shortcuts.py:22
+#: formwork/ui/shortcuts.py:23
 msgid "Menu"
 msgstr "Menú"
 
-#: formwork/ui/shortcuts.py:22
+#: formwork/ui/shortcuts.py:23
 msgid "Menu or Shift+F10"
 msgstr "Menú o Mayús+F10"
 
-#: formwork/ui/shortcuts.py:22
+#: formwork/ui/shortcuts.py:23
 msgid "Move (Shift: bigger steps)"
 msgstr "Mover (Mayús: pasos más grandes)"
 
-#: formwork/ui/shortcuts.py:23
+#: formwork/ui/shortcuts.py:24
 msgid "Enter"
 msgstr "Intro"
 
-#: formwork/ui/shortcuts.py:23
+#: formwork/ui/shortcuts.py:24
 msgid "Resize a picture"
 msgstr "Cambiar el tamaño de una imagen"
 
-#: formwork/ui/shortcuts.py:23
+#: formwork/ui/shortcuts.py:24
 msgid "Write in a shape"
 msgstr "Escribir en una forma"
 
-#: formwork/ui/shortcuts.py:24
+#: formwork/ui/shortcuts.py:25
 msgid "PgUp / PgDn"
 msgstr "RePág / AvPág"
 
-#: formwork/ui/shortcuts.py:24
+#: formwork/ui/shortcuts.py:25
 msgid "Pick a corner (moving corners)"
 msgstr "Elegir una esquina (mover esquinas)"
 
-#: formwork/ui/shortcuts.py:25
+#: formwork/ui/shortcuts.py:26
 msgid "Add / remove a corner"
 msgstr "Añadir / quitar una esquina"
 
-#: formwork/ui/shortcuts.py:25
+#: formwork/ui/shortcuts.py:26
 msgid "Insert / Delete"
 msgstr "Insert / Supr"
 
@@ -4634,7 +4763,7 @@ msgid "Export as one PDF…"
 msgstr "Exportar como un solo PDF…"
 
 #: formwork/ui/sidebar.py:261 formwork/ui/sidebar.py:268
-#: formwork/ui/sidebar.py:272 formwork/ui/window.py:1173
+#: formwork/ui/sidebar.py:272 formwork/ui/window.py:1181
 msgid "Rename…"
 msgstr "Cambiar nombre…"
 
@@ -4651,7 +4780,7 @@ msgstr "Exportar…"
 msgid "Properties"
 msgstr "Propiedades"
 
-#: formwork/ui/sidebar.py:266 formwork/ui/window.py:1170
+#: formwork/ui/sidebar.py:266 formwork/ui/window.py:1178
 msgid "Edit"
 msgstr "Editar"
 
@@ -4667,11 +4796,11 @@ msgstr "Documento nuevo desde la plantilla"
 msgid "Apply to document"
 msgstr "Aplicar al documento"
 
-#: formwork/ui/sidebar.py:279 formwork/ui/window.py:1316
+#: formwork/ui/sidebar.py:279 formwork/ui/window.py:1324
 msgid "Customise…"
 msgstr "Personalizar…"
 
-#: formwork/ui/sidebar.py:279 formwork/ui/window.py:1316
+#: formwork/ui/sidebar.py:279 formwork/ui/window.py:1324
 msgid "Edit…"
 msgstr "Editar…"
 
@@ -4794,13 +4923,16 @@ msgstr "Insertar una imagen"
 
 #: formwork/ui/signature.py:305
 msgid "Large photo reduced to fit the document, still sharp enough to print"
-msgstr "Foto grande reducida para caber en el documento, aún nítida para imprimir"
+msgstr ""
+"Foto grande reducida para caber en el documento, aún nítida para imprimir"
 
 #: formwork/ui/signature.py:323
 msgid ""
 "No saved signatures yet.\n"
 "Draw one or import a picture."
-msgstr "Aún no hay firmas guardadas.\nDibuja una o importa una imagen."
+msgstr ""
+"Aún no hay firmas guardadas.\n"
+"Dibuja una o importa una imagen."
 
 #: formwork/ui/signature.py:328
 #, python-brace-format
@@ -4852,7 +4984,8 @@ msgstr "La revisión ortográfica está desactivada para este documento."
 
 #: formwork/ui/spellui.py:319
 msgid "There's no dictionary installed for this document's language yet."
-msgstr "Aún no hay ningún diccionario instalado para el idioma de este documento."
+msgstr ""
+"Aún no hay ningún diccionario instalado para el idioma de este documento."
 
 #: formwork/ui/spellui.py:320
 msgid "Get dictionaries…"
@@ -4882,7 +5015,8 @@ msgstr[1] "Corregir {n} tildes que faltan"
 
 #: formwork/ui/spellui.py:376
 msgid "Changes every word that has an accented spelling, like “stiu” to “știu”"
-msgstr "Cambia cada palabra que tiene una forma con tilde, p. ej. «stiu» por «știu»"
+msgstr ""
+"Cambia cada palabra que tiene una forma con tilde, p. ej. «stiu» por «știu»"
 
 #: formwork/ui/spellui.py:391
 msgid "Show it on the page"
@@ -4911,7 +5045,9 @@ msgstr "Número de página"
 
 #: formwork/ui/templateeditor.py:84
 msgid "Template page. Arrows move the selected item, Delete removes it."
-msgstr "Página de la plantilla. Las flechas mueven el elemento seleccionado, Supr lo elimina."
+msgstr ""
+"Página de la plantilla. Las flechas mueven el elemento seleccionado, Supr lo "
+"elimina."
 
 #: formwork/ui/templateeditor.py:115
 msgid "Template name"
@@ -4948,20 +5084,22 @@ msgstr "Otras páginas"
 #: formwork/ui/templateeditor.py:139
 msgid ""
 "Which sheet to look at: items can be limited to the first page or the others"
-msgstr "Qué hoja ver: los elementos pueden limitarse a la primera página o a las demás"
+msgstr ""
+"Qué hoja ver: los elementos pueden limitarse a la primera página o a las "
+"demás"
 
 #: formwork/ui/templateeditor.py:219
 #, python-brace-format
 msgid "Can't save the template: {e}"
 msgstr "No se puede guardar la plantilla: {e}"
 
-#: formwork/ui/templateeditor.py:238 formwork/ui/window.py:1258
-#: formwork/ui/window.py:1310
+#: formwork/ui/templateeditor.py:238 formwork/ui/window.py:1266
+#: formwork/ui/window.py:1318
 #, python-brace-format
 msgid "Delete “{name}”?"
 msgstr "¿Eliminar «{name}»?"
 
-#: formwork/ui/templateeditor.py:238 formwork/ui/window.py:1310
+#: formwork/ui/templateeditor.py:238 formwork/ui/window.py:1318
 msgid "Documents that use it will have no template."
 msgstr "Los documentos que la usan se quedarán sin plantilla."
 
@@ -4995,7 +5133,9 @@ msgstr "En la página"
 
 #: formwork/ui/templateeditor.py:557
 msgid "Nothing yet. Add text, a logo or page numbers from the bar above."
-msgstr "Nada todavía. Añade texto, un logotipo o números de página desde la barra de arriba."
+msgstr ""
+"Nada todavía. Añade texto, un logotipo o números de página desde la barra de "
+"arriba."
 
 #: formwork/ui/templateeditor.py:584
 msgid "Binding"
@@ -5047,7 +5187,9 @@ msgstr "Páginas sin número al principio"
 
 #: formwork/ui/templateeditor.py:613
 msgid "Add a page number from the bar above and drag it where you want it."
-msgstr "Añade un número de página desde la barra de arriba y arrástralo donde quieras."
+msgstr ""
+"Añade un número de página desde la barra de arriba y arrástralo donde "
+"quieras."
 
 #: formwork/ui/templateeditor.py:619
 msgid "Document text"
@@ -5160,13 +5302,17 @@ msgstr "Vista previa de {name}"
 
 #: formwork/ui/tools.py:113
 msgid "Each row of a spreadsheet fills one copy. Name the columns like this:"
-msgstr "Cada fila de una hoja de cálculo rellena una copia. Pon nombre a las columnas así:"
+msgstr ""
+"Cada fila de una hoja de cálculo rellena una copia. Pon nombre a las "
+"columnas así:"
 
 #: formwork/ui/tools.py:116
 msgid ""
 "This document has nothing to fill yet. Add fields, or write {{Name}} where a "
 "value should go."
-msgstr "Este documento aún no tiene nada que rellenar. Añade campos o escribe {{Nombre}} donde debe ir un valor."
+msgstr ""
+"Este documento aún no tiene nada que rellenar. Añade campos o escribe "
+"{{Nombre}} donde debe ir un valor."
 
 #: formwork/ui/tools.py:117
 msgid "Open Excel or CSV…"
@@ -5197,12 +5343,18 @@ msgid ""
 msgid_plural ""
 "{n} copies: {first}{more}\n"
 "Filling: {fields}"
-msgstr[0] "{n} copia: {first}{more}\nSe rellena: {fields}"
-msgstr[1] "{n} copias: {first}{more}\nSe rellena: {fields}"
+msgstr[0] ""
+"{n} copia: {first}{more}\n"
+"Se rellena: {fields}"
+msgstr[1] ""
+"{n} copias: {first}{more}\n"
+"Se rellena: {fields}"
 
 #: formwork/ui/tools.py:150
 msgid "No column name matches this document, or the list has no rows."
-msgstr "Ningún nombre de columna coincide con este documento, o la lista no tiene filas."
+msgstr ""
+"Ningún nombre de columna coincide con este documento, o la lista no tiene "
+"filas."
 
 #: formwork/ui/tools.py:155
 msgid "Save all copies"
@@ -5273,7 +5425,9 @@ msgstr "Crear el documento nuevo"
 msgid ""
 "A version is kept every five minutes or so while you work. Restoring one can "
 "be undone."
-msgstr "Mientras trabajas se guarda una versión cada cinco minutos más o menos. Restaurar una se puede deshacer."
+msgstr ""
+"Mientras trabajas se guarda una versión cada cinco minutos más o menos. "
+"Restaurar una se puede deshacer."
 
 #: formwork/ui/tools.py:300
 msgid "Nothing older is kept yet."
@@ -5296,7 +5450,10 @@ msgstr "Restaurado. Ctrl+Z vuelve atrás."
 msgid ""
 "The whole library is copied once a day; the last two weeks are kept. "
 "Recovering a document adds it as a new copy and overwrites nothing."
-msgstr "Toda la biblioteca se copia una vez al día; se guardan las dos últimas semanas. Recuperar un documento lo añade como copia nueva y no sobrescribe nada."
+msgstr ""
+"Toda la biblioteca se copia una vez al día; se guardan las dos últimas "
+"semanas. Recuperar un documento lo añade como copia nueva y no sobrescribe "
+"nada."
 
 #: formwork/ui/tools.py:338
 msgid "Back up now"
@@ -5357,7 +5514,9 @@ msgstr "Filas importadas: {value}"
 msgid ""
 "No documents yet.\n"
 "Create one with the + button."
-msgstr "Aún no hay documentos.\nCrea uno con el botón +."
+msgstr ""
+"Aún no hay documentos.\n"
+"Crea uno con el botón +."
 
 #: formwork/ui/window.py:47 formwork/ui/window.py:52
 msgid "Blocks"
@@ -5368,7 +5527,10 @@ msgid ""
 "No saved blocks yet.\n"
 "Make one with “New block”, or save one\n"
 "from a document with the bookmark button."
-msgstr "Aún no hay bloques guardados.\nCrea uno con «Bloque nuevo» o guarda uno\ndesde un documento con el botón de marcador."
+msgstr ""
+"Aún no hay bloques guardados.\n"
+"Crea uno con «Bloque nuevo» o guarda uno\n"
+"desde un documento con el botón de marcador."
 
 #: formwork/ui/window.py:48
 msgid "No templates yet."
@@ -5378,267 +5540,289 @@ msgstr "Aún no hay plantillas."
 msgid ""
 "No PDFs or scans yet.\n"
 "Open a PDF (Ctrl+O), or import a scanned page to make it searchable."
-msgstr "Aún no hay PDF ni escaneos.\nAbre un PDF (Ctrl+O) o importa una página escaneada para poder buscar en ella."
+msgstr ""
+"Aún no hay PDF ni escaneos.\n"
+"Abre un PDF (Ctrl+O) o importa una página escaneada para poder buscar en "
+"ella."
 
-#: formwork/ui/window.py:211
+#: formwork/ui/window.py:212
 msgid "New document (Ctrl+N)"
 msgstr "Documento nuevo (Ctrl+N)"
 
-#: formwork/ui/window.py:217
+#: formwork/ui/window.py:218
 msgid "Search documents and blocks"
 msgstr "Buscar documentos y bloques"
 
-#: formwork/ui/window.py:224
+#: formwork/ui/window.py:226
 msgid "All"
 msgstr "Todo"
 
-#: formwork/ui/window.py:268
+#: formwork/ui/window.py:270
 msgid "New template"
 msgstr "Plantilla nueva"
 
-#: formwork/ui/window.py:274
+#: formwork/ui/window.py:276
 msgid "New block"
 msgstr "Bloque nuevo"
 
-#: formwork/ui/window.py:281
+#: formwork/ui/window.py:283
 msgid "Import scan or PDF…"
 msgstr "Importar escaneo o PDF…"
 
-#: formwork/ui/window.py:285
+#: formwork/ui/window.py:287
 msgid "Turn a photo or PDF of a form into a document you can fill (Ctrl+I)"
-msgstr "Convierte una foto o PDF de un formulario en un documento que puedas rellenar (Ctrl+I)"
+msgstr ""
+"Convierte una foto o PDF de un formulario en un documento que puedas "
+"rellenar (Ctrl+I)"
 
-#: formwork/ui/window.py:300
+#: formwork/ui/window.py:302
 msgid "No matches."
 msgstr "Sin resultados."
 
-#: formwork/ui/window.py:369
+#: formwork/ui/window.py:377
 msgid "New document (Ctrl+T)"
 msgstr "Documento nuevo (Ctrl+T)"
 
-#: formwork/ui/window.py:458
+#: formwork/ui/window.py:466
 #, python-brace-format
 msgid "Can't open this PDF for editing: {e}"
 msgstr "No se puede abrir este PDF para editarlo: {e}"
 
-#: formwork/ui/window.py:461
+#: formwork/ui/window.py:469
 #, python-brace-format
 msgid "Can't read this PDF: {e}"
 msgstr "No se puede leer este PDF: {e}"
 
-#: formwork/ui/window.py:485
+#: formwork/ui/window.py:493
 #, python-brace-format
 msgid "Deleted “{title}”"
 msgstr "Se eliminó «{title}»"
 
-#: formwork/ui/window.py:487 formwork/ui/window.py:521
+#: formwork/ui/window.py:495 formwork/ui/window.py:529
 #, python-brace-format
 msgid "Delete “{title}”?"
 msgstr "¿Eliminar «{title}»?"
 
-#: formwork/ui/window.py:487
+#: formwork/ui/window.py:495
 msgid "The document is removed from the library. This can't be undone."
 msgstr "El documento se quita de la biblioteca. No se puede deshacer."
 
-#: formwork/ui/window.py:521
+#: formwork/ui/window.py:529
 msgid "The scan and its text are removed from the library."
 msgstr "El escaneo y su texto se quitan de la biblioteca."
 
-#: formwork/ui/window.py:535
+#: formwork/ui/window.py:543
 msgid "Close other tabs"
 msgstr "Cerrar las demás pestañas"
 
-#: formwork/ui/window.py:552
+#: formwork/ui/window.py:560
 msgid "Saved. Formwork saves every change by itself."
 msgstr "Guardado. Formwork guarda cada cambio por sí solo."
 
-#: formwork/ui/window.py:572
+#: formwork/ui/window.py:580
 msgid "Open a PDF or picture"
 msgstr "Abrir un PDF o una imagen"
 
-#: formwork/ui/window.py:573
+#: formwork/ui/window.py:581
 msgid "PDFs and pictures"
 msgstr "PDF e imágenes"
 
-#: formwork/ui/window.py:608
+#: formwork/ui/window.py:616
 #, python-brace-format
 msgid "Can't open {name}: {strerror}"
 msgstr "No se puede abrir {name}: {strerror}"
 
-#: formwork/ui/window.py:611
+#: formwork/ui/window.py:619
 #, python-brace-format
 msgid "Can't open {name}: {e}"
 msgstr "No se puede abrir {name}: {e}"
 
-#: formwork/ui/window.py:614
+#: formwork/ui/window.py:622
 #, python-brace-format
 msgid "Can't read {name}: {e}"
 msgstr "No se puede leer {name}: {e}"
 
-#: formwork/ui/window.py:673
+#: formwork/ui/window.py:681
 msgid "Scan"
 msgstr "Escaneo"
 
-#: formwork/ui/window.py:736
+#: formwork/ui/window.py:744
 msgid "Hide the library (F8)"
 msgstr "Ocultar la biblioteca (F8)"
 
-#: formwork/ui/window.py:736
+#: formwork/ui/window.py:744
 msgid "Show the library (F8)"
 msgstr "Mostrar la biblioteca (F8)"
 
-#: formwork/ui/window.py:754 formwork/ui/window.py:1235
+#: formwork/ui/window.py:762 formwork/ui/window.py:1243
 msgid "Save"
 msgstr "Guardar"
 
-#: formwork/ui/window.py:754
+#: formwork/ui/window.py:762
 #, python-brace-format
 msgid "Tags for “{title}”"
 msgstr "Etiquetas de «{title}»"
 
-#: formwork/ui/window.py:754
+#: formwork/ui/window.py:762
 msgid "e.g. water, 2027, archive"
 msgstr "p. ej. agua, 2027, archivo"
 
-#: formwork/ui/window.py:779
+#: formwork/ui/window.py:787
 msgid "Choose a picture or PDF of a form"
 msgstr "Elige una imagen o un PDF de un formulario"
 
-#: formwork/ui/window.py:780
+#: formwork/ui/window.py:788
 msgid "Pictures and PDFs"
 msgstr "Imágenes y PDF"
 
-#: formwork/ui/window.py:802
+#: formwork/ui/window.py:810
 msgid "How should it come in?"
 msgstr "¿Cómo quieres importarlo?"
 
-#: formwork/ui/window.py:824
+#: formwork/ui/window.py:832
 msgid ""
 "Tesseract isn't installed. Install the tesseract package to read pictures."
-msgstr "Tesseract no está instalado. Instala el paquete tesseract para leer imágenes."
+msgstr ""
+"Tesseract no está instalado. Instala el paquete tesseract para leer imágenes."
 
-#: formwork/ui/window.py:827
+#: formwork/ui/window.py:835
 msgid "Reading the form…"
 msgstr "Leyendo el formulario…"
 
-#: formwork/ui/window.py:863 formwork/ui/window.py:945
+#: formwork/ui/window.py:871 formwork/ui/window.py:953
 msgid "can't read the file"
 msgstr "no se puede leer el archivo"
 
-#: formwork/ui/window.py:865 formwork/ui/window.py:947
+#: formwork/ui/window.py:873 formwork/ui/window.py:955
 #, python-brace-format
 msgid "unexpected error: {e}"
 msgstr "error inesperado: {e}"
 
-#: formwork/ui/window.py:871
+#: formwork/ui/window.py:879
 #, python-brace-format
 msgid "Imported “{title}”"
 msgstr "Se importó «{title}»"
 
-#: formwork/ui/window.py:877
+#: formwork/ui/window.py:881
+msgid ""
+"Reading is not perfect: check the text. Click the page, then “Original” in "
+"the tool bar to compare."
+msgstr ""
+"La lectura no es perfecta: revise el texto. Haga clic en la página y luego "
+"en «Original» en la barra de herramientas para comparar."
+
+#: formwork/ui/window.py:884
+msgid "Check the text and tables, then print or export it."
+msgstr "Revise el texto y las tablas y luego imprima o exporte."
+
+#: formwork/ui/window.py:885
 msgid "Start editing"
 msgstr "Empezar a editar"
 
-#: formwork/ui/window.py:884
+#: formwork/ui/window.py:892
 msgid "Import scans"
 msgstr "Importar escaneos"
 
-#: formwork/ui/window.py:885
+#: formwork/ui/window.py:893
 msgid "Images and PDFs"
 msgstr "Imágenes y PDF"
 
-#: formwork/ui/window.py:910
+#: formwork/ui/window.py:918
 msgid "Tesseract isn't installed. Install the tesseract package to read scans."
-msgstr "Tesseract no está instalado. Instala el paquete tesseract para leer escaneos."
+msgstr ""
+"Tesseract no está instalado. Instala el paquete tesseract para leer escaneos."
 
-#: formwork/ui/window.py:926
+#: formwork/ui/window.py:934
 #, python-brace-format
 msgid "Read “{title}” ({n} page)"
 msgid_plural "Read “{title}” ({n} pages)"
 msgstr[0] "Se leyó «{title}» ({n} página)"
 msgstr[1] "Se leyó «{title}» ({n} páginas)"
 
-#: formwork/ui/window.py:927
+#: formwork/ui/window.py:935
 msgid ", but found no text"
 msgstr ", pero no se encontró texto"
 
-#: formwork/ui/window.py:941
+#: formwork/ui/window.py:949
 #, python-brace-format
 msgid "{name} ({n}/{total}): page {d}/{t}"
 msgstr "{name} ({n}/{total}): página {d}/{t}"
 
-#: formwork/ui/window.py:951
+#: formwork/ui/window.py:959
 #, python-brace-format
 msgid "Reading {name}…"
 msgstr "Leyendo {name}…"
 
-#: formwork/ui/window.py:989
+#: formwork/ui/window.py:997
 msgid "Get languages"
 msgstr "Obtener idiomas"
 
-#: formwork/ui/window.py:1051
+#: formwork/ui/window.py:1059
 msgid "Untitled document"
 msgstr "Documento sin título"
 
-#: formwork/ui/window.py:1129
+#: formwork/ui/window.py:1137
 msgid "Your template"
 msgstr "Tu plantilla"
 
-#: formwork/ui/window.py:1182
+#: formwork/ui/window.py:1190
 msgid "Open a document to insert"
 msgstr "Abre un documento donde insertarlo"
 
-#: formwork/ui/window.py:1200
+#: formwork/ui/window.py:1208
 msgid "Add something to the page; it is saved as a block"
 msgstr "Añade algo a la página; se guarda como bloque"
 
-#: formwork/ui/window.py:1213 formwork/ui/window.py:1285
+#: formwork/ui/window.py:1221 formwork/ui/window.py:1293
 msgid "Open a document first"
 msgstr "Abre primero un documento"
 
-#: formwork/ui/window.py:1223
+#: formwork/ui/window.py:1231
 #, python-brace-format
 msgid "Inserted “{name}”"
 msgstr "Se insertó «{name}»"
 
-#: formwork/ui/window.py:1233
+#: formwork/ui/window.py:1241
 #, python-brace-format
 msgid "Saved “{name}” to Blocks"
 msgstr "«{name}» guardado en Bloques"
 
-#: formwork/ui/window.py:1235
+#: formwork/ui/window.py:1243
 msgid "Name, e.g. Water meter reading"
 msgstr "Nombre, p. ej. Lectura del contador de agua"
 
-#: formwork/ui/window.py:1235
+#: formwork/ui/window.py:1243
 msgid "Save block for reuse"
 msgstr "Guardar el bloque para reutilizarlo"
 
-#: formwork/ui/window.py:1247
+#: formwork/ui/window.py:1255
 msgid "Rename block"
 msgstr "Cambiar nombre del bloque"
 
-#: formwork/ui/window.py:1258
+#: formwork/ui/window.py:1266
 msgid "Documents that already use it keep their copy."
 msgstr "Los documentos que ya lo usan conservan su copia."
 
-#: formwork/ui/window.py:1277
+#: formwork/ui/window.py:1285
 #, python-brace-format
 msgid "New document ({value})"
 msgstr "Documento nuevo ({value})"
 
-#: formwork/ui/window.py:1291
+#: formwork/ui/window.py:1299
 #, python-brace-format
 msgid "“{name}” applied"
 msgstr "«{name}» aplicado"
 
-#: formwork/ui/window.py:1314
+#: formwork/ui/window.py:1322
 msgid "New document with it"
 msgstr "Documento nuevo con ella"
 
-#: formwork/ui/window.py:1315
+#: formwork/ui/window.py:1323
 msgid "Use on the open document"
 msgstr "Usar en el documento abierto"
+
+#~ msgid "Search the library"
+#~ msgstr "Buscar en la biblioteca"
 
 #, python-brace-format
 #~ msgid "Add {item}"

@@ -159,7 +159,8 @@ def _apply_preset(p: dict[str, str], preset: str, dark: bool, accent: str) -> di
             "OUTLINE": c["outline"], "OUTLINE_VARIANT": _mix(c["highest"], c["outline"], 0.35),
             "INVERSE_SURFACE": c["text"], "INVERSE_ON_SURFACE": c["window"],
             "INVERSE_PRIMARY": _mix(acc, c["window"], 0.35),
-            "PRIMARY_TEXT": _reading(acc, surfaces, dark, 4.6)}
+            "PRIMARY_TEXT": _reading(acc, surfaces, dark, 4.6),
+            "PAPER_ACCENT": _reading(acc, ["#ffffff"], False, 4.6)}  # on the white sheets, in both themes
 
 
 def palette(seed: str = DEFAULT_SEED, dark: bool = True, preset: str = "") -> dict[str, str]:
@@ -205,6 +206,8 @@ def palette(seed: str = DEFAULT_SEED, dark: bool = True, preset: str = "") -> di
         }
     # Text in the accent colour must hold up on the brightest container we put it on.
     p["PRIMARY_TEXT"] = accent_text(hue, sat, dark, p["SURFACE_CONTAINER_HIGHEST"])
+    # accent on the white paper sheets (always white, also in the dark theme)
+    p["PAPER_ACCENT"] = p["PRIMARY_TEXT"] if not dark else accent_text(hue, sat, False, "#ffffff")
     p.update(ERROR_COLORS[dark])
     p.update(SHADOWS[dark])
     return _apply_preset(p, preset, dark, "" if own else "#" + valid_seed(seed)) if preset else p

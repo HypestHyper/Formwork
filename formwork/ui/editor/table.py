@@ -663,9 +663,10 @@ class TableEditor(Gtk.Box):
             else:
                 v = res.totals.get(c) if r is None else res.cells[r][c]
                 text = self.block.cell_text(r, c, v, self._rctx)
-            self._syncing = True
-            cell.set_text(text)
-            self._syncing = False
+            if cell.get_text() != text:  # setting the same text again would move the cursor to the start
+                self._syncing = True
+                cell.set_text(text)
+                self._syncing = False
             cell.remove_css_class("cell-error")
             if text.startswith("#"):
                 cell.add_css_class("cell-error")

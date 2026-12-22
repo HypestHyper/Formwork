@@ -13,10 +13,11 @@ from ..i18n import _
 
 GROUPS = (
     (_("Documents"), ((_("New document"), _("Ctrl+N or Ctrl+T")), (_("Close tab"), _("Ctrl+W")), (_("Next / previous tab"), _("Ctrl+PgDn / Ctrl+PgUp")),
-                   (_("Export"), _("Ctrl+P")), (_("Search the library"), _("Ctrl+F")), (_("Find and replace"), _("Ctrl+H")),
-                   (_("Import form from picture (outside text)"), _("Ctrl+I")))),
+                   (_("Export"), _("Ctrl+P")), (_("Find (the library when no document is open)"), _("Ctrl+F")),
+                   (_("Find and replace"), _("Ctrl+H")), (_("Open a file"), _("Ctrl+O")), (_("Save now"), _("Ctrl+S")),
+                   (_("File menu"), _("Alt+F")), (_("Import form from picture (outside text)"), _("Ctrl+I")))),
     (_("Writing"), ((_("Undo / redo"), _("Ctrl+Z / Ctrl+Shift+Z")), (_("Bold, italic, underline"), _("Ctrl+B / Ctrl+I / Ctrl+U")),
-                 (_("Select table cells"), _("Shift+arrows")))),
+                 (_("Page break"), _("Ctrl+Enter")), (_("Select table cells"), _("Shift+arrows")))),
     (_("View"), ((_("Spelling"), "F7"), (_("Library"), "F8"), (_("Preview"), "F9"), (_("Full screen"), "F11"), (_("Zoom"), _("Ctrl+scroll")),
               (_("Preferences"), _("Ctrl+,")), (_("Quit"), _("Ctrl+Q")))),
     (_("Focused picture, shape or page number"), ((_("Move (Shift: bigger steps)"), _("Arrows")), (_("Menu"), _("Menu or Shift+F10")),
