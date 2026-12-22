@@ -197,7 +197,7 @@ button.menu-row.chosen { background: alpha({PRIMARY}, .22); }
 /* a MenuButton draws through its inner button: colour that, or the theme's own (dark in dark mode) shows */
 .pg-gap .pg-plus > button { min-width: 22px; min-height: 22px; padding: 0; border-radius: 11px;
   background: {PRIMARY}; color: {ON_PRIMARY}; box-shadow: none; }
-.pg-gap .pg-plus .icon { font-size: 18px; min-width: 18px; color: {ON_PRIMARY}; }
+.pg-gap .pg-plus > button .icon { font-size: 18px; min-width: 18px; color: {ON_PRIMARY}; }  /* not the panel it opens */
 .pg-gap:hover .pg-plus, .pg-gap .pg-plus:checked { opacity: 1; }
 entry.pg-entry.pg-signer, entry.pg-entry.pg-field-label { padding-left: 0; padding-right: 0; }
 entry.pg-field-value { border-bottom: 1px dotted #000000; border-radius: 0; }

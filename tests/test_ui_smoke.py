@@ -4776,3 +4776,36 @@ def test_a_short_right_click_menu_is_as_tall_as_its_rows(app):
     pop.popdown()
     pump(0.2)
     win.close_document()
+
+
+def test_leaving_a_cell_drops_a_lone_equals_and_closes_brackets(app):
+    win, view, canvas, doc = _open_page(app)
+    te = next(iter(canvas.tables.values()))
+    te.add_row(focus_col=0)
+    pump(0.2)
+    r = len(te.block.rows) - 1
+    for c, typed, kept in ((0, "=", None), (1, "=SUMA(B1", "=SUM(B1)")):
+        cell = te.cells[(r, c)]
+        cell.grab_focus()
+        pump(0.1)
+        cell.set_text(typed)
+        pump(0.1)
+        canvas.grab_focus()
+        pump(0.2)
+        assert (te.block.rows[r][c] or None) == kept
+        assert "#" not in te.cells[(r, c)].get_text()
+    win.close_document()
+
+
+def test_the_insert_panel_icons_are_not_drawn_in_the_plus_buttons_colour(app):
+    win, view, canvas, doc = _open_page(app)
+    plus = next(w for w in _widgets(canvas, Gtk.MenuButton) if w.has_css_class("pg-plus"))
+    plus.popup()
+    pump(0.4)
+    tile = next(w for w in _widgets(plus.get_popover(), Gtk.Button) if w.has_css_class("insert-block"))
+    icon_w = tile.get_child().get_first_child()
+    label = tile.get_child().get_last_child()
+    assert icon_w.has_css_class("icon") and icon_w.get_color().to_string() == label.get_color().to_string()
+    plus.popdown()
+    pump(0.2)
+    win.close_document()

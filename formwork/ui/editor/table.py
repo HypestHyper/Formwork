@@ -908,8 +908,20 @@ class TableEditor(Gtk.Box):
         if self._editing is cell:
             self._editing = None
             self._close_helper()
+            self._finish_formula(cell)
         self._display_all()
         self._show_inputs()
+
+    def _finish_formula(self, cell: CellEntry) -> None:
+        """Leaving a cell: a lone "=" was never a formula (no #ERR! left behind), and brackets still open
+        are closed, as spreadsheets do on Enter."""
+        raw = self._raw(cell.row, cell.col) or ""
+        if not raw.startswith("="):
+            return
+        done = "" if not raw[1:].strip() else formula.closed(raw, len(raw))
+        if done != raw:
+            self._set_raw(cell.row, cell.col, self._canonical(cell.col, done))
+            self.ctx.changed(self.block, f"cell:{cell.row}:{cell.col}")
 
     def _on_cell_changed(self, cell: CellEntry) -> None:
         if self._syncing or cell is not self._editing:
