@@ -25,46 +25,70 @@ formulas, letterheads, and PDFs you need to fill in, sign or mark up.</p>
 <p align="center">
   <img alt="A water meter form with a letterhead, a table that works out consumption and cost, and the print preview beside it" src="docs/screenshots/main-light.png">
 </p>
-<p align="center">
-  <img alt="Table tools: computed cells selected, with the Table tab open" src="docs/screenshots/table.png" width="32%">
-  <img alt="A newsletter page: text flows around a leaf picture and around a circle that holds its own text" src="docs/screenshots/shapes.png" width="32%">
-  <img alt="The PDF editor with page thumbnails and its tools" src="docs/screenshots/pdf.png" width="32%">
-</p>
-<p align="center">
-  <img alt="Export: the blank version of the form, with lines to write on" src="docs/screenshots/export.png" width="32%">
-  <img alt="Home: new documents from templates, and recent files" src="docs/screenshots/home.png" width="32%">
-  <img alt="The same form in the dark style" src="docs/screenshots/main-dark.png" width="32%">
-</p>
 
 ## Features
 
-**Documents**
-- A Word-like page editor: headings, formatted text, lists, fill-in fields (text, numbers with units, dates
-  and periods), signature lines, page breaks, page colour, borders and watermarks.
-- Tables that calculate like a spreadsheet: `=[New index]-[Old index]`, SUM, AVG, MIN, MAX, COUNT, IF,
-  totals, merged cells, number formats. Paste from a spreadsheet; save a table as Excel or CSV.
-- Pictures and shapes anywhere on the page, with text wrapping around their real outline; shapes hold
-  their own text.
-- Drawn signatures, kept in the library and placed with one click.
+### Write it like in a word processor
 
-**Printing**
-- Every form prints two ways: **filled**, with values and totals, or **blank**, with lines to write on.
-  Several copies fit on one sheet.
-- Page templates: letterhead with logo, header and footer, page numbers, binder holes, staples, fold marks.
-- A PDF that can be filled in on a computer, and posters printed at real size over several sheets.
+Headings, formatted text, lists, fill-in fields (text, numbers with units, dates and periods), signature
+lines, page breaks, page colour, borders and watermarks. Pictures and shapes go anywhere on the page, and
+text wraps around their real outline; shapes hold text of their own. Drawn signatures are kept in the
+library and placed with one click.
 
-**Paper and PDFs**
-- Turn a photo or scan of a paper form into a document you can fill, as an exact copy or as flowing text.
-- A PDF editor: fill forms, sign, comment, highlight, add text, reorder, rotate, crop and combine pages,
-  redact, watermark, protect with a password, compress.
-- Full-text search over everything, including scanned pages (OCR with Tesseract, languages downloaded
-  from Preferences).
+<p align="center">
+  <img alt="A newsletter page: text flows around a leaf picture and around a circle that holds its own text" src="docs/screenshots/shapes.png">
+</p>
 
-**Around it**
-- Reusable blocks, tags and folders, find and replace, mail merge from a spreadsheet, numbered series.
-- Spell checking with any of the 98 LibreOffice dictionaries, with one-click accent fixes.
-- Interface in English, Română, Français, Deutsch and Español; follows the system's light or dark style.
-- Screen readers and system checkers see the document text; everything works from the keyboard.
+### Tables that calculate
+
+Each table works like a small spreadsheet: `=[New index]-[Old index]`, SUM, AVG, MIN, MAX, COUNT, IF,
+totals, merged cells and number formats, with their own ribbon tab. Paste from a spreadsheet, or save a
+table as Excel or CSV.
+
+<p align="center">
+  <img alt="Table tools: computed cells selected, with the Table tab open" src="docs/screenshots/table.png">
+</p>
+
+### Print it filled or blank
+
+Every form prints two ways: **filled**, with values and totals, or **blank**, with lines to write on.
+Several copies fit on one sheet. Page templates add a letterhead with logo, header and footer, page
+numbers, binder holes, staples and fold marks. You can also make a PDF that can be filled in on a computer,
+or a poster printed at real size over several sheets.
+
+<p align="center">
+  <img alt="Export: the blank version of the form, with lines to write on" src="docs/screenshots/export.png">
+</p>
+
+### PDFs and paper forms
+
+The PDF editor fills forms, signs, comments, highlights, adds text, reorders, rotates, crops and combines
+pages, redacts, adds watermarks, protects with a password and compresses. A photo or scan of a paper form
+becomes a document you can fill, as an exact copy or as flowing text.
+
+<p align="center">
+  <img alt="The PDF editor with page thumbnails and its tools" src="docs/screenshots/pdf.png">
+</p>
+
+### Find and reuse
+
+Start from a template or a recent file. Save blocks for reuse, sort documents with tags and folders, and
+search everything at once, scanned pages included (OCR with Tesseract, languages downloaded from
+Preferences). Mail merge fills one document from each row of a spreadsheet, with numbered series.
+
+<p align="center">
+  <img alt="Home: new documents from templates, and recent files" src="docs/screenshots/home.png">
+</p>
+
+### At home on your desktop
+
+Follows the system's light or dark style. Interface in English, Română, Français, Deutsch and Español;
+spell checking with any of the 98 LibreOffice dictionaries, with one-click accent fixes. Screen readers see
+the document text, and everything works from the keyboard.
+
+<p align="center">
+  <img alt="The water meter form in the dark style" src="docs/screenshots/main-dark.png">
+</p>
 
 Everything is saved as you type, and a copy of the library is kept every day for two weeks. Nothing leaves
 your computer: the only network use is downloading a dictionary or OCR language when you ask for one.
