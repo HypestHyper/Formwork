@@ -105,13 +105,17 @@ cd Formwork/packaging/aur
 makepkg -si
 ```
 
-**As a Flatpak**, on any distribution. It brings its own Poppler, Tesseract and English OCR data:
+**As a Flatpak**, on any distribution: download `formwork-0.1.0.flatpak` from the
+[latest release](https://github.com/HypestHyper/Formwork/releases/latest), then
 
 ```sh
-flatpak install --user flathub org.gnome.Platform//51 org.gnome.Sdk//51
-flatpak-builder --user --install --force-clean build-dir packaging/flatpak/io.github.HypestHyper.Formwork.yml
+flatpak install --user formwork-0.1.0.flatpak
 flatpak run io.github.HypestHyper.Formwork
 ```
+
+It brings its own Poppler, Tesseract and English OCR data. The GNOME 51 runtime comes from Flathub, so Flathub
+has to be set up. The bundle doesn't update itself. To build it yourself instead:
+`flatpak-builder --user --install --force-clean build-dir packaging/flatpak/io.github.HypestHyper.Formwork.yml`.
 
 **With the installer**, on any distribution:
 
