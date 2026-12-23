@@ -1,7 +1,7 @@
 <p align="center"><img alt="Formwork" src="data/icons/hicolor/scalable/apps/io.github.HypestHyper.Formwork.svg" width="128"></p>
 <h1 align="center">Formwork</h1>
-<p align="center">Build, fill, search and print standardized documents on Linux: forms, classroom tests, tables with
-formulas, letterheads, and PDFs you need to fill in, sign or mark up.</p>
+<p align="center">A Linux desktop app for making, filling, searching and printing forms, tests, tables with formulas
+and letterheads. It can also fill in, sign and mark up PDFs.</p>
 <p align="center">
   <img alt="Version 0.1.0" src="https://img.shields.io/badge/version-0.1.0-c2551f">
   <img alt="License GPL-3.0-or-later" src="https://img.shields.io/badge/license-GPL--3.0--or--later-blue">
@@ -28,33 +28,33 @@ formulas, letterheads, and PDFs you need to fill in, sign or mark up.</p>
 
 ## Features
 
-### Write it like in a word processor
+### Documents
 
-Headings, formatted text, lists, fill-in fields (text, numbers with units, dates and periods), signature
-lines, page breaks, page colour, borders and watermarks. Pictures and shapes go anywhere on the page, and
-text wraps around their real outline; shapes hold text of their own. Drawn signatures are kept in the
-library and placed with one click.
+You edit on the page, roughly like a word processor: headings, text formatting, lists, page breaks, page colour,
+borders, watermarks. Besides plain text there are fill-in fields (text, numbers with units, dates, date ranges)
+and signature lines. Pictures and shapes can go anywhere on the page and text wraps around their outline; a
+shape can hold text too. Signatures you draw are saved and can be reused.
 
 <p align="center">
   <img alt="A newsletter page: text flows around a leaf picture and around a circle that holds its own text" src="docs/screenshots/shapes.png">
 </p>
 
-### Tables that calculate
+### Tables with formulas
 
-Each table works like a small spreadsheet: `=[New index]-[Old index]`, SUM, AVG, MIN, MAX, COUNT, IF,
-totals, merged cells and number formats, with their own ribbon tab. Paste from a spreadsheet, or save a
-table as Excel or CSV.
+A table is a small spreadsheet. Formulas can use column names, like `=[New index]-[Old index]`, and the usual
+SUM, AVG, MIN, MAX, COUNT and IF. Tables also have totals rows, merged cells and number formats. You can paste
+cells from a spreadsheet and export a table as Excel or CSV.
 
 <p align="center">
   <img alt="Table tools: computed cells selected, with the Table tab open" src="docs/screenshots/table.png">
 </p>
 
-### Print it filled or blank
+### Filled or blank
 
-Every form prints two ways: **filled**, with values and totals, or **blank**, with lines to write on.
-Several copies fit on one sheet. Page templates add a letterhead with logo, header and footer, page
-numbers, binder holes, staples and fold marks. You can also make a PDF that can be filled in on a computer,
-or a poster printed at real size over several sheets.
+Any document prints either filled in (values and totals) or blank (lines to write on by hand). You can put
+several copies on one sheet. A page template holds the letterhead: logo, header, footer, page numbers, and
+marks for binder holes, staples or folding. Other outputs: a PDF that can be filled in on a computer, and a
+poster split across several sheets at its real size.
 
 <p align="center">
   <img alt="Export: the blank version of the form, with lines to write on" src="docs/screenshots/export.png">
@@ -62,36 +62,37 @@ or a poster printed at real size over several sheets.
 
 ### PDFs and paper forms
 
-The PDF editor fills forms, signs, comments, highlights, adds text, reorders, rotates, crops and combines
-pages, redacts, adds watermarks, protects with a password and compresses. A photo or scan of a paper form
-becomes a document you can fill, as an exact copy or as flowing text.
+Open a PDF to fill its form, sign, comment, highlight or add text. You can also reorder, rotate, crop and
+merge pages, black out text for real, add a watermark, set a password or make the file smaller. A photo or
+scan of a paper form can be turned into an editable document, either as a close copy of the page or as
+ordinary text and tables. Expect to fix a few OCR mistakes.
 
 <p align="center">
   <img alt="The PDF editor with page thumbnails and its tools" src="docs/screenshots/pdf.png">
 </p>
 
-### Find and reuse
+### Library and search
 
-Start from a template or a recent file. Save blocks for reuse, sort documents with tags and folders, and
-search everything at once, scanned pages included (OCR with Tesseract, languages downloaded from
-Preferences). Mail merge fills one document from each row of a spreadsheet, with numbered series.
+Documents, saved blocks, templates and scans live in one library, with tags and folders. Search covers all of
+it, including the text of scanned pages (read with Tesseract; extra languages download from Preferences). You
+can fill a document once for each row of a spreadsheet, with running numbers.
 
 <p align="center">
   <img alt="Home: new documents from templates, and recent files" src="docs/screenshots/home.png">
 </p>
 
-### At home on your desktop
+### Other
 
-Follows the system's light or dark style. Interface in English, Română, Français, Deutsch and Español;
-spell checking with any of the 98 LibreOffice dictionaries, with one-click accent fixes. Screen readers see
-the document text, and everything works from the keyboard.
+It follows the system light/dark setting. The interface is in English, Romanian, French, German and Spanish.
+Spell checking works with the LibreOffice dictionaries (98 languages) and can put back missing accents.
+Screen readers can read the document, and it can be used from the keyboard.
 
 <p align="center">
   <img alt="The water meter form in the dark style" src="docs/screenshots/main-dark.png">
 </p>
 
-Everything is saved as you type, and a copy of the library is kept every day for two weeks. Nothing leaves
-your computer: the only network use is downloading a dictionary or OCR language when you ask for one.
+Changes save as you type, and a daily copy of the library is kept for two weeks. It works offline; it only goes
+online when you ask it to download a dictionary or an OCR language.
 
 ## Installation
 
@@ -129,11 +130,11 @@ packages. `./install.sh --uninstall` removes it and keeps your documents.
 ## How it works
 
 A document is a tree of pages and blocks (text, fields, tables, signatures…), stored as data. The page
-editor draws it at its real size; printing turns the same tree into HTML and CSS, which WeasyPrint makes
-into a PDF, so what you see is what prints. Formulas run in Formwork's own small engine (no `eval`, so
-shared templates are safe). Documents, blocks, templates and scans live in one SQLite file, searched with
+editor draws it at real size; for printing, the same tree becomes HTML and CSS and WeasyPrint makes the PDF,
+so screen and paper match. Formulas run in a small engine of its own (no `eval`, so a shared template can't run
+code). Documents, blocks, templates and scans live in one SQLite file, searched with
 its FTS5 index. Scans are read by the `tesseract` command, and the PDF editor writes its changes with
-pypdf. Each kind of block is a plugin, so new ones can be added without touching the rest.
+pypdf. Each block type is a plugin, so adding one doesn't touch the rest.
 
 ## Keyboard shortcuts
 
@@ -182,7 +183,7 @@ A test fails while any interface text is left untranslated.
 
 ## Credits
 
-Formwork stands on the work of others:
+Built on:
 
 - [GTK 4 and Libadwaita](https://gtk.org) with PyGObject: the interface.
 - [WeasyPrint](https://weasyprint.org): turns documents into PDF.
